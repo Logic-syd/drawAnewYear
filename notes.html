@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>妈妈的新衣 · 试玩看板</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: light;
+        --green: #143e3b;
+        --red: #a52720;
+        --muted: #735a40;
+        --gold: #dcc7a5;
+        --paper: #fffaf0;
+        --serif: "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        color: var(--green);
+        background: #f6f0e2;
+        font:
+          15px/1.65 system-ui,
+          "PingFang SC",
+          "Microsoft YaHei",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        width: min(1060px, 93%);
+        margin: 0 auto 50px;
+      }
+      header,
+      .row,
+      .buttons,
+      .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header {
+        margin-bottom: 20px;
+        padding: 15px 0;
+        border-bottom: 1px solid #bc9e70;
+      }
+      .brand {
+        font: 700 21px var(--serif);
+        letter-spacing: 0.14em;
+        color: var(--red);
+      }
+      #mode {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        line-height: 1.45;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(27px, 4vw, 36px);
+      }
+      h2 {
+        font-size: 21px;
+      }
+      h3 {
+        font-size: 16px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      .muted,
+      small {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      b {
+        font-weight: 600;
+      }
+      button,
+      input,
+      textarea,
+      select {
+        font: inherit;
+        color: inherit;
+        min-height: 42px;
+        border: 1px solid #d5bd98;
+        border-radius: 7px;
+        background: #fffcf5;
+        padding: 7px 13px;
+      }
+      button,
+      select {
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button:hover,
+      select:hover {
+        border-color: #a47738;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      input:focus-visible {
+        outline: 2px solid #be9047;
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .primary {
+        background: var(--red);
+        color: #fff3dc;
+        border-color: #942219;
+      }
+      #load {
+        margin-top: 15px;
+        padding: 12px 18px;
+        background: var(--paper);
+        border: 1px solid var(--gold);
+        border-radius: 11px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 16px;
+        min-height: 36px;
+        line-height: 36px;
+      }
+      textarea {
+        display: block;
+        width: 100%;
+        height: 78px;
+        resize: vertical;
+        font-size: 16px;
+        margin: 9px 0;
+      }
+      #prompt {
+        color: #8f2b21;
+        font-size: 14px;
+      }
+      .buttons {
+        justify-content: flex-start;
+        gap: 8px;
+      }
+      #sampleFlag {
+        background: #ffefd4;
+        border-radius: 7px;
+        color: #8f4216;
+        padding: 10px 12px;
+        border: 1px solid #d5af6d;
+        margin: 12px 0;
+      }
+      #summary {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin: 18px 0 12px;
+      }
+      #summary > div,
+      .board {
+        padding: 18px 19px;
+        background: var(--paper);
+        border: 1px solid var(--gold);
+        border-radius: 11px;
+        min-width: 0;
+      }
+      #summary strong {
+        font:
+          600 clamp(26px, 3vw, 34px)/1.35 Georgia,
+          "Songti SC",
+          serif;
+        color: #993028;
+        display: block;
+        margin: 7px 0 5px;
+      }
+      #summary small {
+        display: block;
+        line-height: 1.5;
+      }
+      #summary > div:first-child {
+        color: #fff0d4;
+        background: #143d39;
+        border-color: #143d39;
+        outline: 1px solid #e6c28377;
+        outline-offset: -6px;
+      }
+      #summary > div:first-child small,
+      #summary > div:first-child strong {
+        color: #ffe8b9;
+      }
+      .charts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      .bars {
+        margin: 14px 0 11px;
+      }
+      .bar {
+        display: grid;
+        grid-template-columns: 98px auto 54px;
+        gap: 9px;
+        align-items: center;
+        margin: 9px 0;
+        font-size: 14px;
+      }
+      .bar > span:last-child {
+        text-align: right;
+        font-weight: 600;
+      }
+      .track {
+        height: 13px;
+        border-radius: 3px;
+        background: #ede2cc;
+      }
+      .fill {
+        height: 100%;
+        background: #297162;
+        border-radius: 3px;
+      }
+      #steps .fill {
+        background: #b55236;
+      }
+      .board .muted {
+        margin: 7px 0 0;
+      }
+      .wrap {
+        overflow: auto;
+        max-height: 520px;
+        overscroll-behavior: contain;
+      }
+      table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: 14px;
+        text-align: right;
+        white-space: nowrap;
+        margin-top: 8px;
+      }
+      td,
+      th {
+        padding: 10px 9px;
+        border-bottom: 1px solid #e7d8be;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        position: sticky;
+        left: 0;
+        background: var(--paper);
+        z-index: 1;
+      }
+      th {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: #f3e7d0;
+      }
+      th:first-child {
+        z-index: 3;
+        background: #f3e7d0;
+      }
+      td:nth-child(3) {
+        font-weight: 700;
+        color: var(--red);
+      }
+      td i {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 1px solid #76523133;
+        border-radius: 50%;
+        margin-right: 7px;
+        vertical-align: -2px;
+      }
+      #none {
+        padding: 22px;
+        text-align: center;
+        color: #775e45;
+      }
+      footer {
+        margin-top: 16px;
+        border-top: 1px solid var(--gold);
+        padding: 10px 1px 5px;
+      }
+      #admin {
+        padding-top: 10px;
+        margin-top: 8px;
+        border-top: 1px solid var(--gold);
+      }
+      #admin input {
+        max-width: 100%;
+        font-size: 16px;
+      }
+      #clear {
+        color: var(--red);
+      }
+      #prompt:empty {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        #summary {
+          grid-template-columns: 1fr 1fr;
+        }
+        .charts {
+          grid-template-columns: 1fr;
+        }
+        #summary > div,
+        .board {
+          padding: 14px;
+        }
+        #summary small,
+        .muted {
+          font-size: 13px;
+        }
+        .brand {
+          font-size: 18px;
+        }
+        header {
+          margin-bottom: 14px;
+        }
+        #mode {
+          font-size: 13px;
+        }
+        #load {
+          padding: 9px 13px;
+        }
+        .bar {
+          grid-template-columns: 94px auto 40px;
+          gap: 6px;
+        }
+        #summary strong {
+          font-size: 26px;
+        }
+        button,
+        select {
+          padding: 7px 10px;
+        }
+        #source {
+          font-size: 14px;
+        }
+        #summary h3 {
+          font-size: 15px;
+        }
+        #summary {
+          gap: 7px;
+        }
+        h2 {
+          font-size: 19px;
+        }
+        #load button {
+          font-size: 14px;
+        }
+        td,
+        th {
+          padding: 8px 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand">画个中国年</span
+        ><span id="mode">妈妈的新衣　·　35 题</span>
+      </header>
+      <div class="row">
+        <h1>试玩看板</h1>
+        <div class="buttons">
+          <select id="source" aria-label="筛选小记">
+            <option value="all">全部浏览器</option>
+            <option value="new">新玩家</option>
+            <option value="old">有旧进度</option>
+          </select>
+          <button id="sample">看示例</button>
+        </div>
+      </div>
+      <p id="sampleFlag" hidden>
+        正在看虚构的演示数据。这些数字不会计入真实小记。
+      </p>
+      <details id="load" open>
+        <summary id="loadTitle">导入朋友的试玩小记</summary>
+        <p class="muted">
+          让朋友在游戏里打开「丹青谱 →
+          试玩小记」，点「复制小记给作者」发给你。这里可以一次粘贴多条消息。也可以点开朋友发来的回执链接，再确认导入。
+        </p>
+        <textarea
+          id="codes"
+          aria-label="试玩小记回执"
+          placeholder="粘贴含 DQ1. 的消息或回执链接…"
+        ></textarea>
+        <div class="buttons">
+          <button id="import" class="primary">导入小记</button>
+          <button id="files">从文件导入</button>
+          <input id="picker" hidden multiple type="file" accept=".txt,.json" />
+          <button id="backup">备份小记</button
+          ><button id="clear">清空本机看板</button>
+        </div>
+        <p class="muted">
+          手动导入只保存在本机。用同一个浏览器打开看板，重复导入会保留更新的一份。只提取回执，不保存聊天文字。
+        </p>
+        <section id="admin" hidden>
+          <h3>读取测试服</h3>
+          <p class="muted">
+            服务端汇总只在本页显示，刷新后需重新读取。不会把管理口令写入浏览器存储。
+          </p>
+          <div class="buttons">
+            <input
+              id="password"
+              type="password"
+              autocomplete="off"
+              placeholder="管理口令"
+              aria-label="管理口令"
+            /><button id="fetch">读取自愿同步的小记</button
+            ><button id="disconnect" hidden>关闭服务端数据</button>
+          </div>
+        </section>
+      </details>
+      <p id="prompt" role="status"></p>
+      <div id="summary"></div>
+      <div class="charts">
+        <section class="board">
+          <h2>每次试玩交了几题</h2>
+          <div class="bars" id="depths"></div>
+          <p class="muted" id="depthNote"></p>
+          <details hidden id="firstVisits">
+            <summary>查看首次试玩的具体题数</summary>
+            <p class="muted">
+              每份小记只计首次试玩，按上次回传时已交卷的题数统计。仍在玩的朋友也在其中。
+            </p>
+            <div class="bars" id="firstDetails"></div>
+          </details>
+        </section>
+        <section class="board">
+          <h2>差一点时，还会继续吗？</h2>
+          <div class="bars" id="steps"></div>
+          <p class="muted" id="follow"></p>
+        </section>
+      </div>
+      <section class="board">
+        <div class="row">
+          <h2>哪些题容易卡住</h2>
+          <div class="buttons">
+            <select id="sort" aria-label="排序规则">
+              <option value="retries">重试次数多</option>
+              <option value="repeaters">重试人数多</option>
+              <option value="retryRate">重试率高</option>
+              <option value="near">接近 99% 次数多</option>
+              <option value="skipped">跳过多</option>
+              <option value="cleared">重调多</option>
+              <option value="people">提交人数多</option>
+              <option value="saved">收藏多</option></select
+            ><button id="csv">导出表格</button>
+          </div>
+        </div>
+        <p class="muted" id="insight"></p>
+        <div class="wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>衣物</th>
+                <th>交卷人数</th>
+                <th>重试次数</th>
+                <th>重试人数</th>
+                <th>重试率</th>
+                <th>重调</th>
+                <th>跳过</th>
+                <th>差一点</th>
+                <th>接着画</th>
+                <th>再交卷</th>
+                <th>补到 99%</th>
+                <th>收藏</th>
+                <th>溢出</th>
+                <th>展示</th>
+                <th>提交</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div id="none">还没有题目记录</div>
+        </div>
+      </section>
+      <footer>
+        <details>
+          <summary>统计说明</summary>
+          <p>
+            一份小记代表一个浏览器里的随机编号。清除记录或更换浏览器会产生新编号。新玩家指开始记录时没有游戏成绩和旧藏的浏览器。没有主动回传或同意同步的试玩不会出现在这里。
+          </p>
+          <p>
+            同一浏览器间隔 30
+            分钟无操作后再次打开或操作算新一次试玩。每次按提交过的不同题目数统计，尚未结束的试玩也计入。重试指同一题首次提交后，重新动笔再交卷。重试率是重试人数占交卷人数的比例，样本少时请结合人数看。跳过指本题最高分还没到
+            99% 就进入下一题或成绩单。
+          </p>
+          <p>
+            差一点指提交时处于 98.0% 到
+            98.9%。接着画须在「接着调」后真正落笔。补到 99%
+            指沿用这碟颜色再次提交时达标。每次提交单独计数。清空重调或换题即结束本次追踪。
+          </p>
+          <p>
+            首次收藏用时从新版题面加载完成时开始算，只统计没有旧进度且已收藏的浏览器。后台时间不计，连续无操作最多计
+            60
+            秒。次日按玩家设备的当地日历计算。只在第一天收到回执时，无法判断是否回访。
+          </p>
+        </details>
+        <p class="muted" id="origin"></p>
+      </footer>
+    </main>
+    <script>
+      "use strict";(()=>{var z=[{id:"L12",title:"\u96CD\u6B63\u7687\u540E\u50CF",name:"\u91D1\u9EC4\u5916\u888D",color:"#AC7943"},{id:"L07",title:"\u6291\u658B\u66FE\u53D4\u7956\u592B\u4EBA\u50CF",name:"\u9EDB\u84DD\u8865\u670D",color:"#53707E"},{id:"L01",title:"\u4ED5\u5973\u4E0E\u4F8D\u5973",name:"\u6731\u7EA2\u62AB\u98CE",color:"#A74B36"},{id:"L13",title:"\u51E4\u57CE\u516C\u4E3B\u50CF",name:"\u975B\u9752\u671D\u888D",color:"#30546B"},{id:"L22",title:"\u8D56\u592A\u6DD1\u4EBA\u5C0F\u50CF",name:"\u6E56\u84DD\u5916\u886B",color:"#4089B2"},{id:"M02",title:"\u501A\u69BB\u89C2\u9E4A",name:"\u67FF\u7EA2\u957F\u886B",color:"#B96952"},{id:"L14",title:"\u6DD1\u5609\u7687\u8D35\u5983\u50CF",name:"\u85CF\u84DD\u7EE3\u888D",color:"#1D446B"},{id:"M05",title:"\u6850\u836B\u54C1\u8336",name:"\u73AB\u7EA2\u957F\u886B",color:"#92324D"},{id:"Y10",title:"\u88D8\u88C5\u5BF9\u955C",name:"\u5B9D\u84DD\u5916\u8863",color:"#1759A5"},{id:"M03",title:"\u70D8\u7089\u89C2\u96EA",name:"\u871C\u91D1\u957F\u8863",color:"#B0946D"},{id:"M08",title:"\u637B\u73E0\u89C2\u732B",name:"\u8336\u8910\u5916\u888D",color:"#5F5835"},{id:"L19",title:"\u4ED5\u5973\u7AE5\u5B50\u594F\u4E50\u56FE",name:"\u85D5\u8910\u957F\u8863",color:"#997960"},{id:"M06",title:"\u6301\u8868\u5BF9\u83CA",name:"\u6708\u84DD\u5916\u886B",color:"#95A5BE"},{id:"L18",title:"\u59D1\u82CF\u7F8E\u4EBA\xB7\u51AC",name:"\u9A7C\u8272\u51AC\u8863",color:"#957F5F"},{id:"L24",title:"\u7EFF\u73E0\u5C0F\u50CF\u56FE",name:"\u7C73\u767D\u82B1\u886B",color:"#D4CEA8"},{id:"M04",title:"\u501A\u95E8\u89C2\u7AF9",name:"\u79CB\u9EC4\u957F\u886B",color:"#B98343"},{id:"L26",title:"\u59D1\u82CF\u6587\u4EBA\xB7\u7434",name:"\u67A3\u7EA2\u4E0A\u8863",color:"#934433"},{id:"L23",title:"\u4ED9\u5973\u56FE",name:"\u674F\u7C89\u5916\u888D",color:"#CC9C85"},{id:"L17",title:"\u53CC\u7F8E\u91C7\u67A3\u56FE",name:"\u6A44\u6984\u82B1\u8863",color:"#7C6836"},{id:"L09",title:"\u65E9\u751F\u8D35\u5B50",name:"\u85CF\u9752\u4E0A\u8863",color:"#334A65"},{id:"M07",title:"\u89C2\u4E66\u6C89\u541F",name:"\u8C46\u7EFF\u5916\u886B",color:"#7F9878"},{id:"L04",title:"\u9EBB\u59D1\u732E\u5BFF",name:"\u73AB\u7EA2\u957F\u88D9",color:"#A15662"},{id:"L06",title:"\u53CC\u7F8E\u8D4F\u8776",name:"\u4E01\u9999\u5916\u886B",color:"#9293A5"},{id:"L25",title:"\u59D1\u82CF\u6587\u4EBA\xB7\u4E66",name:"\u7816\u7EA2\u4E0A\u8863",color:"#A35441"},{id:"L10",title:"\u6BCD\u5B50\u56FE",name:"\u7C73\u7070\u5916\u888D",color:"#C3B59B"},{id:"L05",title:"\u53CC\u7F8E\u91C7\u83B2\u56FE",name:"\u77F3\u84DD\u82B1\u886B",color:"#354E6C"},{id:"M01",title:"\u70DB\u4E0B\u7F1D\u8863",name:"\u7070\u7EFF\u5916\u886B",color:"#838E75"},{id:"L16",title:"\u4ED5\u5973\u6267\u7B14\u56FE",name:"\u85D5\u7D2B\u5916\u886B",color:"#6F5B6A"},{id:"L20",title:"\u4ED5\u5973\u56FE",name:"\u4E4C\u8910\u7F69\u8863",color:"#39322A"},{id:"L08",title:"\u7F8E\u4EBA\u732B\u56FE",name:"\u70DF\u84DD\u957F\u88D9",color:"#7C98A4"},{id:"L28",title:"\u725B\u90CE\u7EC7\u5973",name:"\u7EDB\u7EA2\u957F\u88D9",color:"#A85051"},{id:"L03",title:"\u53CC\u7F8E\u594F\u4E50\u56FE",name:"\u9752\u7070\u9A6C\u7532",color:"#5B6D7A"},{id:"L30",title:"\u4ED5\u5973\u56FE\u518C\xB7\u7EA2\u8863\u4E00\u5F00",name:"\u6A58\u7EA2\u5916\u886B",color:"#D66849"},{id:"A03",title:"\u96CD\u4EB2\u738B\u9898\u4E66\u5802\u6DF1\u5C45\u56FE\u5C4F\xB7\u7ACB\u6301\u5982\u610F\u8F74",name:"\u94F6\u7070\u957F\u886B",color:"#8D8D8D"},{id:"A05",title:"\u4ED5\u5973\u518C\xB7\u7B2C9\u5E45",name:"\u6C34\u7EFF\u5916\u886B",color:"#C0C5AB"}];var O=["views","started","submitted","resumed","cleared","skipped","saved","near","continued","resubmitted","recovered","spill"];function I(){return{views:0,started:0,submitted:0,resumed:0,cleared:0,skipped:0,saved:0,near:0,continued:0,resubmitted:0,recovered:0,spill:0}}function F(e){let r=new Date(e);return Math.floor(Date.UTC(r.getFullYear(),r.getMonth(),r.getDate())/864e5)}function J(e,r,t){return{id:e,revision:0,firstDay:r,lastDay:r,returned:!1,returningPlayer:t,firstCollection:-1,firstDepth:0,depths:[0,0,0,0,0],cards:{}}}var U=["0 \u9898","1 \u9898","2\uFF5E4 \u9898","5\uFF5E9 \u9898","10 \u9898\u4EE5\u4E0A"],G=e=>e<2?e:e<5?2:e<10?3:4,Z=e=>e===0||e===1,M=(e,r=1e7)=>typeof e=="number"&&Number.isSafeInteger(e)&&e>=0&&e<=r,L=()=>{throw Error("\u5C0F\u8BB0\u683C\u5F0F\u6709\u8BEF\uFF0C\u8BF7\u590D\u5236\u5B8C\u6574\u5185\u5BB9")},X=/DQ1\.[a-zA-Z0-9_-]+/g;function _(e){let r=Object.entries(e.cards).map(([i,o])=>[i,...O.map(c=>o[c])]),t=[e.id,e.revision,e.firstDay,e.lastDay,+e.returned,+e.returningPlayer,e.firstCollection,e.firstDepth,e.depths,r];return"DQ1."+btoa(JSON.stringify(t)).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}function B(e,r){if(typeof e!="string"||e.length>8192||!/^DQ1\.[A-Za-z0-9_-]+$/.test(e))return L();let t;try{t=JSON.parse(atob(e.slice(4).replace(/-/g,"+").replace(/_/g,"/")))}catch{return L()}if(!Array.isArray(t)||t.length!==10)return L();let[i,o,c,l,s,b,u,g,p,v]=t;if(typeof i!="string"||!/^[a-f0-9]{24}$/.test(i)||!M(o,1e9)||o<1||!M(c,2e5)||!M(l,2e5)||l<c||!Z(s)||!Z(b)||s&&l===c||l===c+1&&!s||!(u===-1||M(u,1e9))||!M(g,r.size)||!Array.isArray(p)||p.length!==U.length||!p.every(h=>M(h))||!p.some(Boolean)||p.reduce((h,C)=>h+C,0)>o||!Array.isArray(v)||v.length>r.size)return L();let A={},n=0,d=0;for(let h of v){if(!Array.isArray(h)||h.length!==1+O.length||!h.slice(1).every(w=>M(w)))return L();let C=h[0];if(typeof C!="string"||!r.has(C)||Object.prototype.hasOwnProperty.call(A,C))return L();let a=I();if(O.forEach((w,R)=>a[w]=h[R+1]),a.recovered>a.resubmitted||a.resubmitted>a.continued||a.continued>a.near||a.near>a.submitted||a.continued>a.resumed||a.saved>1||a.submitted>o||Math.max(...h.slice(1))>o)return L();A[C]=a,n+=+(a.submitted>0),d+=a.saved}return g>n||!p[G(g)]||!!d!=u>=0?L():{id:i,revision:o,firstDay:c,lastDay:l,returned:!!s,returningPlayer:!!b,firstCollection:u,firstDepth:g,depths:p,cards:A}}function P(e,r){var t,i;return((i=(t=e.get(r.id))==null?void 0:t.revision)!=null?i:0)>=r.revision?!1:(e.set(r.id,r),!0)}function H(e,r){var h,C;let t=I(),i=U.map(()=>0),o=[],c={},l=[],s=0,b=0,u=0,g=0,p=0,v=0,A=0;for(let a of e){let w=!1;o[a.firstDepth]=((h=o[a.firstDepth])!=null?h:0)+1,a.firstDepth>=1&&A++,a.firstDepth>=2&&b++,a.returningPlayer&&u++,a.returned&&g++,(a.returned||a.lastDay>a.firstDay+1||r!==void 0&&r>a.firstDay+1)&&p++,a.firstCollection>=0&&(v++,a.returningPlayer||l.push(a.firstCollection)),a.depths.forEach((R,T)=>i[T]+=R);for(let[R,T]of Object.entries(a.cards)){let N=(C=c[R])!=null?C:c[R]={...I(),people:0,retries:0,repeaters:0};for(let j of O)N[j]+=T[j],t[j]+=T[j];T.submitted&&(N.people++,w=!0),T.submitted>1&&(N.repeaters++,N.retries+=T.submitted-1)}w&&s++}l.sort((a,w)=>a-w);let n=Math.floor(l.length/2),d=l.length?Math.round((l[n]+l[Math.floor((l.length-1)/2)])/2):null;return{total:e.length,players:s,first:A,second:b,returning:u,kept:g,observed:p,collections:v,median:d,firstCount:l.length,depths:i,firstDepths:o,counts:t,cards:c}}var me=1800*1e3;function ee(e){return e<1?"\u4E0D\u5230 1 \u79D2":(e>=60?Math.floor(e/60)+" \u5206 ":"")+(e%60||e<60?e%60+" \u79D2":"")}var $=z,K=new Set($.map(e=>e.id)),f=e=>document.getElementById(e),y=e=>f(e),m=e=>f(e),x=e=>f("prompt").textContent=e,W="nian.cloak.notes.import.v1",k=new Map,E=new Map,D=!1,Y=!!document.querySelector('meta[name="playtest-receiver"]')&&(location.protocol==="https:"||["localhost","127.0.0.1","[::1]"].includes(location.hostname));f("admin").hidden=!Y;function q(e,r,t){let i=document.createElement("div");for(let[o,c]of[["h3",e],["strong",r],["small",t]]){let l=document.createElement(o);l.textContent=c,i.append(l)}f("summary").append(i)}function V(e,r,t,i){let o=f(e);o.replaceChildren(),t.forEach((c,l)=>{let s=document.createElement("div");s.className="bar";let b=document.createElement("span"),u=document.createElement("div"),g=document.createElement("span");b.textContent=r[l],g.textContent=String(c),u.className="track";let p=document.createElement("div");p.className="fill",p.style.width=(i?100*c/i:0)+"%",u.append(p),s.append(b,u,g),o.append(s)})}function ce(){let e=F(Date.now()),r=[];for(let t=0;t<16;t++){let i=J("sample"+t,e-3,t>12),o=[1,3,8,2,1,1,12,4,0,6,3,1,4,3,7,0][t];i.depths[o<2?o:o<5?2:o<10?3:4]=1,i.firstDepth=o,i.returned=t%3===0,(i.returned||t%4!==0)&&(i.lastDay=e);for(let c=0;c<Math.max(o,1);c++){let l=$[(c+3*t)%15],s=I();i.cards[l.id]=s,s.views=1,o&&(s.submitted=(c+t)%4+1,s.near=s.submitted>1?1:0,s.continued=+(!!s.near&&(t+c)%3!==0),s.resumed=s.continued,s.cleared=s.submitted-1-s.resumed,s.started=s.submitted,s.resubmitted=s.continued,s.saved=+(o>=2&&(c+t)%3===1),s.recovered=s.continued*s.saved,s.skipped=1-s.saved,s.saved&&i.firstCollection<0&&(i.firstCollection=45+t*13))}r.push(i)}return r}var le=[...document.querySelectorAll("th")].map(e=>e.textContent),Q=[];function de(){let e=new Map(k);for(let r of E.values())P(e,r);return[...e.values()]}function S(){f("sampleFlag").hidden=!D,y("sample").textContent=D?"\u9000\u51FA\u793A\u4F8B":"\u770B\u793A\u4F8B",f("load").hidden=D;let e=m("source").value,r=(D?ce():de()).filter(n=>e==="all"||e==="old"===n.returningPlayer),t=H(r);f("summary").replaceChildren();let i=(n,d)=>d?(n*100/d).toFixed(1)+"%":"\u2014";q("\u8BD5\u73A9\u5C0F\u8BB0",t.total+" \u4EFD",t.players+" \u4EFD\u4EA4\u8FC7\u5377\uFF0C"+t.returning+" \u4EFD\u6709\u65E7\u8FDB\u5EA6"),q("\u9996\u8BBF\u53C8\u4EA4\u4E86\u7B2C\u4E8C\u9898",i(t.second,t.first),t.second+" / "+t.first+" \u4EFD\u4EA4\u8FC7\u9996\u9898"),q("\u9996\u6B21\u6536\u85CF\u4E2D\u4F4D\u7528\u65F6",t.median===null?"\u2014":ee(t.median),"\u65B0\u73A9\u5BB6\u4E2D "+t.firstCount+" / "+(t.total-t.returning)+" \u4EFD\u6709\u6536\u85CF");let o=F(Date.now()),c=r.filter(n=>!D&&E.has(n.id)&&o>n.firstDay+1),l=c.filter(n=>n.returned).length;q("\u6B21\u65E5\u6253\u5F00",t.kept+" \u4EFD",c.length?"\u5DF2\u6EE1\u89C2\u5BDF\u671F\u7684\u540C\u6B65\u6837\u672C "+l+"/"+c.length+"\uFF0C\u5360 "+i(l,c.length):"\u5171 "+t.total+" \u4EFD\uFF0C"+(t.total-t.observed)+" \u4EFD\u6682\u65F6\u672A\u77E5");let s=t.depths.reduce((n,d)=>n+d,0);V("depths",U,t.depths,s);let b=Array.from(t.firstDepths,(n,d)=>({n:d,v:n})).filter(n=>!!n.v);f("firstVisits").hidden=!b.length,V("firstDetails",b.map(n=>n.n+" \u9898"),b.map(n=>n.v),t.total),f("depthNote").textContent="\u5171 "+s+" \u6B21\u8BD5\u73A9\uFF0C\u542B\u8FDB\u884C\u4E2D\u3002\u6BCF\u9898\u591A\u6B21\u63D0\u4EA4\u53EA\u7B97\u4E00\u9898\u3002";let u=t.counts;V("steps",["\u5DEE\u4E00\u70B9","\u63A5\u7740\u753B","\u518D\u6B21\u63D0\u4EA4","\u8865\u5230 99%"],[u.near,u.continued,u.resubmitted,u.recovered],u.near),f("follow").textContent=u.near?"\u5DEE\u4E00\u70B9\u540E\u6709 "+i(u.continued,u.near)+" \u63A5\u7740\u753B\u3002"+(u.resubmitted?"\u518D\u6B21\u63D0\u4EA4\u65F6\u6709 "+i(u.recovered,u.resubmitted)+" \u8FC7\u7EBF\u3002":"\u6682\u65F6\u6CA1\u6709\u518D\u6B21\u63D0\u4EA4\u3002"):"\u63D0\u4EA4\u5230 98.0%\uFF5E98.9% \u540E\u5F00\u59CB\u7EDF\u8BA1\u3002";let g=m("sort").value,p=$.flatMap(n=>{let d=t.cards[n.id];return d?[{...n,...d,retryRate:d.people?d.repeaters/d.people:-1}]:[]});p.sort((n,d)=>d[g]-n[g]||d.people-n.people||n.id.localeCompare(d.id));let v=p.slice().sort((n,d)=>d.retries-n.retries)[0];f("insight").textContent=v!=null&&v.retries?"\u91CD\u8BD5\u6700\u591A\u7684\u662F\u300C"+v.name+"\u300D\uFF0C"+v.repeaters+" \u4EBA\u5171\u91CD\u8BD5 "+v.retries+" \u6B21\u3002\u53EF\u5DE6\u53F3\u6ED1\u52A8\u67E5\u770B\u66F4\u591A\u3002":"\u91CD\u8BD5\u6309\u540C\u4E00\u9898\u9996\u6B21\u63D0\u4EA4\u540E\u7684\u989D\u5916\u63D0\u4EA4\u6B21\u6570\u8BA1\u7B97\u3002",f("none").hidden=!!p.length;let A=f("rows");A.replaceChildren(),Q=[["\u753B\u4F5C",...le]];for(let n of p){let d=[n.name,n.people,n.retries,n.repeaters,i(n.repeaters,n.people),n.cleared,n.skipped,n.near,n.continued,n.resubmitted,n.recovered,n.saved,n.spill,n.views,n.submitted],h=document.createElement("tr");for(let[C,a]of d.entries()){let w=h.insertCell();if(C===0){let R=document.createElement("i");R.style.background=n.color,w.append(R),w.title=n.title}w.append(String(a))}A.append(h),Q.push([n.title,...d])}y("csv").disabled=D||!p.length,y("backup").disabled=D||!k.size,y("clear").disabled=!k.size,y("disconnect").hidden=!E.size,f("loadTitle").textContent=k.size||E.size?"\u5BFC\u5165\u6216\u7BA1\u7406\u5C0F\u8BB0":"\u5BFC\u5165\u670B\u53CB\u7684\u8BD5\u73A9\u5C0F\u8BB0",f("origin").textContent=D?"\u53EA\u663E\u793A\u6F14\u793A\u7528\u7684\u6A21\u62DF\u6570\u636E\u3002":"\u672C\u673A\u5BFC\u5165 "+k.size+" \u4EFD"+(Y?"\uFF0C\u6D4B\u8BD5\u670D\u8BFB\u53D6 "+E.size+" \u4EFD":"")+"\u3002\u76F8\u540C\u7F16\u53F7\u53EA\u7EDF\u8BA1\u66F4\u65B0\u7684\u4E00\u4EFD\u3002"}function te(){try{return k.size?localStorage.setItem(W,JSON.stringify([...k.values()].map(_))):localStorage.removeItem(W),!0}catch{return!1}}function re(){var e;try{let r=JSON.parse((e=localStorage.getItem(W))!=null?e:"[]");if(!Array.isArray(r))return;for(let t of r)try{P(k,B(t,K))}catch{}}catch{}}function ne(e){if(e.length>4e6){x("\u5185\u5BB9\u592A\u957F\uFF0C\u8BF7\u5206\u6279\u5BFC\u5165\u3002");return}re();let r=0,t=0,i=0;for(let[c]of e.matchAll(X))try{P(k,B(c,K))?r++:t++}catch{i++}if(!r&&!t&&!i){x("\u6CA1\u627E\u5230\u5C0F\u8BB0\u3002\u8BF7\u7C98\u8D34\u670B\u53CB\u53D1\u6765\u7684\u5B8C\u6574\u56DE\u6267\u3002");return}let o=te();m("codes").value="",r&&(m("source").value="all"),x("\u65B0\u589E\u6216\u66F4\u65B0 "+r+" \u4EFD\uFF0C\u8DF3\u8FC7\u91CD\u590D "+t+" \u4EFD\u3002"+(i?"\u53E6\u6709 "+i+" \u6761\u65E0\u6548\u3002":"")+(o?"":"\u5F53\u524D\u6D4F\u89C8\u5668\u65E0\u6CD5\u4FDD\u5B58\uFF0C\u8BF7\u5148\u5907\u4EFD\u3002")),S()}function ie(e,r,t){let i=URL.createObjectURL(new Blob([r],{type:t})),o=document.createElement("a");o.href=i,o.download=e,document.body.append(o),o.click(),o.remove(),setTimeout(()=>URL.revokeObjectURL(i),4e3)}y("import").onclick=()=>ne(m("codes").value);y("files").onclick=()=>m("picker").click();m("picker").onchange=async()=>{var r;let e=Array.from((r=m("picker").files)!=null?r:[]);if(m("picker").value="",e.reduce((t,i)=>t+i.size,0)>4e6){x("\u6587\u4EF6\u592A\u5927\uFF0C\u8BF7\u5206\u6279\u5BFC\u5165\u3002");return}try{ne((await Promise.all(e.map(t=>t.text()))).join(`
+`))}catch{x("\u8BFB\u53D6\u6587\u4EF6\u5931\u8D25\u3002")}};y("backup").onclick=()=>{ie("\u5988\u5988\u7684\u65B0\u8863-\u5C0F\u8BB0\u5907\u4EFD.txt",[...k.values()].map(_).join(`
+`),"text/plain;charset=utf-8")};y("csv").onclick=()=>{let e=Q.map(r=>r.map(t=>'"'+String(t).replace(/"/g,'""')+'"').join(",")).join(`\r
+`);ie("\u5988\u5988\u7684\u65B0\u8863-\u9010\u9898\u7EDF\u8BA1.csv","\uFEFF"+e,"text/csv;charset=utf-8")};y("clear").onclick=()=>{confirm("\u53EA\u5220\u9664\u672C\u673A\u770B\u677F\u91CC\u5BFC\u5165\u7684\u5C0F\u8BB0\uFF0C\u4FDD\u7559\u6E38\u620F\u5B58\u6863\u548C\u6D4B\u8BD5\u670D\u6570\u636E\u3002\u786E\u8BA4\u6E05\u7A7A\uFF1F")&&(k.clear(),x(te()?"\u672C\u673A\u5BFC\u5165\u8BB0\u5F55\u5DF2\u6E05\u7A7A\u3002":"\u65E0\u6CD5\u6E05\u9664\uFF0C\u8BF7\u68C0\u67E5\u6D4F\u89C8\u5668\u5B58\u50A8\u3002"),S())};y("sample").onclick=()=>{D=!D,m("source").value="all",x(""),S()};m("source").onchange=m("sort").onchange=S;y("disconnect").onclick=()=>{E.clear(),x("\u5DF2\u5173\u95ED\u672C\u9875\u7684\u670D\u52A1\u7AEF\u6570\u636E\u3002"),S()};y("fetch").onclick=async()=>{if(!Y||!m("password").value)return;let e=m("password").value;m("password").value="",y("fetch").disabled=!0;let r=new AbortController,t=setTimeout(()=>r.abort(),12e3);try{let i=await fetch("./api/notes",{headers:{Authorization:"Bearer "+e},credentials:"omit",mode:"same-origin",redirect:"error",cache:"no-store",signal:r.signal});if(!i.ok)throw Error();let o=await i.json(),c=new Map;if(!Array.isArray(o))throw Error();for(let l of o)P(c,B(l,K));E=c,x("\u5DF2\u8BFB\u53D6 "+E.size+" \u4EFD\u81EA\u613F\u540C\u6B65\u7684\u5C0F\u8BB0\u3002"),S()}catch{x("\u8BFB\u53D6\u672A\u6210\u529F\uFF0C\u8BF7\u68C0\u67E5\u6D4B\u8BD5\u670D\u8FDE\u63A5\u548C\u7BA1\u7406\u53E3\u4EE4\u3002")}finally{clearTimeout(t),y("fetch").disabled=!1}};function oe(){if(location.hash.startsWith("#DQ1.")){m("codes").value=location.hash.slice(1);try{history.replaceState(null,"",location.pathname+location.search)}catch{}D=!1,S(),f("load").open=!0,x("\u5DF2\u6536\u5230\u56DE\u6267\u3002\u70B9\u300C\u5BFC\u5165\u5C0F\u8BB0\u300D\u8BB0\u5230\u5F53\u524D\u6D4F\u89C8\u5668\u3002")}}re();k.size&&(f("load").open=!1);S();oe();addEventListener("hashchange",oe);})();
+
+    </script>
+  </body>
+</html>
