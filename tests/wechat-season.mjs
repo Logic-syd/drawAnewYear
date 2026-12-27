@@ -594,6 +594,26 @@ async function tutorial() {
   ]);
   await tap("给妈妈瞧瞧");
   await seen("99.2%");
+  // The WeChat menu always invites friends to the parked regular question.
+  // Check the JPEG drawn into the cover, not just its title and link.
+  const { message, sources } = await p.evaluate(() => {
+    const proto = CanvasRenderingContext2D.prototype;
+    const draw = proto.drawImage;
+    const sources = [];
+    proto.drawImage = function (image, ...args) {
+      if (image instanceof HTMLImageElement) sources.push(image.src);
+      return draw.call(this, image, ...args);
+    };
+    try {
+      return { message: window.state.events.onShareAppMessage(), sources };
+    } finally {
+      proto.drawImage = draw;
+    }
+  });
+  assert.equal(message.query, "challenge=M06");
+  assert.equal(message.title, "妈看中了画里的月蓝外衫，你能调出原色吗？");
+  assert.deepEqual(sources, [origin + group.M06 + "/M06.jpg"]);
+  await shotData(p, message.imageUrl, "guide-message", 720, 576);
   await v.bounds();
   await shot("guide-score");
   await tap("收入丹青谱");

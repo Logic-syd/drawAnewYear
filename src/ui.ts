@@ -49,6 +49,7 @@ export function player(
   const guide =
     guideStore && g.paintingFirst ? new GuideProgress(guideStore) : undefined;
   let exitGuide: (() => void) | undefined;
+  let originalPicture: CanvasImageSource | undefined;
   let replaying = false;
   const makeMixer = () => new Mixing(g, () => onCue?.("stroke"));
   let mixing = makeMixer();
@@ -120,6 +121,7 @@ export function player(
   function teach(replay: boolean) {
     if (!guide || g.challenge || exitGuide || loading || failed) return;
     const saved = { g, img, mixing, attempt, looking };
+    originalPicture = img;
     replaying = replay;
     exitGuide = () => {
       motion.stop();
@@ -127,6 +129,7 @@ export function player(
       ({ g, img, mixing, attempt, looking } = saved);
       loading = failed = open = false;
       exitGuide = undefined;
+      originalPicture = undefined;
       if (!replay) arrived();
     };
     book = -1;
@@ -182,7 +185,8 @@ export function player(
     at(panelX, panelY, scale, () => {
       if (kind === "sample") {
         box(-3, 43, 117, 84, 0, paper);
-        mixing.reference(c, motion.sampleWidth);
+        c.clip();
+        paintDish();
       } else if (kind === "select") {
         box(-3, g.guiding ? 188 : 185, 356, g.guiding ? 173 : 176, 0, paper);
         c.clip();
@@ -663,6 +667,13 @@ export function player(
     if (cloak) motion.score(c, rating, eligible(rating));
     else text(rating.toFixed(1) + "%", 175, 189, 42, red, true, true);
   }
+  function paintDish() {
+    mixing.paint(c);
+    // A short brush reveal only on the reference. The shared mixer, which
+    // is also used to verify solutions in Studio, stays untouched.
+    const right = 110 * motion.sampleWidth;
+    if (right < 110) box(right, 44, 110 - right, 82, 0, paper);
+  }
   function panel() {
     // Neutral silk beneath both colors keeps the reference clear of the red frame.
     c.save();
@@ -820,11 +831,7 @@ export function player(
       return;
     }
     hit(131, 36, 219, 131, () => {});
-    mixing.paint(
-      c,
-      motion.sampleWidth,
-      g.paintingFirst ? "画中原色" : "目标色",
-    );
+    paintDish();
     nextPigment();
     palette(true);
     if (cloak) {
@@ -996,6 +1003,7 @@ export function player(
   }
   function bookshelf() {
     const showGuide = guide && !g.challenge;
+    if (showGuide && !guide.card) guide.refresh();
     const h = showGuide ? 554 : 500;
     const k = Math.min((width - 30) / 350, (height - 60) / h, 1.35);
     const x = (width - 350 * k) / 2,
@@ -1345,7 +1353,8 @@ export function player(
         return true;
       },
       leave,
-      picture: () => (loading || failed ? undefined : img),
+      // WeChat can share via the system menu even while the lesson is open.
+      picture: () => originalPicture ?? (loading || failed ? undefined : img),
       book() {
         exitGuide?.();
         book = 0;
@@ -1436,7 +1445,7 @@ export function player(
         ) {
           const step = g.guiding ? guideStep(g) : undefined;
           if (!step || (step.pigment >= 0 && mixing.selected === step.pigment))
-            mixing.begin(p, step?.light);
+            mixing.begin(p);
         }
         draw();
       }

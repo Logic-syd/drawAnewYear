@@ -40,9 +40,22 @@ export const lesson: Order = {
 export class Tutorial extends BrushRound {
   readonly paintingFirst = true;
   readonly guiding = true;
+  private lightOnly = false;
   constructor() {
     // All scoring, marks, cancellation and reset use the ordinary brush.
     super({ read: () => "", write() {} }, [lesson]);
+  }
+  override add(i: number) {
+    const step = guideStep(this);
+    if (i !== step.pigment || i < 0) return;
+    this.lightOnly = step.light;
+    super.add(i);
+  }
+  override extendStroke(i: number, distance: number) {
+    super.extendStroke(i, this.lightOnly ? 0 : distance);
+  }
+  override confirm() {
+    if (guideStep(this).pigment === -1) super.confirm();
   }
 }
 
@@ -54,11 +67,14 @@ export class GuideProgress {
   private storage: Store;
   constructor(storage: Store) {
     this.storage = storage;
+    this.refresh();
+  }
+  refresh() {
     try {
-      const data = storage.read();
+      const data = this.storage.read();
       this.first = !data;
       if (data && data !== "1") {
-        this.card = new Game({ read: () => data, write() {} }, [
+        this.card ??= new Game({ read: () => data, write() {} }, [
           lesson,
         ]).saved[0];
       }
@@ -67,12 +83,13 @@ export class GuideProgress {
     }
   }
   finish(card?: Recipe) {
+    // A second tab may have collected the keepsake while this one was open.
+    if (!card) this.refresh();
     this.first = false;
     if (card) this.card = card;
     try {
-      this.storage.write(
-        this.card ? JSON.stringify({ saved: [this.card] }) : "1",
-      );
+      if (card) this.storage.write(JSON.stringify({ saved: [card] }));
+      else if (!this.storage.read()) this.storage.write("1");
       return true;
     } catch {
       return false;

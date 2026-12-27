@@ -81,9 +81,11 @@ async function play(width, height, swipe) {
   const before = await data();
   assert(!before.best.T00);
   assert(!(await words())["画中原色"]);
+  assert(!(await words())["目标色"]);
   await snap("art");
   await tap("点这里");
   await seen("先点朱砂，蘸一笔红");
+  await seen("目标色");
   await snap("pick");
   await tap("石青");
   await dip();

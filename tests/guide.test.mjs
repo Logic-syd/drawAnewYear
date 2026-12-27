@@ -17,7 +17,7 @@ function follow(swipe) {
     assert(n < strokeWindow.max);
     const step = guideStep(g);
     dish.selected = step.pigment;
-    dish.begin({ x: 180, y: 101 }, step.light);
+    dish.begin({ x: 180, y: 101 });
     if (swipe(n)) dish.move({ x: 303, y: 101 });
     dish.end();
     n++;
@@ -49,7 +49,7 @@ test("引导根据实际落笔更新，滑动取消后回到前一步", () => {
     m = new Mixing(g);
   const first = guideStep(g);
   m.selected = first.pigment;
-  m.begin({ x: 180, y: 101 }, first.light);
+  m.begin({ x: 180, y: 101 });
   m.move({ x: 305, y: 101 });
   assert.equal(guideStep(g).pigment, 6);
   m.end(true);
@@ -60,11 +60,14 @@ test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可�
   let raw = "";
   const store = { read: () => raw, write: (v) => (raw = v) };
   const guide = new GuideProgress(store);
+  const secondTab = new GuideProgress(store);
   assert(guide.first);
   guide.finish();
   assert(!new GuideProgress(store).first);
   const { result } = follow((i) => i % 2 === 0);
   guide.finish(result);
+  secondTab.finish();
+  assert.deepEqual(secondTab.card, result);
   new GuideProgress(store).finish();
   assert.deepEqual(new GuideProgress(store).card, result);
   raw = JSON.stringify({ saved: [{ ...result, rating: 100 }] });
