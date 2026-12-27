@@ -1,0 +1,38 @@
+name: Independent review
+on:
+  pull_request:
+    branches: [pre, main]
+    types: [opened, reopened, synchronize, ready_for_review, edited]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  policy:
+    name: MR review
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Load the policy from the target branch
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # Only the original beta snapshot predates the review policy.
+          if [ "$BASE" = 5de329aa91fbd58a71dcae3c9ffe84a4f8a0ebbe ]; then
+            BASE="$GITHUB_SHA"
+          fi
+          git show "$BASE:scripts/mr.mjs" > "$RUNNER_TEMP/policy.mjs"
+      - run: node "$RUNNER_TEMP/policy.mjs" inspect
+      - name: Require successful regression of this exact pre commit
+        if: github.base_ref == 'main'
+        env:
+          SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          GH_TOKEN="${{ github.token }}" gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=pre&event=push&head_sha=$SHA&per_page=100" |
+            node "$RUNNER_TEMP/policy.mjs" regression
