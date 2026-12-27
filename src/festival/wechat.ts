@@ -56,33 +56,30 @@ function load(
   progress?: (p: number) => void,
 ) {
   if (picture?.id === id) return ready(picture.source);
-  request(
-    id,
-    (path) => {
-      const image = wx.createImage();
-      let live = true;
-      const timeout = setTimeout(() => finish(false), 15000);
-      function finish(ok: boolean) {
-        if (!live) return;
-        live = false;
-        clearTimeout(timeout);
-        image.onload = image.onerror = () => {};
-        if (!ok) return failed();
-        const source = image as unknown as CanvasImageSource;
-        if (game.art.id === id) picture = { id, source };
-        ready(source);
-      }
-      image.onload = () => finish(true);
-      image.onerror = () => finish(false);
-      try {
-        image.src = path;
-      } catch {
-        finish(false);
-      }
-    },
-    failed,
-    progress,
-  );
+  function decode(path: string) {
+    const image = wx.createImage();
+    let live = true;
+    const timeout = setTimeout(() => finish(false), 15000);
+    function finish(ok: boolean) {
+      if (!live) return;
+      live = false;
+      clearTimeout(timeout);
+      image.onload = image.onerror = () => {};
+      if (!ok) return failed();
+      const source = image as unknown as CanvasImageSource;
+      if (game.art.id === id) picture = { id, source };
+      ready(source);
+    }
+    image.onload = () => finish(true);
+    image.onerror = () => finish(false);
+    try {
+      image.src = path;
+    } catch {
+      finish(false);
+    }
+  }
+  if (id === "T00") decode("T00.jpg");
+  else request(id, decode, failed, progress);
 }
 function present() {
   if (!foreground) return;
@@ -163,6 +160,7 @@ function start() {
         undefined,
         notes,
         festival,
+        storage(key + ".guide"),
       );
       stage.resize(w, h, ratio);
       present();

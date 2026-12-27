@@ -1,0 +1,168 @@
+// Play through the first order using only the on-screen labels and gestures.
+import assert from "node:assert/strict";
+import { readFileSync, mkdirSync } from "node:fs";
+import { chromium } from "playwright-core";
+import { drive } from "./festival-driver.mjs";
+import { rootDir, progressKey, season } from "./season-deck.mjs";
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME || "/usr/bin/chromium",
+  args: ["--no-sandbox"],
+});
+const out = rootDir + "/guide";
+mkdirSync(out, { recursive: true });
+const errors = [];
+async function play(width, height, swipe) {
+  const p = await browser.newPage({
+    viewport: { width, height },
+    deviceScaleFactor: 1.5,
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: swipe ? "no-preference" : "reduce",
+  });
+  const base = "https://guide.test/";
+  p.on("pageerror", (err) => errors.push(err.message));
+  await p.route("**/*", (route) => {
+    const part = route.request().url().slice(base.length) || "index.html";
+    assert(/^(index\.html|silk\/[A-Z]\d\d-[a-f0-9]+\.jpg)$/.test(part));
+    return route.fulfill({
+      body: readFileSync(rootDir + "/site/" + part),
+      contentType: part.endsWith(".jpg") ? "image/jpeg" : "text/html",
+    });
+  });
+  await p.addInitScript(() => {
+    const proto = CanvasRenderingContext2D.prototype,
+      reset = proto.setTransform,
+      paint = proto.fillText,
+      draw = proto.drawImage;
+    window.lines = {};
+    proto.setTransform = function (...a) {
+      if (this.canvas.isConnected) window.lines = {};
+      return reset.apply(this, a);
+    };
+    proto.fillText = function (t, x, y, ...a) {
+      if (this.canvas.isConnected) {
+        const m = this.getTransform(),
+          pt = m.transformPoint({ x, y });
+        window.lines[t] = {
+          x: pt.x / devicePixelRatio,
+          y: pt.y / devicePixelRatio,
+          w: Math.abs((this.measureText(t).width * m.a) / devicePixelRatio),
+        };
+      }
+      return paint.call(this, t, x, y, ...a);
+    };
+    proto.drawImage = function (image, ...a) {
+      if (
+        this.canvas.isConnected &&
+        image instanceof HTMLImageElement &&
+        a.length === 8
+      )
+        window.painting = a;
+      return draw.call(this, image, ...a);
+    };
+  });
+  const press = (x, y) => p.touchscreen.tap(x, y);
+  const read = (k) => p.evaluate((k) => localStorage.getItem(k), k);
+  const { tap, seen, words, data, layout, bounds, dip } = drive(
+    p,
+    out,
+    press,
+    read,
+  );
+  const snap = async (n) => {
+    await bounds();
+    await p.screenshot({
+      path: out + "/" + width + "-" + n + ".png",
+      scale: "css",
+    });
+  };
+  await p.goto(base);
+  await seen("点这里");
+  const before = await data();
+  assert(!before.best.T00);
+  assert(!(await words())["画中原色"]);
+  await snap("art");
+  await tap("点这里");
+  await seen("先点朱砂，蘸一笔红");
+  await snap("pick");
+  await tap("石青");
+  await dip();
+  assert((await words())["先选一种颜料"]);
+  await tap("朱砂");
+  await snap("selected");
+  const { x, y, k } = await layout();
+  const drag = async () => {
+    await p.mouse.move(x - 64 * k, y);
+    await p.mouse.down();
+    await p.mouse.move(x + 64 * k, y, { steps: 4 });
+    await p.mouse.up();
+  };
+  const mark = swipe ? drag : dip;
+  await mark();
+  await tap("给妈妈瞧瞧");
+  assert.deepEqual(await data(), before);
+  await tap("重调");
+  await seen("先选一种颜料");
+  for (const [color, n] of [
+    ["朱砂", swipe ? 1 : 2],
+    ["蛤粉", swipe ? 2 : 4],
+    ["朱砂", swipe ? 4 : 7],
+  ]) {
+    await tap(color);
+    for (let i = 0; i < n; i++) await mark();
+    await snap(color + n);
+  }
+  await tap("给妈妈瞧瞧");
+  await seen("完全契合");
+  await seen("99.2%");
+  if (swipe) await p.waitForTimeout(1200);
+  await snap("scored");
+  assert.equal((await data()).saved.length, 0);
+  await tap("收入丹青谱");
+  await seen("已收入丹青谱");
+  assert.deepEqual(await data(), before);
+  await tap("开始第一题");
+  await seen("给个提示");
+  assert(!(await words())["点这里"]);
+  assert(!(await words())["给妈妈瞧瞧"]);
+  assert.equal((await data()).id, before.id);
+  await snap("second");
+  const [, , , , l, t] = await p.evaluate(() => window.painting);
+  await press(l + 1, t + 1);
+  await seen("点这里");
+  await snap("hint");
+  await tap("点这里");
+  await seen("给妈妈瞧瞧");
+  assert(!(await words())["跳过教学"]);
+
+  assert.equal(
+    JSON.parse(await read(progressKey + ".guide")).saved[0].id,
+    "T00",
+  );
+  await tap("石青");
+  await dip();
+  await tap("丹青谱");
+  await seen("汉宫春晓 · 99.2%");
+  await snap("book");
+  await tap("调色教学  ›");
+  await seen("点这里");
+  await tap("跳过教学");
+  await seen("给妈妈瞧瞧");
+  assert((await words())["1"]);
+  await tap("下一题");
+  assert((await words())["给妈妈瞧瞧"]);
+  await p.reload();
+  await seen("给个提示");
+  assert((await words())["1 / " + season.length]);
+  await tap("丹青谱");
+  await seen("汉宫春晓 · 99.2%");
+  await p.close();
+  console.log(width, height, "新手引导、收藏、下一题、点偏提示和重启通过");
+}
+try {
+  await play(390, 844, false);
+  await play(320, 568, true);
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

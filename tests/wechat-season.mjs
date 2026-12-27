@@ -23,6 +23,7 @@ import {
   logKey,
   dayKey,
   near,
+  openPalette,
 } from "./festival-driver.mjs";
 import { decodeReport } from "../src/trial/records.ts";
 const dir = resolve(process.env.WX_PROJECT || "web/season/wechat");
@@ -52,7 +53,7 @@ assert.doesNotMatch(
 for (const name of Object.keys(zip)) {
   assert.match(
     name,
-    /^(?:project\.config\.json|README\.md|wechat-packages\.json|minigame\/(?:LICENSE\.txt|game\.jso?n?|silk\d+\/(?:game\.js|[A-Z]\d\d\.jpg)))$/,
+    /^(?:project\.config\.json|README\.md|wechat-packages\.json|minigame\/(?:LICENSE\.txt|T00\.jpg|game\.jso?n?|silk\d+\/(?:game\.js|[A-Z]\d\d\.jpg)))$/,
   );
   assert(file(join(dir, name)).equals(read(name)), name);
 }
@@ -73,7 +74,8 @@ for (const { name, root } of game.subpackages) {
   assert.equal(bytes, pkg.bytes);
 }
 assert.equal(Object.keys(group).length, 35);
-assert.equal(Object.keys(zip).filter((k) => k.endsWith(".jpg")).length, 35);
+assert(file("cloak/T00.jpg").equals(read("minigame/T00.jpg")));
+assert.equal(Object.keys(zip).filter((k) => k.endsWith(".jpg")).length, 36);
 assert.equal(
   manifest.totalBytes,
   Object.keys(zip)
@@ -89,7 +91,7 @@ assert(
     manifest.totalBytes < 20 * 1024 * 1024,
 );
 console.log(
-  "打包白名单、35 张 JPG 原文件、分包入口与字节数通过",
+  "打包白名单、35 张原画及主包教学图、分包入口与字节数通过",
   manifest.mainBytes,
   manifest.groups.map((b) => b.bytes),
   manifest.totalBytes,
@@ -221,10 +223,13 @@ function install({
         },
         set(path) {
           const pack = path.split("/")[0];
-          if (!s.loaded.includes(pack))
+          if (path !== "T00.jpg" && !s.loaded.includes(pack))
             throw Error("图像请求早于分包加载 " + path);
           s.images.push(path);
-          if (s.failed === "image") {
+          if (
+            s.failed === "image" ||
+            (s.failed === "lesson" && path === "T00.jpg")
+          ) {
             s.failed = "";
             setTimeout(() => image.onerror(), 0);
           } else prop.set.call(this, path);
@@ -352,6 +357,7 @@ async function run({
   album = "ok",
   noShare = false,
   onlySaved = false,
+  returning = true,
 } = {}) {
   const p = await chrome.newPage({
     viewport: { width, height },
@@ -386,7 +392,7 @@ async function run({
     failed,
     blocked,
     album,
-    initial,
+    initial: returning ? { [key + ".guide"]: "1", ...initial } : initial,
     now: fixedDay,
     dpr,
     noShare,
@@ -419,9 +425,17 @@ async function run({
     (x, y) => p.evaluate(([x, y]) => window.tapAt(x, y), [x, y]),
     (key) => p.evaluate((k) => window.state.initial[k], key),
   );
-  await v.seen(
-    failed ? "画卷没打开，点这里重试" : onlySaved ? "晒我的年签" : "给妈妈瞧瞧",
-  );
+  if (failed === "image" || failed === "package")
+    await v.seen("画卷没打开，点这里重试");
+  else if (onlySaved) await v.seen("晒我的年签");
+  else if (
+    !returning &&
+    !initial[key + ".guide"] &&
+    !query.challenge &&
+    !failed
+  )
+    await v.seen("跳过教学");
+  else await openPalette(v);
   return v;
 }
 const shotData = async (p, path, name, width, height) => {
@@ -465,6 +479,7 @@ async function all() {
   assert.deepEqual(started.menu.menus, ["shareAppMessage", "shareTimeline"]);
   const order = new Set();
   for (let i = 0; i < 35; i++) {
+    if (i) await openPalette(v);
     await seen(i + 1 + " / 35");
     const id = (await data()).id;
     assert(!order.has(id));
@@ -550,6 +565,7 @@ async function all() {
 try {
   if (!process.argv.includes("--features-only")) await all();
   if (!process.argv.includes("--deck-only")) {
+    await tutorial();
     await invitations();
     await detour();
     await failures();
@@ -559,10 +575,60 @@ try {
   await chrome.close();
 }
 
+async function tutorial() {
+  const v = await run({ returning: false, width: 320, height: 568 });
+  const { p, tap, seen, shot, data } = v;
+  assert.deepEqual((await runtime(p)).images, [
+    group.M06 + "/M06.jpg",
+    "T00.jpg",
+  ]);
+  const before = await data();
+  assert.equal(before.id, "M06");
+  await v.bounds();
+  await shot("guide-first");
+  await tap("点这里");
+  await v.paint([
+    ...Array(2).fill(0),
+    ...Array(4).fill(6),
+    ...Array(7).fill(0),
+  ]);
+  await tap("给妈妈瞧瞧");
+  await seen("99.2%");
+  await v.bounds();
+  await shot("guide-score");
+  await tap("收入丹青谱");
+  await tap("开始第一题");
+  await seen("1 / 35");
+  await openPalette(v);
+  await seen("月蓝外衫");
+  assert.deepEqual(await data(), before);
+  const resumed = await p.evaluate(() => window.state.initial);
+  const saved = JSON.parse(resumed[key + ".guide"]).saved;
+  assert.deepEqual(
+    saved.map(({ id, rating }) => [id, rating]),
+    [["T00", 99.2]],
+  );
+  await p.close();
+  const again = await run({ initial: resumed, returning: false });
+  assert.equal((await runtime(again.p)).images.length, 1);
+  await again.p.close();
+  const missing = await run({ returning: false, failed: "lesson" });
+  await missing.seen("月蓝外衫");
+  assert.deepEqual((await runtime(missing.p)).images, [
+    group.M06 + "/M06.jpg",
+    "T00.jpg",
+  ]);
+  await missing.p.close();
+  console.log(
+    "小游戏 · 主包教学、收藏不占正式题、重启和教学图片加载失败回退通过",
+  );
+}
+
 async function invitations() {
   const v = await run({
     query: { challenge: "M06", mark: "989", friendId: "abc", other: "data" },
     first: "L12",
+    returning: false,
   });
   const { p, tap, paint, seen, shot, data, report } = v;
   await seen("月蓝外衫");
@@ -633,6 +699,7 @@ async function invitations() {
   await tap("收入丹青谱");
   await tap("回原题");
   await seen("2 / 35");
+  await openPalette(v);
   await seen("金黄外袍");
   await p.evaluate(() => {
     window.state.events.onHide();
@@ -746,6 +813,7 @@ async function detour() {
   await seen("2");
   await incoming("L12", "1000");
   await tap("我来挑战");
+  await openPalette(v);
   await seen("金黄外袍");
   await seen("好友 100.0%");
   await tap("胭脂");
@@ -775,6 +843,7 @@ async function detour() {
     "challenge=" + (await v.cal()).pick.id,
   );
   await tap("来调今日色");
+  await openPalette(v);
   await seen("12月30日");
   await tap("朱砂");
   await v.dip();
@@ -798,6 +867,7 @@ async function detour() {
   });
   await seen("来调今日色");
   await tap("来调今日色");
+  await openPalette(v);
   await seen("12月31日");
   await tap("石绿");
   await v.dip();
@@ -834,9 +904,12 @@ async function failures() {
     const v = await run({ failed, blocked: true, noShare: true });
     const { p, tap, seen } = v;
     await tap("画卷没打开，点这里重试");
+    await openPalette(v, true);
     await seen("月蓝外衫");
     assert.equal((await runtime(p)).calls.length, failed === "package" ? 2 : 1);
-    assert.equal((await runtime(p)).images.length, failed === "image" ? 2 : 1);
+    const images = (await runtime(p)).images;
+    assert.equal(images.at(-1), "T00.jpg");
+    assert.equal(images.length, failed === "image" ? 3 : 2);
     await tap("石绿");
     await v.dip();
     await tap("给妈妈瞧瞧");

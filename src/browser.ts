@@ -71,6 +71,10 @@ export function playBrowser(extensions?: {
       undefined,
       extensions?.notes(game),
       festival,
+      extensions && {
+        read: () => localStorage.getItem(key + ".guide") ?? "",
+        write: (v) => localStorage.setItem(key + ".guide", v),
+      },
     );
     function resize() {
       const d = Math.min(devicePixelRatio, 3);

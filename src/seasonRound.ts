@@ -7,6 +7,8 @@ import type { Challenge } from "./festival/day.ts";
 
 type Archive = Recipe & { title: string; name: string };
 export type PlaySession = Game & {
+  readonly paintingFirst?: boolean;
+  readonly guiding?: boolean;
   archive?: Archive[];
   readonly nextId?: string;
   readonly canResume?: boolean;
@@ -56,6 +58,7 @@ function arrange(first: Order, rest: Order[]) {
 }
 
 export class SeasonRound extends BrushRound {
+  readonly paintingFirst = true;
   archive: Archive[] = [];
   private queue: Order[] = [];
   challenge?: Challenge;

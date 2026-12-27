@@ -62,7 +62,13 @@ const source = batch ? "cloak/season/" : "cloak/art/";
 const files = season
   ? season.map((r) => r.id + ".jpg")
   : readdirSync(source).filter((f) => f.endsWith(".jpg"));
-const image = selection ? selection.painting : (file) => read(source + file);
+if (batch) files.push("T00.jpg");
+const image = (file) =>
+  file === "T00.jpg"
+    ? read("cloak/T00.jpg")
+    : selection
+      ? selection.painting(file)
+      : read(source + file);
 const images = wechatOnly
   ? {}
   : Object.fromEntries(
@@ -100,7 +106,7 @@ async function page(folder, art) {
     : "";
   write(
     folder + "/index.html",
-    `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#971f20"><meta name="description" content="从${count}幅古画里找颜色，给妈妈染件新衣。选好颜料，在碟里涂一涂，看你能调得多像。"><title>画个中国年 · 妈妈的新衣｜${heading}</title><style>body{margin:0;background:#971f20}canvas{display:block;touch-action:none}</style>${loading}<canvas aria-label="给妈妈染新衣，先选一种颜料，再点调色盘或来回涂抹"></canvas><script>` +
+    `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#971f20"><meta name="description" content="从${count}幅古画里找颜色，给妈妈染件新衣。选好颜料，在碟里涂一涂，看你能调得多像。"><title>画个中国年 · 妈妈的新衣｜${heading}</title><style>body{margin:0;background:#971f20}canvas{display:block;touch-action:none}</style>${loading}<canvas aria-label="${batch ? "先点画里的衣服取色，再选颜料，在白碟里涂一涂，给妈妈染新衣" : "给妈妈染新衣，先选一种颜料，再点调色盘或来回涂抹"}"></canvas><script>` +
       web.outputFiles[0].text +
       "</script><!--" +
       licenses +
@@ -149,7 +155,12 @@ if (batch && !wechatOnly) {
     .replace("/*DASHBOARD*/", () => dashboard.outputFiles[0].text);
   write(site + "/notes.html", report);
   write(dir + "/notes.html", report);
-  console.log(site, files.length, "幅，另有离线单文件", dir + "/index.html");
+  console.log(
+    site,
+    season.length,
+    "题和教学图，另有离线单文件",
+    dir + "/index.html",
+  );
 } else if (!batch) {
   mkdirSync(dir + "/minigame/art", { recursive: true });
   await build({

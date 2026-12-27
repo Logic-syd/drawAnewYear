@@ -1,5 +1,7 @@
 import { displayOrder, drawPiece, verdict } from "./cloak.ts";
 import { effects, type Cue } from "./effects.ts";
+import { GuideProgress, Tutorial, guideStep, lesson } from "./guide.ts";
+import { paintingFirst, type Looking } from "./observation.ts";
 import { Mixing } from "./mixing.ts";
 import {
   colors,
@@ -8,6 +10,7 @@ import {
   colorHint,
   eligible,
   mean,
+  type Store,
 } from "./core.ts";
 import type { Order } from "./mama.ts";
 import type { PlaySession } from "./seasonRound.ts";
@@ -20,7 +23,13 @@ import { brush, type Ctx, ink, milk, red } from "./brush.ts";
 const rule = "#bc8942",
   soft = "#825c38",
   paper = "#fff8e9";
-type Tap = { x: number; y: number; w: number; h: number; action: () => void };
+type Tap = {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  action: (x: number, y: number) => void;
+};
 export function player(
   c: Ctx,
   layer: Ctx,
@@ -35,25 +44,37 @@ export function player(
   onCue?: (event: Cue) => void,
   notes?: TrialActions,
   festival?: Festival,
+  guideStore?: Store,
 ) {
+  const guide =
+    guideStore && g.paintingFirst ? new GuideProgress(guideStore) : undefined;
+  let exitGuide: (() => void) | undefined;
+  let replaying = false;
   const makeMixer = () => new Mixing(g, () => onCue?.("stroke"));
   let mixing = makeMixer();
+  // Only the two seasonal editions use the painting-first flow.
+  const firstLook = (): Looking | undefined =>
+    g.paintingFirst && !g.done && !g.finished
+      ? { hint: !!g.guiding, missed: false }
+      : undefined;
+  let looking = firstLook();
   let held:
     | {
         mixing: Mixing;
+        looking?: Looking;
         img: CanvasImageSource;
         attempt: number;
         resumeStats?: () => void;
       }
     | undefined;
   let generation = 0;
-  const record = (event: TrialEvent, rating?: number) =>
-    notes?.event(event, g.art.id, rating);
+  const record = (event: TrialEvent, rating?: number) => {
+    if (!g.guiding) notes?.event(event, g.art.id, rating);
+  };
   function arrived() {
     if (g.finished) record("summary");
     else if (!g.done) record("view");
   }
-  arrived();
   let fadeTimer: ReturnType<typeof setTimeout> | undefined;
   function fadeInk() {
     mixing.sheen = Math.max(0, mixing.sheen - 0.125);
@@ -90,8 +111,34 @@ export function player(
     mixing.clear();
     attempt = 0;
     action();
+    looking = firstLook();
     if (previous !== g.art) change();
     else arrived();
+  }
+  // Keep the entire ordinary session intact, including a half-dyed garment
+  // when the lesson is replayed from the album. Never queue a practice card.
+  function teach(replay: boolean) {
+    if (!guide || g.challenge || exitGuide || loading || failed) return;
+    const saved = { g, img, mixing, attempt, looking };
+    replaying = replay;
+    exitGuide = () => {
+      motion.stop();
+      ++generation;
+      ({ g, img, mixing, attempt, looking } = saved);
+      loading = failed = open = false;
+      exitGuide = undefined;
+      if (!replay) arrived();
+    };
+    book = -1;
+    attempt = 0;
+    g = new Tutorial();
+    mixing = makeMixer();
+    looking = firstLook();
+    change();
+  }
+  function skipGuide() {
+    guide?.finish();
+    exitGuide?.();
   }
   function change() {
     const request = ++generation;
@@ -105,14 +152,15 @@ export function player(
         else render = artwork(layer, next, g.art);
         loading = false;
         arrived();
-        festival?.ready();
+        if (!g.guiding) festival?.ready();
         draw();
         present();
       },
       () => {
         if (generation !== request) return;
         loading = false;
-        failed = true;
+        if (exitGuide) exitGuide();
+        else failed = true;
         draw();
         present();
       },
@@ -132,8 +180,11 @@ export function player(
       return;
     }
     at(panelX, panelY, scale, () => {
-      if (kind === "select") {
-        box(-3, 185, 356, 176, 0, paper);
+      if (kind === "sample") {
+        box(-3, 43, 117, 84, 0, paper);
+        mixing.reference(c, motion.sampleWidth);
+      } else if (kind === "select") {
+        box(-3, g.guiding ? 188 : 185, 356, g.guiding ? 173 : 176, 0, paper);
         c.clip();
         palette();
       } else if (g.result) {
@@ -145,7 +196,13 @@ export function player(
     present();
   }, onCue);
   const taps: Tap[] = [];
-  function hit(x: number, y: number, w: number, h: number, action: () => void) {
+  function hit(
+    x: number,
+    y: number,
+    w: number,
+    h: number,
+    action: Tap["action"],
+  ) {
     taps.push({ x, y, w, h, action });
   }
   function placeTaps(x: number, y: number, k: number, first = 0) {
@@ -293,7 +350,7 @@ export function player(
     });
   }
   function banner(x: number, y: number, k: number, original: number) {
-    if (!festival || g.held) return title(x, y, original * k);
+    if (!festival || g.held || g.guiding) return title(x, y, original * k);
     title(x - 47 * k, y, 0.68 * k);
     festival.badge(c, x + 75 * k, y, k, hit);
   }
@@ -301,8 +358,10 @@ export function player(
     if (cloak) {
       const work = g.art as Order;
       const quote = g.done
-        ? (festival?.outcome() ?? "妈妈验收 · " + g.part.name)
-        : "“" + work.question + "”";
+        ? g.guiding && !g.collected && eligible(g.result!.rating)
+          ? "调到 99% 就能收藏，收下这抹红吧！"
+          : (festival?.outcome() ?? "妈妈验收 · " + g.part.name)
+        : "“" + (g.guiding ? guideStep(g).quote : work.question) + "”";
       displayOrder(c, img, work, x, y, w, h, g.result?.color ?? g.mixed, quote);
       hit(x, y, w * 0.41, h, () => (open = true));
       return;
@@ -397,7 +456,7 @@ export function player(
     }
     hit(x, y, w, h, () => (open = true));
   }
-  function dish(i: number, x: number, y: number) {
+  function dish(i: number, x: number, y: number, suggested?: number) {
     const color = colors[i];
     c.save();
     c.shadowColor = "#5d310e45";
@@ -422,6 +481,13 @@ export function player(
       ),
     );
     const chosen = mixing.selected === i;
+    if (!chosen && suggested === i) {
+      oval(x, y, 31, 30, "", "#ebac34", 3);
+      at(x + 23, y - 21, 1, () => {
+        oval(0, 0, 10, 10, red, paper, 1.5);
+        path("M4 -4 L-4 4 M-4 -3 L-4 4 L3 4", "", "#fff", 2);
+      });
+    }
     if (chosen) {
       if (cloak) motion.selection(c, x, y);
       else oval(x, y, 31, 30, "", red, 1.9);
@@ -438,6 +504,16 @@ export function player(
   }
   function nextPigment() {
     const i = mixing.selected;
+    if (g.guiding) {
+      const step = guideStep(g);
+      const ready = step.pigment === -1;
+      const label = ready || i === step.pigment ? step.action : step.pick;
+      box(14, 165, 322, 22, 11, "#f8e6bf");
+      text(label, 175, 176, 15, red, true, true);
+      if (!ready && i === step.pigment)
+        oval(241, 101, 107, 62, "", "#d29a33", 2.4);
+      return;
+    }
     if (g.resumeMix) {
       const previous = g.previousVerdict;
       if (previous) {
@@ -467,11 +543,16 @@ export function player(
     });
   }
   function palette(interactive = false) {
+    const suggested = g.guiding ? guideStep(g).pigment : undefined;
     for (let i = 0; i < 8; i++) {
       const x = 43.75 + (i % 4) * 87.5;
       const y = (cloak ? 222 : 217) + Math.floor(i / 4) * (cloak ? 83 : 87);
-      dish(i, x, y);
-      if (interactive)
+      const available = suggested === undefined || suggested === i;
+      c.save();
+      if (!available) c.globalAlpha = 0.46;
+      dish(i, x, y, suggested);
+      c.restore();
+      if (interactive && available)
         hit(x - 41, y - 33, 82, cloak ? 83 : 86, () => {
           if (mixing.selected === i) return;
           mixing.selected = i;
@@ -533,30 +614,26 @@ export function player(
     );
     if (enabled) hit(x, y, w, 46, action);
   }
+  function advance() {
+    record("advance", g.best[g.art.id]?.rating);
+    transition(() => g.advance());
+  }
   function nextButton(x: number, w: number, main: boolean) {
     if (g.held) return button(x, w, "回原题", leave, { main });
     const summaryNext = g.lastQuestion;
-    button(
-      x,
-      w,
-      summaryNext ? "看成绩单" : "下一题",
-      () => {
-        record("advance", g.best[g.art.id]?.rating);
-        transition(() => g.advance());
-      },
-      {
-        main,
-        enabled: g.canAdvance,
-        icon: main || summaryNext ? undefined : "next",
-      },
-    );
+    button(x, w, summaryNext ? "看成绩单" : "下一题", advance, {
+      main,
+      enabled: g.canAdvance,
+      icon: main || summaryNext ? undefined : "next",
+    });
   }
   function submit() {
     if (!g.canSubmit) return;
     g.confirm();
     if (g.result) {
       record("submit", g.result.rating);
-      festival?.submit(g.result);
+      if (g.guiding) guide?.finish();
+      else festival?.submit(g.result);
     }
     if (!g.canResume) mixing.clear();
     if (cloak && g.result)
@@ -616,7 +693,7 @@ export function player(
     text(heading, 22 + (heading.length * size) / 2, 14, size, ink, true, true);
     if (cloak)
       text(
-        festival?.caption ||
+        (g.guiding ? "初试" : festival?.caption) ||
           (g.practicing
             ? `已藏 ${g.savedCount}`
             : `${g.index + 1} / ${g.works.length}`),
@@ -627,9 +704,13 @@ export function player(
         true,
       );
     text(g.part.name, 228, 14, 15, red, true, true);
-    box(278, 0, 71, 29, 14, "#efe7ce", rule);
-    text("丹青谱", 313, 14, 14, ink, true, true);
-    hit(273, -3, 79, 36, () => (book = 0));
+    if (g.guiding) {
+      text("调色教学", 313, 14, 14, soft, true, true);
+    } else {
+      box(278, 0, 71, 29, 14, "#efe7ce", rule);
+      text("丹青谱", 313, 14, 14, ink, true, true);
+      hit(273, -3, 79, 36, () => (book = 0));
+    }
     box(0, 31, 350, 1, 0, "#ba935961");
     if (g.result) {
       const { color, rating } = g.result;
@@ -694,9 +775,22 @@ export function player(
         hit(91, 314, 168, 42, () => {
           if (inAlbum) return;
           g.collect();
+          if (g.guiding && guide && g.collected)
+            g.local = guide.finish(g.result);
           if (g.collected) record("collect");
         });
       } else text("契合度达到 99%，就能收入丹青谱", 175, 334, 14, soft);
+      if (g.guiding) {
+        button(0, 132, "再学一次", () => {
+          g.retry();
+          mixing.clear();
+          looking = firstLook();
+        });
+        button(140, 210, replaying ? "回到游戏" : "开始第一题", skipGuide, {
+          main: g.collected,
+        });
+        return;
+      }
       if (cloak) {
         const left = festival ? 105 : 146;
         if (g.hasSaved(scene.id)) button(0, left, "丹青谱", () => (book = 0));
@@ -726,7 +820,11 @@ export function player(
       return;
     }
     hit(131, 36, 219, 131, () => {});
-    mixing.paint(c);
+    mixing.paint(
+      c,
+      motion.sampleWidth,
+      g.paintingFirst ? "画中原色" : "目标色",
+    );
     nextPigment();
     palette(true);
     if (cloak) {
@@ -745,9 +843,10 @@ export function player(
       );
       button(94, 162, "给妈妈瞧瞧", submit, {
         main: true,
-        enabled: g.canSubmit,
+        enabled: g.canSubmit && (!g.guiding || guideStep(g).pigment === -1),
       });
-      nextButton(266, 84, false);
+      if (g.guiding) button(266, 84, "跳过教学", skipGuide);
+      else nextButton(266, 84, false);
       return;
     }
     for (const x of [6, 344]) {
@@ -896,12 +995,14 @@ export function player(
     placeTaps(x, y, k, first);
   }
   function bookshelf() {
-    const k = Math.min((width - 30) / 350, (height - 60) / 500, 1.35);
+    const showGuide = guide && !g.challenge;
+    const h = showGuide ? 554 : 500;
+    const k = Math.min((width - 30) / 350, (height - 60) / h, 1.35);
     const x = (width - 350 * k) / 2,
-      y = (height - 500 * k) / 2;
+      y = (height - h * k) / 2;
     at(x, y, k, () => {
-      box(0, 0, 350, 500, 12, paper, rule, 2);
-      box(6, 6, 338, 488, 8, "", rule);
+      box(0, 0, 350, h, 12, paper, rule, 2);
+      box(6, 6, 338, h - 12, 8, "", rule);
       text("华夏丹青谱", 175, 36, 23, red, true, true);
       text("返回", 303, 36, 16, ink, true, true);
       if (notes) {
@@ -948,7 +1049,15 @@ export function player(
           true,
         );
       hit(273, 12, 65, 46, () => (book = -1));
-      if (!entries.length) {
+      if (!entries.length && showGuide && guide.card) {
+        const { color } = guide.card;
+        box(31, 83, 288, 278, 10, "#143d39", "#b99058");
+        box(36, 88, 278, 268, 7, "", "#dab77a", 0.9);
+        text("初 试 丹 青", 175, 116, 17, "#f8d695", true, true);
+        at(175, 133, 0.96, () => drawPiece(c, lesson.piece!, color));
+        text("你的第一件朱红外衫", 175, 392, 20, ink, true, true);
+        text("朱砂 · 蛤粉", 175, 424, 15, soft, true, true);
+      } else if (!entries.length) {
         text("等你来收下第一抹中国色", 175, 204, 19, ink, true, true);
         text("契合度达到 99% 后，点「收入丹青谱」", 175, 241, 15, soft);
       }
@@ -971,13 +1080,14 @@ export function player(
         text(verse, 200, y + 25, Math.min(13, 248 / verse.length), soft);
         box(22, y + 48, 306, 1, 0, "#ba935961");
       });
-      text(
-        book + 1 + " / " + Math.max(1, Math.ceil(entries.length / 5)),
-        175,
-        466,
-        14,
-        soft,
-      );
+      if (entries.length)
+        text(
+          book + 1 + " / " + Math.max(1, Math.ceil(entries.length / 5)),
+          175,
+          466,
+          14,
+          soft,
+        );
       if (book) {
         text("上一页", 69, 466, 15, red, true);
         hit(15, 444, 105, 44, () => book--);
@@ -985,6 +1095,24 @@ export function player(
       if ((book + 1) * 5 < entries.length) {
         text("下一页", 281, 466, 15, red, true);
         hit(230, 444, 105, 44, () => book++);
+      }
+      if (showGuide) {
+        const card = guide.card;
+        box(17, 492, 316, 43, 9, "#f5e6ca");
+        if (card) box(26, 501, 24, 24, 5, card.color, rule);
+        text(
+          card
+            ? "汉宫春晓 · " + card.rating.toFixed(1) + "%"
+            : "《汉宫春晓图》",
+          131,
+          514,
+          15,
+          ink,
+          true,
+          true,
+        );
+        text("调色教学  ›", 273, 514, 15, red, true, true);
+        hit(17, 489, 316, 49, () => teach(true));
       }
     });
     placeTaps(x, y, k);
@@ -1082,6 +1210,34 @@ export function player(
     }
     if (book >= 0) return bookshelf();
     if (g.finished) return summary();
+    if (looking && !g.done) {
+      const caption =
+        (g.guiding ? "初试丹青" : festival?.caption) ||
+        (g.practicing
+          ? "已藏 " + g.savedCount
+          : g.index + 1 + " / " + g.works.length);
+      return paintingFirst(
+        c,
+        img,
+        g.art as Order,
+        width,
+        height,
+        looking,
+        !!g.guiding,
+        caption,
+        hit,
+        {
+          banner,
+          album: g.guiding ? skipGuide : () => (book = 0),
+          found: () => {
+            looking = undefined;
+            motion.play({ kind: "sample" });
+          },
+          back: g.held ? leave : undefined,
+          next: !g.guiding && g.canAdvance ? advance : undefined,
+        },
+      );
+    }
     render(open ? null : g.fills);
     if (open) {
       const { w, h } = g.art;
@@ -1143,7 +1299,7 @@ export function player(
     if (!hadDish) return;
     ++generation;
     if (held) {
-      ({ mixing, img, attempt } = held);
+      ({ mixing, img, attempt, looking } = held);
       held.resumeStats?.();
       held = undefined;
       loading = failed = false;
@@ -1151,6 +1307,7 @@ export function player(
       // The first picture of a cold launch may itself be the invitation.
       mixing = makeMixer();
       attempt = 0;
+      looking = firstLook();
       change();
     }
   }
@@ -1158,20 +1315,29 @@ export function player(
     {
       enter(req) {
         motion.stop();
+        exitGuide?.();
         open = false;
         book = -1;
         if (g.challenge) leave();
         if (!g.enterChallenge?.(req)) return false;
         if (g.held) {
           if (!loading && !failed)
-            held = { mixing, img, attempt, resumeStats: notes?.suspend?.() };
+            held = {
+              mixing,
+              img,
+              attempt,
+              looking,
+              resumeStats: notes?.suspend?.(),
+            };
           mixing = makeMixer();
+          looking = firstLook();
           attempt = 0;
           change();
         } else if (!loading && !failed) {
           if (g.done) {
             g.retry();
             mixing.clear();
+            looking = firstLook();
             record("view");
           }
           festival.ready();
@@ -1181,6 +1347,7 @@ export function player(
       leave,
       picture: () => (loading || failed ? undefined : img),
       book() {
+        exitGuide?.();
         book = 0;
       },
       photo(id, show) {
@@ -1197,6 +1364,14 @@ export function player(
     },
     notes,
   );
+  if (
+    guide?.first &&
+    !g.challenge &&
+    !festival?.isOpen &&
+    !Object.keys(g.best).length
+  )
+    teach(false);
+  else arrived();
   for (const id of new Set(cloak ? [] : themes.map((t) => t.image))) {
     if (!previews.has(id))
       load(
@@ -1232,6 +1407,7 @@ export function player(
         draw();
       }
       const wasOpen =
+        !!looking ||
         choosing ||
         open ||
         book >= 0 ||
@@ -1245,7 +1421,7 @@ export function player(
       );
       if (t) {
         motion.stop();
-        t.action();
+        t.action(x, y);
         const p = local(x, y);
         if (
           !wasOpen &&
@@ -1257,8 +1433,11 @@ export function player(
           !g.done &&
           p.y >= 36 &&
           p.y < 357
-        )
-          mixing.begin(p);
+        ) {
+          const step = g.guiding ? guideStep(g) : undefined;
+          if (!step || (step.pigment >= 0 && mixing.selected === step.pigment))
+            mixing.begin(p, step?.light);
+        }
         draw();
       }
     },

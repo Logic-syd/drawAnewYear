@@ -41,6 +41,7 @@ export class Mixing {
   tip?: Point;
   private start?: Point;
   private length = 0;
+  private lightOnly = false;
   private interrupted = false;
   sheen = 0;
   private brushColor = "";
@@ -50,7 +51,8 @@ export class Mixing {
     this.game = g;
     this.onStroke = onStroke;
   }
-  begin(p: Point) {
+  begin(p: Point, lightOnly = false) {
+    this.lightOnly = lightOnly;
     if (this.selected < 0 || this.game.overflow || this.game.done) return;
     this.start = p;
     this.length = 0;
@@ -79,7 +81,7 @@ export class Mixing {
         const distance = Math.hypot(p.x - prev.x, p.y - prev.y);
         if (distance > 1.5) {
           line.push(p);
-          if (!this.interrupted) {
+          if (!this.interrupted && !this.lightOnly) {
             this.length += distance;
             this.game.extendStroke(this.selected, this.length);
           }
@@ -114,17 +116,20 @@ export class Mixing {
     this.selected = -1;
     this.game.empty();
   }
-  paint(c: Ctx) {
-    const { path, oval, at, text } = brush(c);
-    const goal = this.game.part.color,
-      mixed = this.game.mixed;
-    const tone = colors[this.selected];
+  reference(c: Ctx, reveal: number) {
+    const { path, oval, at } = brush(c);
+    const goal = this.game.part.color;
     at(
       54,
       85,
       1,
       () => {
         // Dry brush edges surround an uninterrupted reference color.
+        if (reveal < 1) {
+          c.beginPath();
+          c.rect(-54, -36, 108 * reveal, 72);
+          c.clip();
+        }
         const shape =
           "M-48 -20 L-32 -22 L-41 -24 Q-18 -25 0 -29 L-6 -26 L37 -29 L28 -26 L48 -26 L37 -22 L49 -22 L46 -17 L50 -14 L48 -3 L51 1 L47 5 L49 13 L45 14 L46 20 L34 20 L42 22 L12 23 L24 25 L-22 26 L-15 24 L-49 27 L-38 24 L-52 24 L-47 20 L-50 14 L-46 9 L-52 5 L-48 -4 L-50 -9 L-44 -10 Z";
         path(shape, goal, "#65401b33", 0.65);
@@ -140,7 +145,13 @@ export class Mixing {
       },
       -0.085,
     );
-    text("目标色", 54, 139, 15, "#1e4946", true, true);
+  }
+  paint(c: Ctx, reveal = 1, caption = "目标色") {
+    const { path, oval, at, text } = brush(c);
+    const mixed = this.game.mixed,
+      tone = colors[this.selected];
+    this.reference(c, reveal);
+    text(caption, 54, 139, 15, "#1e4946", true, true);
     c.save();
     c.shadowColor = "#76431544";
     c.shadowBlur = 6;
