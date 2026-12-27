@@ -15,6 +15,8 @@
     "test:studio": "node --experimental-strip-types tests/studio.mjs",
     "audit": "node --experimental-strip-types tests/audit.mjs",
     "studio:ai": "node --env-file-if-exists=.env studio/screening/service.mjs",
+    "studio:objects": "node --env-file-if-exists=.env --use-env-proxy --use-system-ca studio/objects/service.mjs",
+    "test:objects": "node --test tests/objects*.test.mjs && node tests/objects/browser.mjs && node tests/objects/replay.mjs",
     "test:vision": "node tests/vision.mjs",
     "cloak": "tsc && node cloak/build.mjs",
     "test:cloak": "node tests/cloak.mjs",
