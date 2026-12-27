@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node build.mjs --dev",
     "build": "tsc && node build.mjs",
+    "pretest": "node studio/build.mjs",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "smoke": "node tests/smoke.mjs",
     "gallery": "node tests/gallery.mjs",
@@ -71,6 +72,7 @@
     "test:fabric:portable": "node studio/fabric/regression.mjs portable",
     "fabric:report": "node studio/fabric/regression.mjs report",
     "fabric:release": "npm run studio && npm run fabric:gate && npm run test:fabric:browser && npm run test:fabric:portable && npm run fabric:report",
+    "pretest:screening": "node studio/build.mjs",
     "test:screening": "node --test tests/screening*.test.mjs",
     "screening:gate": "npm run test:screening && node studio/screening/check.mjs",
     "screening:consistency": "node studio/screening/check-release.mjs",
