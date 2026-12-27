@@ -1,0 +1,397 @@
+{
+  "zip": "6754dac5a3eb60d9c08a2abda698babeae5985b8cc3b0a9001d1d18a9c936c79",
+  "sources": [
+    {
+      "id": "N01",
+      "file": "仕女立像.jpg",
+      "sha": "7561da862701aa837779440d5f808e298bbaeb3e066e49c95498fa52d663c17d",
+      "size": [
+        1375,
+        1762
+      ]
+    },
+    {
+      "id": "N02",
+      "file": "双女对弈图.jpg",
+      "sha": "7b575f5c2154c4849eaf60946656685d621fdb075ff5b9cef269d487f0a01588",
+      "size": [
+        3343,
+        2091
+      ]
+    },
+    {
+      "id": "N03",
+      "file": "双美观金莲.jpg",
+      "sha": "2e615482af18b43f81744b6693d3273938d1d5077529000b9d200c2d107981bd",
+      "size": [
+        1867,
+        3400
+      ]
+    },
+    {
+      "id": "N04",
+      "file": "吴嘉猷仕女册·第七开.jpg",
+      "sha": "755576e830fc5545238e2987e0c3a05176669ec9b73cc843d6e3c33ea5a55e1d",
+      "size": [
+        2904,
+        2403
+      ]
+    },
+    {
+      "id": "N05",
+      "file": "售卖吉祥流苏的女子.jpg",
+      "sha": "45fd6ef921897844a43524b7a4202a2ff87d854bfe8771e65dbfeecb6bce651d",
+      "size": [
+        2126,
+        3387
+      ]
+    },
+    {
+      "id": "N06",
+      "file": "孝庄文皇后便服像.jpg",
+      "sha": "e25ec662910b9aef30fa7b666e5b55079c67254452396cda6504b42eddd813ac",
+      "size": [
+        1714,
+        2520
+      ]
+    },
+    {
+      "id": "N07",
+      "file": "持钹女神图.jpg",
+      "sha": "38bbff151a9945d2129f32f67b4b9b987a180e61e2fff9954d769fd2ffa89014",
+      "size": [
+        2067,
+        3429
+      ]
+    },
+    {
+      "id": "N08",
+      "file": "春苑喜鸟图.jpg",
+      "sha": "9962c584d41327c3cf8d6322233a2f1f669664c36fbc026299bfcf6a11ad24cd",
+      "size": [
+        1708,
+        3400
+      ]
+    },
+    {
+      "id": "N09",
+      "file": "美人兰花图.jpg",
+      "sha": "10f35ae9641ecbd89908c976362f3cdf04a25add459d7bfa11c6fb3b9fa8c2cc",
+      "size": [
+        2539,
+        3400
+      ]
+    },
+    {
+      "id": "N10",
+      "file": "西洋装仕女像.jpg",
+      "sha": "b85a785dec746a0d4d4fb34596b52ebb0b93d41d0cd09a4159e6c9b30e81eecd",
+      "size": [
+        806,
+        1673
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "N01",
+      "mode": "base",
+      "size": [
+        1124,
+        1440
+      ],
+      "pixels": "605bebd42626aa38480aa53e1f85fc162e4aad8741b5a5a8e2301d98214dc8a7",
+      "preview": "897ac8cc70d62b4f69bb275237b93fcdc63a65a633204621d1df5f255acf00bb"
+    },
+    {
+      "id": "N01",
+      "mode": "small",
+      "size": [
+        562,
+        720
+      ],
+      "pixels": "e72ae55b3ede9c0f7fa014fc3bc85b7df59ccb33d2fc6fc53c6ad557ce2d8dc4",
+      "preview": "b60c59018a8d73195645d0c097371992be837bfc33d9ca10466f0ae1809d2e02"
+    },
+    {
+      "id": "N01",
+      "mode": "medium",
+      "size": [
+        843,
+        1080
+      ],
+      "pixels": "e5fff3ef2e10a46850002f2cc36bf0e767482078b5667119d8377f70a9d56066",
+      "preview": "eef28cf17619c221e690fd09d2f2c354daccf9912db4d9e8650de9567678cfb6"
+    },
+    {
+      "id": "N02",
+      "mode": "base",
+      "size": [
+        1440,
+        901
+      ],
+      "pixels": "1ea9ca21f7343e5270ade14c80dfc80b3b534801631f47ada752301608994c1e",
+      "preview": "7a5faefbbf7b2085d64cf8e0b31c39f9433d6a23c1979273843ebbf14f80d724"
+    },
+    {
+      "id": "N02",
+      "mode": "small",
+      "size": [
+        720,
+        451
+      ],
+      "pixels": "b4fa903c760d0b888bebc48f39eef9c4547d5449f6749002676c1973c4251895",
+      "preview": "ebcbc617b8678ea37e79247478d6ebb2ce8453ab17716bcc254c7c52bf649126"
+    },
+    {
+      "id": "N02",
+      "mode": "medium",
+      "size": [
+        1080,
+        676
+      ],
+      "pixels": "46dd547ce4f3bdf2a6fd7a128939776cb389fedd71c864e2746da433f393792a",
+      "preview": "b8dbe04cd52ddc1bc83e56e5d557392906376e198a00d9a9bd400c826493a982"
+    },
+    {
+      "id": "N03",
+      "mode": "base",
+      "size": [
+        791,
+        1440
+      ],
+      "pixels": "5138d71017fe893879058ca303a4747dd7b96030a7304fd1cc3cc6f32ad84eb8",
+      "preview": "44993b11906cbc2205654546ee994f4de7252b9a2df82a97db0b863e49d45256"
+    },
+    {
+      "id": "N03",
+      "mode": "small",
+      "size": [
+        396,
+        720
+      ],
+      "pixels": "17ac7daaa9bc83d0fc9eaf9aac96a5e36e39041e944d2e5ec9a472aac9d1d757",
+      "preview": "97c91056edf30d744a502dbc7802af9dbbf769556e15188e2d375bd209b2c332"
+    },
+    {
+      "id": "N03",
+      "mode": "medium",
+      "size": [
+        593,
+        1080
+      ],
+      "pixels": "13d365c762e0380735951099c647061785e1fce960854f381f81290efd838616",
+      "preview": "e189e416ce1372d607d08bf0dae5947f14a79f59d36deffdda066337c4c5b89d"
+    },
+    {
+      "id": "N04",
+      "mode": "base",
+      "size": [
+        1440,
+        1192
+      ],
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "preview": "a21dbb2d039226c2e0284d5e6794e411604558743de566dd17e8d12966735f8c"
+    },
+    {
+      "id": "N04",
+      "mode": "small",
+      "size": [
+        720,
+        596
+      ],
+      "pixels": "89193a5ef51d8565e3a0109446ec31fdf4401f945cd0268b29c5286f30ffd15d",
+      "preview": "b666fb7095bf14b4549f9e5ed9b5c728345175ec30d789d579d2b93db2303458"
+    },
+    {
+      "id": "N04",
+      "mode": "medium",
+      "size": [
+        1080,
+        894
+      ],
+      "pixels": "27eba116951c636502ffaafda324490f86fc66634cb4e054d5b8188667e5d7c1",
+      "preview": "ee71f6036b7b1b3f77e00c576650b07a0755027c1cb072e6d1f8e1a60fc1e8ee"
+    },
+    {
+      "id": "N05",
+      "mode": "base",
+      "size": [
+        904,
+        1440
+      ],
+      "pixels": "db122f1ae595837c8a1634295ef1c6947de06e25ee4f0f98e1afdf3a41ff1d64",
+      "preview": "d1d599058ed73665864e260c4385a018d88a6352419305893db90537405a30e5"
+    },
+    {
+      "id": "N05",
+      "mode": "small",
+      "size": [
+        452,
+        720
+      ],
+      "pixels": "b71c282405b47f1a80f58446ce77da573a7ed626b13edddec95c3940d4a4a460",
+      "preview": "4fe675ab3ac7bcad3e0dbed942740a65b632ece411c31acf554d74c2fd904817"
+    },
+    {
+      "id": "N05",
+      "mode": "medium",
+      "size": [
+        678,
+        1080
+      ],
+      "pixels": "d41a13bfd222023409fe72f318c80edcc9ca9a2441c93fb226e865331b574d2d",
+      "preview": "3175f1e6016d3bacdc8aa0a08ad57682865dd647edf83b0a527a5cffa19fb01f"
+    },
+    {
+      "id": "N06",
+      "mode": "base",
+      "size": [
+        979,
+        1440
+      ],
+      "pixels": "41f24b1d82fa3c1616689e2d0f9923ebe25f555fbd0504743851349550c49ceb",
+      "preview": "b0eb85aee4c021ee28a04e54eb20792b37692d234428797e6b584f0d92a1c436"
+    },
+    {
+      "id": "N06",
+      "mode": "small",
+      "size": [
+        490,
+        720
+      ],
+      "pixels": "a9a25dbe44bd39cdd2d9180caf72325122eb3c6ee905bf117a7f27d2dadf73d4",
+      "preview": "c965d6b41e28398cc3a35fa1ad9140012a56673b129706ce65cfd97fcdc4744e"
+    },
+    {
+      "id": "N06",
+      "mode": "medium",
+      "size": [
+        734,
+        1080
+      ],
+      "pixels": "3991bf37bb5558d712089b88574d49d0adef73c29bd36a89765066905a8c916a",
+      "preview": "8df07a0f9a69491dad30936428de403e3af8c433add99b7d0bb18c78c2aba1bb"
+    },
+    {
+      "id": "N07",
+      "mode": "base",
+      "size": [
+        868,
+        1440
+      ],
+      "pixels": "00529a726496d0b22a1eda00d577c7601e3b80a2eca1b59411f8eab83bbbcfc6",
+      "preview": "9d193685e276836b41dccce59a92dccb477bfd415435a1ac2b8531679aba9dc5"
+    },
+    {
+      "id": "N07",
+      "mode": "small",
+      "size": [
+        434,
+        720
+      ],
+      "pixels": "68aa3db8e49f8d1cc13b8396a1f13c1946321543709875cb5ffb60eeedf494d0",
+      "preview": "4d6221b13c988da54446777a7462cac7fb1ef6eef7719f94ef7c0e9cc649c036"
+    },
+    {
+      "id": "N07",
+      "mode": "medium",
+      "size": [
+        651,
+        1080
+      ],
+      "pixels": "40cee43138965be970dee6730124d3b8e0f0dbe91672ba63b47bd82a04d17782",
+      "preview": "4734ded4ae28bbab675fe329abedde7538e6db7e228f288385f26ed27800de30"
+    },
+    {
+      "id": "N08",
+      "mode": "base",
+      "size": [
+        723,
+        1440
+      ],
+      "pixels": "7daeaeda9fc9b1be51bd65e8dc948409413c0d319117f0eccea5c03909c69ee2",
+      "preview": "6d523c2be2574067f75c7a841931037e035ac3204e7a89bef145dd902431b220"
+    },
+    {
+      "id": "N08",
+      "mode": "small",
+      "size": [
+        362,
+        720
+      ],
+      "pixels": "1ec202c7a53c1db71569a815468e736ad98485a52f57bdec2c75a9e93bf82bc9",
+      "preview": "f3bb937dd54173733f36593104528ac1b77956dcee3d2c046d550129f02d4b1a"
+    },
+    {
+      "id": "N08",
+      "mode": "medium",
+      "size": [
+        542,
+        1080
+      ],
+      "pixels": "837d4ad0946358e672b5fa0bdc35f703f3ba3db53cf937178925fc7f00fa3de1",
+      "preview": "732b935c8f6c47202189ea1f86244946a09b6ab0ad35cfeb8c339d6fc6a16838"
+    },
+    {
+      "id": "N09",
+      "mode": "base",
+      "size": [
+        1075,
+        1440
+      ],
+      "pixels": "7dcdbac9d3da6e7ca38c51243e8b37acf07e54b0c26d0b081fe36d631e18108f",
+      "preview": "7dd6d75b7c898c7c86be5c8e7fddf6e41676476f3b465572270b8ba56f3e2765"
+    },
+    {
+      "id": "N09",
+      "mode": "small",
+      "size": [
+        538,
+        720
+      ],
+      "pixels": "60ecdf4aa79bf3f2cc3a2b93736af5b6ece12c54a09a311fd20da1ab8f150caa",
+      "preview": "75978049e84d3deeb9648cd5582f5ed18a94042df5adb070c4e4410284285d32"
+    },
+    {
+      "id": "N09",
+      "mode": "medium",
+      "size": [
+        806,
+        1080
+      ],
+      "pixels": "88bf8bd0f419136c2cfb9901096c1b56c880322b6dc607db1c13eb4e549783a0",
+      "preview": "6497baaa795a254d5f2beabe77201622d6c0e0be34e7628505598fd8d48e7190"
+    },
+    {
+      "id": "N10",
+      "mode": "base",
+      "size": [
+        694,
+        1440
+      ],
+      "pixels": "efd463f59a1dcb4c32b8cfdcbdceb866dd9ac6bee06ffec6e6c330541bd45662",
+      "preview": "d86c66af6edf2e6fbd51d67555eae639b907f21904500210550817564b004569"
+    },
+    {
+      "id": "N10",
+      "mode": "small",
+      "size": [
+        347,
+        720
+      ],
+      "pixels": "bc4a58465d3c3690a95dae7a9e10c7fb37464555dc72dd62c8e3826016505196",
+      "preview": "d0860e1615b401cdf7d483235f86c7019c4cd84ba7da31be0b27156182088d1c"
+    },
+    {
+      "id": "N10",
+      "mode": "medium",
+      "size": [
+        521,
+        1080
+      ],
+      "pixels": "6f480359f74394af4619604b01f8eea03d1df9243ebe72c9e9e517a600a86974",
+      "preview": "371ae05933aad00191c71d4f0b7a646839eb4f4035b5d81003f7ebcc7c1c74a1"
+    }
+  ]
+}

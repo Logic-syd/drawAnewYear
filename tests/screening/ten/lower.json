@@ -1,0 +1,1392 @@
+{
+  "note": "二次复核只在初筛通过且横向偏离脸部的下装触发。独立复核只给整个人物裁片、脸和布面坐标。直接裁切重问的九例和另十三个对照只用于诊断，不改变工坊结果。次数来自重复输入，不能当作更多幅画。",
+  "active": {
+    "10": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "ced940f6ae10af6ba22aee2bedc9a58828f6f4d68e3f8d1b90b70cd3294a3bee",
+      "key": "a32c3ba6bd4e80ca84089bec3b6ca7f7dbe9f06cb2c135f71018aa76740726e5",
+      "job": {
+        "focus": [
+          257,
+          542,
+          746,
+          425
+        ],
+        "size": [
+          746,
+          425
+        ],
+        "points": "240,281|700,542",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 150,
+          "total_tokens": 811,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 93,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿屈起双腿分成两筒，右侧上下各有独立裤脚并露鞋尖\",\"label\":\"裤装\"}"
+      }
+    },
+    "11": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "d65ca8fbbb779a52b1f89291cabfefe07195db50a5fdb178318b859acc17ba25",
+      "key": "7160f97a2ff6e5cc6715f04f65e0ea39448230b3094a463bf5d1c0712e0dea4c",
+      "job": {
+        "focus": [
+          244,
+          538,
+          759,
+          430
+        ],
+        "size": [
+          759,
+          430
+        ],
+        "points": "257,279|718,548",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 187,
+          "total_tokens": 848,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 132,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两条腿的布筒前后交叠，右侧与右下各见独立裤脚。\",\"label\":\"裤装\"}"
+      }
+    },
+    "13": {
+      "pixels": "27eba116951c636502ffaafda324490f86fc66634cb4e054d5b8188667e5d7c1",
+      "hash": "5976ccf2f16c2bf30f7cb010253da00e2022136b89b8c9c7f9e3d5b08e523639",
+      "key": "194ab3983a9b71e820e1efdda51031b9621919ad0fad5aadb484dcc67b2cb563",
+      "job": {
+        "focus": [
+          184,
+          401,
+          570,
+          325
+        ],
+        "size": [
+          570,
+          325
+        ],
+        "points": "253,276|725,532",
+        "index": 3
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 295,
+          "total_tokens": 790,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 244,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两条裤腿前后交叠，右侧与下方各见独立裤脚\",\"label\":\"裤装\"}"
+      }
+    },
+    "14": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "d02062a567feb4a21cf52be610e55447f892fb0c339a67a3d61b064b3e4d2083",
+      "key": "2c61a2a282f020a7c7b9d838032ebb3c8f6f2f33b62e0dd0c1ee9a1e6fa5e0c3",
+      "job": {
+        "focus": [
+          244,
+          541,
+          760,
+          427
+        ],
+        "size": [
+          760,
+          427
+        ],
+        "points": "257,280|719,545",
+        "index": 3
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 161,
+          "total_tokens": 822,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 105,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿两腿形成前后交叠的独立裤筒，各有裤脚并露出鞋尖\",\"label\":\"裤装\"}"
+      }
+    },
+    "15": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "a12a91ee5d8fba041789a36f91118f8d30c3ddd9d6d60b78a0711c1de477f85a",
+      "key": "7ddc48526e442c01873becafdf1a392abb80ceb4588e56e73b45b9527af74de8",
+      "job": {
+        "focus": [
+          246,
+          539,
+          755,
+          429
+        ],
+        "size": [
+          755,
+          429
+        ],
+        "points": "252,280|723,558",
+        "index": 3
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 205,
+          "total_tokens": 866,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 153,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两腿布料前后交叠，可分别追至两个独立裤口，各露鞋尖\",\"label\":\"裤装\"}"
+      }
+    },
+    "16": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "24f64d578dd10ee688e360c60c317afae24982f11019f0ea896823792f99207c",
+      "key": "4d792e8aa33ff3a1b97d4a8c2dc871c3360f53fcbc8760cceea3cd53be759839",
+      "job": {
+        "focus": [
+          247,
+          536,
+          754,
+          432
+        ],
+        "size": [
+          754,
+          432
+        ],
+        "points": "255,277|721,572",
+        "index": 3
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 131,
+          "total_tokens": 792,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 74,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿屈起的两腿分开延伸，前后各见独立裤脚及露出的鞋尖\",\"label\":\"裤装\"}"
+      }
+    },
+    "17": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "4d38422572a0f21131c9e233f7bf7d09bc3e959564e942b5e7d86e4948f73f61",
+      "key": "2aa600011fa5b0ff89afa52d766141353135d2183b6e5c5bffc825ff8a46c267",
+      "job": {
+        "focus": [
+          244,
+          538,
+          757,
+          432
+        ],
+        "size": [
+          757,
+          432
+        ],
+        "points": "258,278|716,548",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 213,
+          "total_tokens": 874,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 159,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两腿布料前后交叠，分别延伸至两个独立裤脚，各露鞋尖。\",\"label\":\"裤装\"}"
+      }
+    },
+    "18": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "2c68b164bcddb29fc6f9b9e685589f8dac729b3824f16f0425bb89c9a019d464",
+      "key": "f40ce0972443752f3872cb47865f9826516891c545225226d47809a6f2bf76e5",
+      "job": {
+        "focus": [
+          252,
+          538,
+          754,
+          429
+        ],
+        "size": [
+          754,
+          429
+        ],
+        "points": "250,280|703,527",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 253,
+          "total_tokens": 914,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"布料分别包住屈起的两腿，右侧与右下各见独立裤脚\",\"label\":\"裤装\"}"
+      }
+    },
+    "19": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "0899eb424f5cb49a7f1a85ccc76dd3fbcd8710e61fc71aab86761805f8429eef",
+      "key": "006c7ba975306749c396d5881c3e0a5fffa36b30fea96a1b2b14908e1363299c",
+      "job": {
+        "focus": [
+          247,
+          536,
+          757,
+          432
+        ],
+        "size": [
+          757,
+          432
+        ],
+        "points": "254,277|718,553",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 200,
+          "total_tokens": 861,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 147,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布包裹的两腿前后交叠，右侧可见两个独立裤脚\",\"label\":\"裤装\"}"
+      }
+    },
+    "20": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "b985b734c4d64acd1c617a00573794826c795cdf49fc54aa11812bdb7b3dcc66",
+      "key": "803d3c2912a80b716f6ceff53affb459747c03eeea6f50d2adeb8a3669dec7ad",
+      "job": {
+        "focus": [
+          246,
+          534,
+          760,
+          434
+        ],
+        "size": [
+          760,
+          434
+        ],
+        "points": "256,275|718,560",
+        "index": 3
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 159,
+          "total_tokens": 820,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 105,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿屈曲双腿分开，右侧与右下各见独立裤脚边缘\",\"label\":\"裤装\"}"
+      }
+    },
+    "22": {
+      "pixels": "27eba116951c636502ffaafda324490f86fc66634cb4e054d5b8188667e5d7c1",
+      "hash": "38e5eec66f0a296c55e7d4d88e8d7b234127d7e53c3a5af38aa4884f018fc5b8",
+      "key": "41874e382c697f66641ce59627072d3fa1ed4620d508aa100e2c061f0fdb1982",
+      "job": {
+        "focus": [
+          185,
+          401,
+          568,
+          325
+        ],
+        "size": [
+          568,
+          325
+        ],
+        "points": "258,276|716,573",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 277,
+          "total_tokens": 772,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 225,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布两腿前后交叠，右侧可分别追到两个独立裤脚。\",\"label\":\"裤装\"}"
+      }
+    },
+    "23": {
+      "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+      "hash": "1488cda50ef43ae766311c37b725f41c05e6aa762fb74677611654e21cd241f9",
+      "key": "ff3bb7680e7506b89e6f78e7d2335a19e2939c6a293af964605de82d8cccb83a",
+      "job": {
+        "focus": [
+          246,
+          536,
+          754,
+          432
+        ],
+        "size": [
+          754,
+          432
+        ],
+        "points": "258,277|709,550",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 302,
+          "total_tokens": 963,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 248,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"布料沿两条屈腿分别成筒，右侧上下可见两个独立裤脚。\",\"label\":\"裤装\"}"
+      }
+    },
+    "25": {
+      "pixels": "27eba116951c636502ffaafda324490f86fc66634cb4e054d5b8188667e5d7c1",
+      "hash": "c41a048f1353f6842950f776662d396f79c605166aa37707a37593ba97140c3f",
+      "key": "4604974e2b2436ee206894d0c4fd81cb3535e68ce616e359151d27a2d2e17b47",
+      "job": {
+        "focus": [
+          183,
+          399,
+          569,
+          327
+        ],
+        "size": [
+          569,
+          327
+        ],
+        "points": "255,275|720,562",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 495,
+          "completion_tokens": 354,
+          "total_tokens": 849,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 299,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两条屈曲裤管前后交叠，右侧可分别追至两个独立裤脚。\",\"label\":\"裤装\"}"
+      }
+    },
+    "26": {
+      "pixels": "0358fe3731ffacde8834e2cdf8a3b21eeb06c9469bef58510b260775b027c4dc",
+      "hash": "a71af52aa2eefd2f34860539292d418f90d1efce4bea2993887509573a382319",
+      "key": "398c7d2849547226ea726c572d1cd17d3ef48f443d3276fdfa8e60e0d25eecb6",
+      "job": {
+        "focus": [
+          165,
+          358,
+          505,
+          289
+        ],
+        "size": [
+          505,
+          289
+        ],
+        "points": "249,277|725,569",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 450,
+          "completion_tokens": 211,
+          "total_tokens": 661,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 154,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿屈起双腿分成两筒，右上与右下各见独立裤脚边。\",\"label\":\"裤装\"}"
+      }
+    },
+    "27": {
+      "pixels": "afd17b2bbf01375fe7d4bcfdf45e6e67a0bc50f1fb633b3e318fe5de8b73b9d2",
+      "hash": "ac709b4509676140d8d2b3b936f4bbad9083c0042dc1ed112afc388b3419cd85",
+      "key": "82d6e47f60e9bc4fc05d0907a4127912af4fb96604654ee5449bcaa66eb0b591",
+      "job": {
+        "focus": [
+          218,
+          478,
+          680,
+          383
+        ],
+        "size": [
+          680,
+          383
+        ],
+        "points": "257,277|713,562",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 574,
+          "completion_tokens": 157,
+          "total_tokens": 731,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 100,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"腰下蓝布随双腿交叠，右侧可分别追至两个独立裤脚，各露一足。\",\"label\":\"裤装\"}"
+      }
+    }
+  },
+  "controls": [
+    {
+      "id": "N05",
+      "n": 10,
+      "expect": "裤装",
+      "pixels": "db122f1ae595837c8a1634295ef1c6947de06e25ee4f0f98e1afdf3a41ff1d64",
+      "hash": "629773de8b516ca7c13984330de7d1f9e8f1bbe54d06c6de5bd4b38756e08d2d",
+      "key": "b5eb4670cf9c370221e0a35eb7166dd27b2ded3cf18f0eed19f7cb94428e8e1c",
+      "job": {
+        "focus": [
+          247,
+          496,
+          346,
+          740
+        ],
+        "size": [
+          346,
+          740
+        ],
+        "points": "493,196|679,779",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 574,
+          "completion_tokens": 431,
+          "total_tokens": 1005,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 378,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"不明\",\"evidence\":\"下部布料交叠，仅见一处斜向底缘，无法分别追出两个独立裤脚\",\"label\":\"不明\"}"
+      }
+    },
+    {
+      "id": "N05",
+      "n": 11,
+      "expect": "裤装",
+      "pixels": "db122f1ae595837c8a1634295ef1c6947de06e25ee4f0f98e1afdf3a41ff1d64",
+      "hash": "7b916b10d34bbdc54de4ab207f4d4b51a8aa6b418b625eddbc52ff99665c396e",
+      "key": "8c6ad18b726b9fc9a2114fb697bdfb3ff6a9bf8b13c9a2a64019358819cadd1c",
+      "job": {
+        "focus": [
+          246,
+          498,
+          347,
+          742
+        ],
+        "size": [
+          347,
+          742
+        ],
+        "points": "497,194|674,773",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 574,
+          "completion_tokens": 296,
+          "total_tokens": 870,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 241,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"不明\",\"evidence\":\"红布仅见一处斜向下缘，遮挡处无法追出两条独立裤脚或连续裙摆\",\"label\":\"不明\"}"
+      }
+    },
+    {
+      "id": "N05",
+      "n": 13,
+      "expect": "裤装",
+      "pixels": "d41a13bfd222023409fe72f318c80edcc9ca9a2441c93fb226e865331b574d2d",
+      "hash": "119bc2e1445890ff334bb9f2be10223e469bbdac5bce40a2eb91e2938ef694c9",
+      "key": "8caf24a3cbb09f31a7070162a6b77585163e6f46bf993c51b6eabeb90bbdfeb0",
+      "job": {
+        "focus": [
+          185,
+          372,
+          261,
+          557
+        ],
+        "size": [
+          261,
+          557
+        ],
+        "points": "489,195|694,796",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 452,
+          "completion_tokens": 329,
+          "total_tokens": 781,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 275,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"不明\",\"evidence\":\"红布下方仅一处裤脚样边缘清楚，另一腿被遮挡，无法追出双筒\",\"label\":\"不明\"}"
+      }
+    },
+    {
+      "id": "N10",
+      "n": 10,
+      "expect": "长裙",
+      "pixels": "efd463f59a1dcb4c32b8cfdcbdceb866dd9ac6bee06ffec6e6c330541bd45662",
+      "hash": "f59444203f5cf264596b8e788ab752897931c268aff7f33449057778edfb11f5",
+      "key": "ed3908d8ebec2d3b4f404d8b64e7efdd87e4d248fdf9633dfa9066b684fb2076",
+      "job": {
+        "focus": [
+          37,
+          240,
+          657,
+          1188
+        ],
+        "size": [
+          531,
+          960
+        ],
+        "points": "668,122|228,615",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 870,
+          "completion_tokens": 78,
+          "total_tokens": 948,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 22,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"粉色布料从腰部覆过双膝，向下连成共同裙摆，未见独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "N10",
+      "n": 11,
+      "expect": "长裙",
+      "pixels": "efd463f59a1dcb4c32b8cfdcbdceb866dd9ac6bee06ffec6e6c330541bd45662",
+      "hash": "df66efa5f24049942d3115cc2c4e7264d117d3488fe4158cde05922760ffabec",
+      "key": "797a62216b50ec110361996c778803e3b040bf664fa4aa8272da98e65ad9d885",
+      "job": {
+        "focus": [
+          43,
+          239,
+          651,
+          1187
+        ],
+        "size": [
+          527,
+          960
+        ],
+        "points": "670,121|264,621",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 870,
+          "completion_tokens": 88,
+          "total_tokens": 958,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 37,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"布料覆盖双膝并向下连成连续裙摆，未见两个独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "N10",
+      "n": 12,
+      "expect": "长裙",
+      "pixels": "bc4a58465d3c3690a95dae7a9e10c7fb37464555dc72dd62c8e3826016505196",
+      "hash": "db1459e1b19f890a722cf1c9b3c00e3356fc14aaa8705007868ceb4831579a1e",
+      "key": "8c20dde32e835597f75fb13958a481c34f53e799fc020e87499503c1d7904b06",
+      "job": {
+        "focus": [
+          17,
+          118,
+          330,
+          596
+        ],
+        "size": [
+          330,
+          596
+        ],
+        "points": "671,121|269,597",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 94,
+          "total_tokens": 602,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 40,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"粉色布料覆盖双膝，向下连至同一连续裙摆，未见独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "N10",
+      "n": 13,
+      "expect": "长裙",
+      "pixels": "6f480359f74394af4619604b01f8eea03d1df9243ebe72c9e9e517a600a86974",
+      "hash": "b22dc451f938ba2f82ca64eaa972bfe3c85a3948dbca65349c1f0fe31a508e81",
+      "key": "9e181b3e94f92d5f95d7fa1f62410ec46e9c58269a87f121d53206f2dddb7ef0",
+      "job": {
+        "focus": [
+          26,
+          189,
+          495,
+          881
+        ],
+        "size": [
+          495,
+          881
+        ],
+        "points": "673,123|250,608",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 795,
+          "completion_tokens": 47,
+          "total_tokens": 842,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"腰下布料连覆双膝，向下汇成连续裙摆，未见独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "N09",
+      "n": 10,
+      "expect": "长裙",
+      "pixels": "7dcdbac9d3da6e7ca38c51243e8b37acf07e54b0c26d0b081fe36d631e18108f",
+      "hash": "cd5436ae8c4e34e7426fdbaacb0146de101dd8888ee2a5c69b550e4fe31d4779",
+      "key": "d85d3247d42d2b2ee0db7000aa1d33b7f164c247f1bad26a4c38eaff25fa346e",
+      "job": {
+        "focus": [
+          99,
+          133,
+          572,
+          1307
+        ],
+        "size": [
+          420,
+          960
+        ],
+        "points": "797,111|408,850",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 353,
+          "total_tokens": 1115,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 302,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"下部布料横向相连，落地边缘连续，未见两个独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "N09",
+      "n": 11,
+      "expect": "长裙",
+      "pixels": "7dcdbac9d3da6e7ca38c51243e8b37acf07e54b0c26d0b081fe36d631e18108f",
+      "hash": "7606068d173180e840f2c8b7ac6b61f49c634f3c9e59ea479051a963419771f2",
+      "key": "41091134f36bb6571ac18a197595cc170fa315aa3c0673272c15599587a436b8",
+      "job": {
+        "focus": [
+          98,
+          133,
+          573,
+          1307
+        ],
+        "size": [
+          421,
+          960
+        ],
+        "points": "801,111|446,862",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 762,
+          "completion_tokens": 118,
+          "total_tokens": 880,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 65,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"指定布料在外衣下连成宽摆，下缘连续拖地，未见两个独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "L04",
+      "n": 1,
+      "expect": "长裙",
+      "pixels": "9ac0c48d65a838183310b52e7feb10b8ba7d00adbd08520d969dd67f559ef830",
+      "hash": "501de40c9b0dfa93857a3c29edb7cf2a16566b38d4d800f8ae7cf5e397f0b1f8",
+      "key": "967f23a7b0d4cc64cc249661f6d685b520943a7b6827fdca76df6bca8d370865",
+      "job": {
+        "focus": [
+          283,
+          231,
+          360,
+          884
+        ],
+        "size": [
+          360,
+          884
+        ],
+        "points": "504,164|516,776",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 661,
+          "completion_tokens": 132,
+          "total_tokens": 793,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 82,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"下部布料连成一片弧形裙摆，未见两个独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "M06",
+      "n": 1,
+      "expect": "长裙",
+      "pixels": "5ee54a2b0833403ffbad6bbb4287b643b3c07ac3b2c600c3b126e0fa36d82b75",
+      "hash": "9d5e2aeeaccfc7b8409dade5de2b8be56fefbde6766a3cb576ef040be3138db5",
+      "key": "9767e967d040595a4ed58eca92f794e121c65898591749dd74739f9ae0310017",
+      "job": {
+        "focus": [
+          161,
+          296,
+          430,
+          1100
+        ],
+        "size": [
+          375,
+          960
+        ],
+        "points": "411,131|390,681",
+        "index": 2
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 690,
+          "completion_tokens": 233,
+          "total_tokens": 923,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 178,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"布料沿腿部垂落，底缘连成宽阔裙摆，未见两个独立裤脚\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "L16",
+      "n": 1,
+      "expect": "长裙",
+      "pixels": "8670e7a0c08a3442eb5bf5378dec6e1e3ae7c336535e3fc1cde8ecea51f5caa0",
+      "hash": "49ea6f38137049df179698a64abf6f836b970afcd746df907e8afad93b723c3a",
+      "key": "a2418b36c8de5d491d9fe49c57907da916b56e58e1058e951a61e5bb7bb1e8fe",
+      "job": {
+        "focus": [
+          200,
+          417,
+          398,
+          838
+        ],
+        "size": [
+          398,
+          838
+        ],
+        "points": "466,173|503,801",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 679,
+          "completion_tokens": 119,
+          "total_tokens": 798,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 65,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"桌下布料向下连成宽幅裙摆，底缘连续，未见两个独立裤脚。\",\"label\":\"长裙\"}"
+      }
+    },
+    {
+      "id": "M07",
+      "n": 1,
+      "expect": "长裙",
+      "pixels": "2896b16b8ab2a5b6f913faa8c44f7217a1f9c71670e4c983bb8817811e324078",
+      "hash": "92fc736067ae25115e5929bb77386d93d9012994519e42bf7716700c264f4652",
+      "key": "846ae0d298de6c3d345cd031dd744ca4104a2b545b3363f25186f007de52a3bb",
+      "job": {
+        "focus": [
+          130,
+          239,
+          429,
+          1026
+        ],
+        "size": [
+          401,
+          960
+        ],
+        "points": "511,140|303,662",
+        "index": 1
+      },
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 726,
+          "completion_tokens": 197,
+          "total_tokens": 923,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 142,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"structure\":\"连片裙摆\",\"evidence\":\"粉色布料自腿面连垂至脚边，共用连续下摆，未见独立双裤脚\",\"label\":\"长裙\"}"
+      }
+    }
+  ],
+  "probe": [
+    {
+      "n": 10,
+      "jpeg": "ced940f6ae10af6ba22aee2bedc9a58828f6f4d68e3f8d1b90b70cd3294a3bee",
+      "key": "7574155900c8ae63cac4faa411e1f04b66ee005d02050071313203e00581022e",
+      "lower": [
+        "裤装"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1483,
+          "completion_tokens": 1840,
+          "total_tokens": 3323,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1480,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1023,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[242,270],\"cue\":\"前景倚枕侧卧、右臂向外伸出的女子\"},{\"id\":2,\"kind\":\"女子\",\"face\":[172,53],\"cue\":\"左上方举臂、站在卧榻后方的女子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[492,650],[547,737],[391,399]],\"polygons\":[[[374,544],[445,520],[513,489],[575,452],[639,424],[681,391],[717,388],[694,428],[665,508],[641,626],[607,727],[578,788],[524,795],[454,765],[377,739],[347,711]],[[151,352],[183,334],[214,350],[231,391],[227,440],[241,494],[258,570],[278,662],[270,702],[239,682],[215,621],[199,576],[184,551],[169,570],[142,572],[108,562]],[[373,343],[406,361],[445,383],[433,424],[419,474],[396,454],[369,426],[352,405]],[[88,524],[112,544],[144,535],[165,509],[184,521],[189,564],[167,587],[133,593],[101,573],[80,568]],[[504,417],[542,414],[551,435],[536,472],[511,511],[481,524],[490,482]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"裤装\",\"tone\":\"蓝\",\"anchors\":[[723,512],[781,738],[847,589]],\"polygons\":[[[695,430],[719,440],[745,481],[774,548],[784,582],[750,614],[710,651],[676,672],[651,666],[665,587],[681,510]],[[781,548],[818,508],[860,499],[876,520],[890,578],[903,664],[894,689],[860,711],[839,718],[815,669]],[[677,655],[712,631],[751,600],[783,583],[806,631],[829,693],[842,747],[814,786],[781,815],[749,819],[726,766],[713,725]],[[637,657],[655,625],[672,652],[705,687],[720,723],[687,748],[655,753],[613,739]]]},{\"owner\":2,\"layer\":\"外罩\",\"label\":\"马甲\",\"tone\":\"红\",\"anchors\":[[160,161],[176,218]],\"polygons\":[[[133,124],[150,139],[183,136],[215,113],[238,108],[242,129],[218,143],[200,171],[191,202],[192,235],[174,273],[160,250],[151,219],[143,187]],[[121,50],[136,47],[145,79],[141,108],[132,104],[125,80]]]},{\"owner\":2,\"layer\":\"内搭\",\"label\":\"上衣\",\"tone\":\"白\",\"anchors\":[[84,160],[112,276]],\"polygons\":[[[63,0],[109,0],[119,61],[131,116],[137,164],[147,215],[143,255],[130,287],[104,296],[78,277],[59,236],[50,184],[47,122],[51,61]],[[143,95],[164,102],[188,102],[211,87],[234,92],[241,110],[213,128],[187,136],[155,128]]]}]}"
+      }
+    },
+    {
+      "n": 12,
+      "jpeg": "fee505904d07a08a12a2277e5ccaaaea9d23acd9168e0ffe28d30de11ca6adab",
+      "key": "0ace4ebb428a572309cba2236da48fb14f3c14c9a88fb0cd10b6ce2de08033c8",
+      "lower": [
+        "裤装"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1180,
+          "completion_tokens": 2022,
+          "total_tokens": 3202,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1177,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1425,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[256,265],\"cue\":\"倚在榻上、双腿伸向右侧的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[180,76],\"cue\":\"主角左后方探头的孩童\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[474,621],[539,701],[217,570]],\"polygons\":[[[384,424],[425,472],[487,520],[531,522],[587,477],[666,425],[646,483],[625,578],[604,676],[572,783],[526,766],[477,742],[421,750],[370,722],[384,651],[376,553]],[[191,370],[215,370],[241,404],[238,469],[255,527],[284,578],[281,637],[255,648],[226,605],[187,591],[145,568],[184,522],[201,461]]]},{\"owner\":1,\"layer\":\"外罩\",\"label\":\"外衣\",\"tone\":\"蓝\",\"anchors\":[[329,426],[135,492],[468,446]],\"polygons\":[[[296,341],[350,334],[383,355],[377,415],[361,493],[369,570],[383,642],[359,678],[337,661],[326,612],[300,600],[293,537],[273,499],[275,437]],[[132,431],[157,428],[189,474],[178,519],[137,549],[108,530],[101,500],[114,460]],[[444,383],[506,410],[493,461],[476,507],[449,488],[424,469]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"裤装\",\"tone\":\"蓝\",\"anchors\":[[708,536],[751,719],[839,607]],\"polygons\":[[[700,433],[731,443],[754,486],[788,551],[816,523],[847,514],[877,567],[899,620],[883,674],[842,695],[813,701],[787,786],[757,819],[725,815],[682,743],[626,748],[644,650],[662,552]]]},{\"owner\":2,\"layer\":\"主衣\",\"label\":\"上衣\",\"tone\":\"红\",\"anchors\":[[178,196],[174,241]],\"polygons\":[[[150,133],[171,155],[199,144],[213,121],[222,140],[210,175],[204,214],[183,255],[160,252],[153,209],[154,175],[141,158]]]}]}"
+      }
+    },
+    {
+      "n": 13,
+      "jpeg": "5976ccf2f16c2bf30f7cb010253da00e2022136b89b8c9c7f9e3d5b08e523639",
+      "key": "96e704ae552b57f1b789d6e22ecbec849a1117f5dee7eefa4dbcf5b6635cd523",
+      "lower": [
+        "裤装"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1317,
+          "completion_tokens": 2235,
+          "total_tokens": 3552,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1314,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1644,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[258,277],\"cue\":\"横卧榻上、右臂伸向靠背的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[188,68],\"cue\":\"女子头后方举起手臂的孩子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[474,651],[536,710],[417,429]],\"polygons\":[[[371,592],[421,585],[491,551],[579,489],[651,441],[689,411],[702,415],[674,533],[642,655],[619,745],[589,797],[559,782],[507,759],[446,751],[395,733],[364,702]],[[286,384],[311,343],[364,332],[417,361],[459,390],[511,412],[553,416],[540,503],[493,541],[447,519],[385,475],[355,483],[358,559],[379,654],[338,679],[302,603]],[[174,349],[211,352],[235,403],[229,468],[209,486],[181,500],[156,546],[128,548],[96,513],[108,438],[137,392]],[[236,406],[254,431],[261,496],[280,554],[301,599],[329,676],[307,687],[278,654],[258,596],[246,540],[234,495]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"裤装\",\"tone\":\"蓝\",\"anchors\":[[702,538],[802,724],[843,598]],\"polygons\":[[[705,435],[737,461],[766,522],[790,585],[778,626],[733,682],[684,729],[627,745],[638,692],[658,611],[678,530]],[[780,553],[814,522],[847,510],[874,552],[899,625],[901,673],[860,707],[838,750],[805,807],[771,825],[744,775],[715,729],[754,689],[787,636]] ]},{\"owner\":2,\"layer\":\"外罩\",\"label\":\"马甲\",\"tone\":\"红\",\"anchors\":[[175,210],[164,262]],\"polygons\":[[[148,145],[163,151],[178,171],[201,167],[225,139],[246,125],[253,143],[218,177],[210,224],[211,264],[189,291],[160,287],[155,256],[158,218]]]}]}"
+      }
+    },
+    {
+      "n": 16,
+      "jpeg": "24f64d578dd10ee688e360c60c317afae24982f11019f0ea896823792f99207c",
+      "key": "888c2156c9bf3a0de2ec51732ce030fd8d19d1069f14630adcba613c95008c1e",
+      "lower": [
+        "裤装"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1483,
+          "completion_tokens": 1844,
+          "total_tokens": 3327,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1480,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1414,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[253,267],\"cue\":\"斜倚榻上、双腿屈向右侧的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[181,66],\"cue\":\"左上方戴帽、在女子身后抬手的孩子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[523,623],[419,573],[187,394]],\"polygons\":[[[310,336],[378,333],[451,382],[516,412],[541,405],[537,495],[584,472],[712,400],[732,412],[611,748],[568,810],[464,755],[357,750],[285,688],[269,523],[252,396]],[[155,345],[206,361],[228,405],[215,458],[237,530],[267,630],[285,685],[225,620],[159,616],[103,574],[94,488],[110,428]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"裤装\",\"tone\":\"蓝\",\"anchors\":[[739,561],[790,717],[850,607]],\"polygons\":[[[736,435],[760,462],[787,530],[824,507],[851,507],[892,569],[907,655],[863,699],[840,750],[792,803],[750,822],[719,718],[671,750],[616,743],[647,629],[685,468]]]},{\"owner\":2,\"layer\":\"外罩\",\"label\":\"马甲\",\"tone\":\"红\",\"anchors\":[[178,184],[189,218]],\"polygons\":[[[153,139],[183,153],[211,128],[229,125],[218,176],[211,216],[190,256],[184,285],[168,262],[160,206]]]}]}"
+      }
+    },
+    {
+      "n": 21,
+      "jpeg": "3a955f4853e74fba91a8280bfe4a0e33c3fe0d6fa209f090cb9e801754d413dc",
+      "key": "4fc09d3ef243954ba08edb6a248d3cd77ea2c5ab1ffff025112bf3407a844694",
+      "lower": [
+        "长裙"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1180,
+          "completion_tokens": 2230,
+          "total_tokens": 3410,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1177,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1536,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[258,286],\"cue\":\"前景斜倚榻上、右臂伸向靠背的女子\"},{\"id\":2,\"kind\":\"女子\",\"face\":[176,67],\"cue\":\"左上方位于榻后、抬起衣袖的女子\"}],\"regions\":[{\"owner\":1,\"layer\":\"外罩\",\"label\":\"外衣\",\"tone\":\"蓝\",\"anchors\":[[330,438],[144,481],[472,460]],\"polygons\":[[[267,340],[303,344],[348,330],[377,349],[375,414],[359,484],[367,572],[377,637],[359,665],[335,642],[306,605],[298,526],[280,460],[282,395]],[[153,344],[203,353],[230,386],[198,451],[182,502],[150,549],[98,516],[106,460]],[[459,386],[517,423],[499,460],[485,512],[433,484],[443,442]]]},{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[493,635],[568,549],[193,614]],\"polygons\":[[[390,470],[430,498],[483,521],[541,493],[615,447],[710,405],[681,488],[657,586],[636,712],[609,800],[559,791],[488,753],[401,744],[364,702],[385,651],[372,558]],[[82,558],[111,567],[148,577],[185,526],[206,474],[222,502],[230,553],[258,605],[282,642],[258,670],[198,660],[164,637],[121,628],[87,605]],[[383,353],[440,377],[435,423],[422,474],[380,447]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"长裙\",\"tone\":\"蓝\",\"anchors\":[[699,572],[765,716],[846,642]],\"polygons\":[[[723,437],[760,507],[784,530],[823,507],[860,544],[899,674],[884,702],[815,735],[797,795],[760,828],[736,809],[686,721],[662,730],[639,698],[660,591],[686,493]]]},{\"owner\":2,\"layer\":\"主衣\",\"label\":\"上衣\",\"tone\":\"红\",\"anchors\":[[180,205],[186,254]],\"polygons\":[[[145,135],[169,140],[190,163],[211,163],[209,223],[198,270],[166,284],[153,233],[153,191],[135,177]]]},{\"owner\":2,\"layer\":\"内搭\",\"label\":\"衣袖\",\"tone\":\"白\",\"anchors\":[[95,121],[116,233]],\"polygons\":[[[69,0],[116,0],[132,70],[145,149],[156,195],[150,260],[124,302],[92,288],[77,233],[66,135],[63,60]]]}]}"
+      }
+    },
+    {
+      "n": 24,
+      "jpeg": "44c92e38614d297fa96bcde585cae8fd45f8796bc34f5390980c0b0f0793e0ff",
+      "key": "643e181e5ed4b4411d1e5d1b8b37af2ba1f08073a40bba4865fff45b5b5f6539",
+      "lower": [
+        "长裙"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1180,
+          "completion_tokens": 1886,
+          "total_tokens": 3066,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1177,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1416,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[255,282],\"cue\":\"前景倚卧在榻上、右臂向画面右侧伸出的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[184,62],\"cue\":\"左上方靠在女子身后、抬起一只手的孩子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[532,602],[426,653],[421,444]],\"polygons\":[[[282,361],[371,343],[387,472],[374,583],[384,657],[461,532],[621,458],[718,407],[655,574],[611,801],[574,829],[376,736],[376,671],[292,671],[263,537],[258,421]],[[221,352],[255,394],[232,477],[216,519],[197,495],[184,523],[147,560],[95,546],[97,500],[129,417],[176,366]],[[374,352],[429,389],[463,403],[500,407],[537,435],[529,486],[503,523],[437,495],[387,509]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"长裙\",\"tone\":\"蓝\",\"anchors\":[[713,565],[776,713],[845,620]],\"polygons\":[[[687,444],[721,468],[763,546],[834,519],[889,602],[905,657],[889,690],[829,727],[795,810],[755,829],[729,819],[692,745],[642,713],[661,583]]]},{\"owner\":2,\"layer\":\"外罩\",\"label\":\"马甲\",\"tone\":\"红\",\"anchors\":[[176,190],[181,257]],\"polygons\":[[[147,125],[174,139],[205,116],[218,153],[205,185],[203,241],[195,282],[155,306],[147,250],[139,208],[126,176],[137,148]]]}]}"
+      }
+    },
+    {
+      "n": 25,
+      "jpeg": "c41a048f1353f6842950f776662d396f79c605166aa37707a37593ba97140c3f",
+      "key": "f6a5f4bbc562b5546ec1c7ded06286fab713de16e4ede46e0fe65ee75ee1a263",
+      "lower": [
+        "长裙"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1317,
+          "completion_tokens": 1488,
+          "total_tokens": 2805,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1314,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1024,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[259,280],\"cue\":\"斜倚榻上、右手伸向靠背的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[190,77],\"cue\":\"主角左后方抬起衣袖的孩子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[462,619],[514,700],[416,417]],\"polygons\":[[[167,345],[201,364],[231,429],[207,477],[186,511],[163,571],[99,545],[96,486],[120,417]],[[309,339],[369,332],[421,365],[480,413],[551,424],[543,489],[485,540],[410,510],[363,477],[383,418]],[[281,399],[307,382],[339,479],[362,570],[388,601],[532,511],[615,441],[690,402],[669,483],[634,642],[585,794],[489,758],[374,748],[375,659],[301,661],[271,566]]]}, {\"owner\":1,\"layer\":\"下装\",\"label\":\"长裙\",\"tone\":\"蓝\",\"anchors\":[[714,537],[785,724],[853,593]],\"polygons\":[[[702,434],[746,482],[786,582],[825,521],[865,510],[884,562],[905,641],[871,709],[855,700],[845,774],[751,820],[708,733],[679,753],[625,742],[649,630],[675,496]]]}, {\"owner\":2,\"layer\":\"外罩\",\"label\":\"马甲\",\"tone\":\"红\",\"anchors\":[[172,201],[174,250]],\"polygons\":[[[153,129],[176,153],[203,133],[236,111],[252,130],[251,146],[220,151],[203,181],[193,232],[181,284],[163,276],[158,220],[162,169]]]}]}"
+      }
+    },
+    {
+      "n": 26,
+      "jpeg": "a71af52aa2eefd2f34860539292d418f90d1efce4bea2993887509573a382319",
+      "key": "2dfaaad0d0bb8a96e978a7f0481aa15444dee457eebd1fc2be33e17f380376f2",
+      "lower": [
+        "裤装"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1272,
+          "completion_tokens": 2166,
+          "total_tokens": 3438,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1269,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1535,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[251,283],\"cue\":\"前景倚靠榻背、屈腿斜卧的女子\"},{\"id\":2,\"kind\":\"女子\",\"face\":[183,72],\"cue\":\"左上方在斜卧女子身后露出头脸的女子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[493,636],[397,416],[199,381]],\"polygons\":[[[187,342],[213,341],[244,373],[280,340],[352,325],[373,343],[359,425],[352,494],[375,566],[385,655],[351,685],[281,640],[252,588],[239,514],[244,439],[221,416],[213,376]],[[179,349],[192,387],[177,421],[169,471],[184,501],[210,520],[216,577],[173,589],[132,570],[103,549],[93,514],[103,457],[129,401],[151,365]],[[374,328],[411,354],[442,386],[493,404],[506,411],[537,412],[539,452],[511,483],[457,511],[395,545],[369,507],[356,470],[365,410]],[[380,552],[437,540],[501,517],[568,481],[627,447],[688,414],[710,408],[684,454],[663,538],[635,631],[607,720],[577,777],[538,802],[475,789],[418,764],[365,737],[369,697],[384,665]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"裤装\",\"tone\":\"蓝\",\"anchors\":[[726,584],[805,625],[676,676]],\"polygons\":[[[617,711],[635,634],[659,544],[679,473],[695,438],[723,472],[754,532],[787,583],[759,614],[721,652],[690,703],[654,731],[619,734]],[[713,663],[760,609],[789,558],[810,523],[848,506],[869,534],[895,603],[899,643],[870,672],[842,697],[829,744],[805,789],[773,814],[745,815],[719,770],[697,723]]]},{\"owner\":2,\"layer\":\"主衣\",\"label\":\"上衣\",\"tone\":\"红\",\"anchors\":[[187,182],[214,124]],\"polygons\":[[[151,130],[174,151],[196,145],[215,123],[239,121],[249,143],[216,167],[201,196],[192,246],[168,273],[155,229],[149,182]]]}]}"
+      }
+    },
+    {
+      "n": 27,
+      "jpeg": "ac709b4509676140d8d2b3b936f4bbad9083c0042dc1ed112afc388b3419cd85",
+      "key": "7d26c38c2b0e214f360ce26052f0d3d97a00154dc05143823dc93deef9fdfddd",
+      "lower": [
+        "长裙"
+      ],
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1396,
+          "completion_tokens": 1887,
+          "total_tokens": 3283,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1393,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1291,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"people\":[{\"id\":1,\"kind\":\"女子\",\"face\":[255,269],\"cue\":\"斜倚榻上、一手支颊一手伸向右侧的女子\"},{\"id\":2,\"kind\":\"孩童\",\"face\":[181,61],\"cue\":\"左上方在大扇后露出头脸的孩子\"}],\"regions\":[{\"owner\":1,\"layer\":\"主衣\",\"label\":\"外袍\",\"tone\":\"白\",\"anchors\":[[457,644],[557,720],[180,406]],\"polygons\":[[[253,379],[301,334],[371,326],[353,426],[351,504],[381,614],[369,676],[366,640],[338,634],[316,648],[287,611],[269,522]],[[379,561],[456,559],[529,530],[635,444],[678,410],[649,520],[624,645],[603,736],[584,789],[559,799],[482,762],[410,744],[368,726],[368,668],[382,640]],[[372,324],[410,334],[460,381],[514,402],[494,509],[528,527],[474,546],[410,514],[357,462]],[[163,334],[197,337],[216,379],[201,444],[200,525],[225,577],[260,642],[237,637],[193,601],[171,569],[122,587],[96,556],[94,491],[116,402]]]},{\"owner\":1,\"layer\":\"下装\",\"label\":\"长裙\",\"tone\":\"蓝\",\"anchors\":[[709,550],[784,698],[850,603]],\"polygons\":[[[685,428],[715,449],[749,493],[790,520],[814,505],[839,505],[862,550],[893,624],[889,674],[861,698],[841,697],[819,757],[776,813],[742,822],[709,726],[680,751]],[[684,442],[680,514],[657,634],[617,725],[648,746],[675,751],[708,729],[735,690],[772,645],[790,611],[748,526]]]},{\"owner\":2,\"layer\":\"主衣\",\"label\":\"上衣\",\"tone\":\"红\",\"anchors\":[[177,170],[185,212]],\"polygons\":[[[158,125],[178,138],[207,140],[230,121],[248,120],[253,136],[221,153],[205,181],[189,255],[170,235],[160,197]],[[133,58],[147,57],[153,74],[149,92],[141,109],[136,85]]]}]}"
+      }
+    }
+  ]
+}

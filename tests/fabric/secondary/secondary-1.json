@@ -1,0 +1,102 @@
+{
+  "813d05deff095f457d486be8bcd1632ca769a2bd1652042f6c2a3d64c7a0c96b": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 90,
+      "total_tokens": 710,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 20,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在低头女子长裙右侧的浅灰白色裙褶上，横条的浅灰米白色也能代表裙身成片可见的底料。\"}"
+  },
+  "ebe8d6d870b5e9b126b444c81692e956fa2484ca40e7ab15e8b0f618963b7820": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 95,
+      "total_tokens": 715,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在站立女子腰下的绿色围裙上，横条的灰绿色能代表围裙上清楚可见的成片绿色底料。\"}"
+  },
+  "4d5953f6c6ce9cff703edb7d5f6c8f0b255ee38f5bee6a0ee396cd862bf71e4b": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 95,
+      "total_tokens": 714,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在女子下身浅灰藕色长裙上，横条的灰藕色也能代表裙身成片可见的底料颜色。\"}"
+  },
+  "be6456d06b971f85bc21b596e73470bfadb2f9696ff1999f21a8aab0169daa73": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 95,
+      "total_tokens": 715,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 28,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在站立女子上衣的紫灰色衣袖上，横条的暗紫灰色可代表衣袖上清楚可见的成片底料。\"}"
+  },
+  "f97c1aa1386cd09b974e6b83bfa40f099fb02bb7c16c2a7c5d7612947ff43523": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 84,
+      "total_tokens": 704,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 20,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在坐着女子的浅粉灰色长裙上，底部色样也能代表裙身大面积可见的粉灰色底料。\"}"
+  }
+}

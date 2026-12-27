@@ -1,0 +1,716 @@
+{
+  "archive": "1ff02e85f1778b32904eb5fdeb32408f9ec8ab5f269b31ba3de352be9ae1ecfe",
+  "html": "4dc9ed800521666748cda31e6c87db0b49d24588a05660a847431f913b82bb4e",
+  "cached": 44,
+  "changed": 10,
+  "rows": [
+    {
+      "id": "B01",
+      "number": "072",
+      "state": "ready",
+      "cue": "坐着的女子身上的外袍",
+      "changed": false,
+      "old": [
+        725,
+        883
+      ],
+      "sample": [
+        725,
+        883
+      ],
+      "original": "#32447B",
+      "color": "#32447B",
+      "steps": 12,
+      "score": 99.4
+    },
+    {
+      "id": "B02",
+      "number": "087",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B03",
+      "number": "067",
+      "state": "ready",
+      "cue": "站着的女子身上的外衣",
+      "changed": false,
+      "old": [
+        272,
+        682
+      ],
+      "sample": [
+        272,
+        682
+      ],
+      "original": "#DDC077",
+      "color": "#DDC077",
+      "steps": 14,
+      "score": 99.7
+    },
+    {
+      "id": "B04",
+      "number": "089",
+      "state": "ready",
+      "cue": "画中的女子身上的长裙",
+      "changed": false,
+      "old": [
+        101,
+        790
+      ],
+      "sample": [
+        101,
+        790
+      ],
+      "original": "#44804D",
+      "color": "#44804D",
+      "steps": 13,
+      "score": 99.5
+    },
+    {
+      "id": "B05",
+      "number": "068",
+      "state": "ready",
+      "cue": "中间偏左的女子身上的外衣",
+      "changed": true,
+      "old": [
+        732,
+        589
+      ],
+      "sample": [
+        782,
+        484
+      ],
+      "original": "#2D7D61",
+      "color": "#2C7C66",
+      "steps": 11,
+      "score": 100
+    },
+    {
+      "id": "B06",
+      "number": "080",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B07",
+      "number": "069",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B08",
+      "number": "064",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B09",
+      "number": "073",
+      "state": "ready",
+      "cue": "最左边的女子身上的上衣",
+      "changed": false,
+      "old": [
+        297,
+        524
+      ],
+      "sample": [
+        297,
+        524
+      ],
+      "original": "#AB606F",
+      "color": "#AB606F",
+      "steps": 18,
+      "score": 99
+    },
+    {
+      "id": "B10",
+      "number": "083",
+      "state": "ready",
+      "cue": "最下方的女子身上的外衣",
+      "changed": true,
+      "old": [
+        877,
+        625
+      ],
+      "sample": [
+        831,
+        500
+      ],
+      "original": "#C76A7D",
+      "color": "#C6697C",
+      "steps": 15,
+      "score": 99.2
+    },
+    {
+      "id": "B11",
+      "number": "091",
+      "state": "ready",
+      "cue": "最右边站着的女子身上的外衣",
+      "changed": true,
+      "old": [
+        1048,
+        566
+      ],
+      "sample": [
+        1076,
+        423
+      ],
+      "original": "#C67488",
+      "color": "#C67387",
+      "steps": 16,
+      "score": 99
+    },
+    {
+      "id": "B12",
+      "number": "065",
+      "state": "ready",
+      "cue": "坐着的女子身上的上衣",
+      "changed": false,
+      "old": [
+        440,
+        781
+      ],
+      "sample": [
+        440,
+        781
+      ],
+      "original": "#A97975",
+      "color": "#A97975",
+      "steps": 15,
+      "score": 99.2
+    },
+    {
+      "id": "B13",
+      "number": "074",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B14",
+      "number": "075",
+      "state": "ready",
+      "cue": "伸手的女子身上的外衣",
+      "changed": false,
+      "old": [
+        655,
+        472
+      ],
+      "sample": [
+        655,
+        472
+      ],
+      "original": "#0E486E",
+      "color": "#0E486E",
+      "steps": 12,
+      "score": 99
+    },
+    {
+      "id": "B15",
+      "number": "078",
+      "state": "ready",
+      "cue": "右边坐着的女子身上的上衣",
+      "changed": false,
+      "old": [
+        550,
+        870
+      ],
+      "sample": [
+        550,
+        870
+      ],
+      "original": "#8A2E3D",
+      "color": "#8A2E3D",
+      "steps": 18,
+      "score": 99
+    },
+    {
+      "id": "B16",
+      "number": "086",
+      "state": "ready",
+      "cue": "下方的女子身上的外袍",
+      "changed": false,
+      "old": [
+        1148,
+        460
+      ],
+      "sample": [
+        1148,
+        460
+      ],
+      "original": "#973C3B",
+      "color": "#973C3B",
+      "steps": 15,
+      "score": 99.2
+    },
+    {
+      "id": "B17",
+      "number": "088",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B18",
+      "number": "062",
+      "state": "held",
+      "cue": "站着的女子身上的外袍",
+      "changed": true,
+      "old": [
+        415,
+        855
+      ],
+      "sample": [
+        351,
+        624
+      ],
+      "original": "#277173",
+      "color": "#2E7273",
+      "steps": 10,
+      "score": 99.3
+    },
+    {
+      "id": "B19",
+      "number": "071",
+      "state": "held",
+      "cue": "中间偏右坐着的女子身上的外袍",
+      "changed": true,
+      "old": [
+        736,
+        551
+      ],
+      "sample": [
+        715,
+        454
+      ],
+      "original": "#236C5E",
+      "color": "#1F685A",
+      "steps": 12,
+      "score": 99.2
+    },
+    {
+      "id": "B20",
+      "number": "082",
+      "state": "ready",
+      "cue": "画中的女子身上的外袍",
+      "changed": true,
+      "old": [
+        480,
+        1084
+      ],
+      "sample": [
+        468,
+        657
+      ],
+      "original": "#1959B9",
+      "color": "#1E59B9",
+      "steps": 16,
+      "score": 99
+    },
+    {
+      "id": "B21",
+      "number": "084",
+      "state": "ready",
+      "cue": "画中的女子身上的外袍",
+      "changed": false,
+      "old": [
+        766,
+        785
+      ],
+      "sample": [
+        766,
+        785
+      ],
+      "original": "#9E6B36",
+      "color": "#9E6B36",
+      "steps": 11,
+      "score": 99
+    },
+    {
+      "id": "B22",
+      "number": "085",
+      "state": "ready",
+      "cue": "坐着的女子身上的外袍",
+      "changed": false,
+      "old": [
+        716,
+        544
+      ],
+      "sample": [
+        716,
+        544
+      ],
+      "original": "#274E72",
+      "color": "#274E72",
+      "steps": 11,
+      "score": 99.7
+    },
+    {
+      "id": "B23",
+      "number": "076",
+      "state": "ready",
+      "cue": "最右边的女子身上的外衣",
+      "changed": true,
+      "old": [
+        990,
+        647
+      ],
+      "sample": [
+        1019,
+        502
+      ],
+      "original": "#BA6A4F",
+      "color": "#BA6A50",
+      "steps": 13,
+      "score": 99.3
+    },
+    {
+      "id": "B24",
+      "number": "081",
+      "state": "ready",
+      "cue": "左边伸手的女子身上的外袍",
+      "changed": true,
+      "old": [
+        828,
+        602
+      ],
+      "sample": [
+        848,
+        487
+      ],
+      "original": "#A83F58",
+      "color": "#AE5164",
+      "steps": 17,
+      "score": 99
+    },
+    {
+      "id": "B25",
+      "number": "066",
+      "state": "ready",
+      "cue": "最右边坐着的女子身上的长裙",
+      "changed": true,
+      "old": [
+        1128,
+        946
+      ],
+      "sample": [
+        1142,
+        884
+      ],
+      "original": "#9E8469",
+      "color": "#9C8567",
+      "steps": 11,
+      "score": 99
+    },
+    {
+      "id": "B26",
+      "number": "077",
+      "state": "ready",
+      "cue": "画中的女子身上的披风",
+      "changed": false,
+      "old": [
+        677,
+        1080
+      ],
+      "sample": [
+        677,
+        1080
+      ],
+      "original": "#E1C05F",
+      "color": "#E1C05F",
+      "steps": 13,
+      "score": 99.1
+    },
+    {
+      "id": "B27",
+      "number": "079",
+      "state": "ready",
+      "cue": "最上方俯身的女子身上的外衣",
+      "changed": false,
+      "old": [
+        612,
+        482
+      ],
+      "sample": [
+        612,
+        482
+      ],
+      "original": "#555570",
+      "color": "#555570",
+      "steps": 13,
+      "score": 99.4
+    },
+    {
+      "id": "B28",
+      "number": "090",
+      "state": "ready",
+      "cue": "坐着的女子身上的外袍",
+      "changed": false,
+      "old": [
+        292,
+        883
+      ],
+      "sample": [
+        292,
+        883
+      ],
+      "original": "#AC4A49",
+      "color": "#AC4A49",
+      "steps": 11,
+      "score": 99
+    },
+    {
+      "id": "B29",
+      "number": "070",
+      "state": "skipped",
+      "cue": null,
+      "changed": false
+    },
+    {
+      "id": "B30",
+      "number": "063",
+      "state": "ready",
+      "cue": "最右边的女子身上的外衣",
+      "changed": true,
+      "old": [
+        687,
+        584
+      ],
+      "sample": [
+        704,
+        471
+      ],
+      "original": "#3C6A8B",
+      "color": "#3E6B8A",
+      "steps": 15,
+      "score": 99.3
+    }
+  ],
+  "requests": [
+    {
+      "hash": "0dae397460ec9ac57c3c60a06b190b843f5c03c1adab3f42864093cba7ae5c34",
+      "id": "B01",
+      "stage": "scene"
+    },
+    {
+      "hash": "482314d1791256cd2bcde3767566a246290d055bd18e244fac022795698afbdd",
+      "id": "B02",
+      "stage": "scene"
+    },
+    {
+      "hash": "2d9ab1b3bdd6d87ff97010a58ca0eab2099df4970487f4fea3f950e4989739cd",
+      "id": "B03",
+      "stage": "scene"
+    },
+    {
+      "hash": "ed0f5cca4e333690ad94272ac29a6541b2c4f843e9ec3e583cfe775b6c2b8fd5",
+      "id": "B03",
+      "stage": "roles"
+    },
+    {
+      "hash": "fb7fb3f8bf397c3f8a9572eb5c9eae24e58475959fe3bba0f83d09135d0c7fa2",
+      "id": "B04",
+      "stage": "scene"
+    },
+    {
+      "hash": "72293ae6b3b2e53bfdceb0a3d487b6da3a169c099cc55977c9b6a043f44ebc73",
+      "id": "B04",
+      "stage": "roles"
+    },
+    {
+      "hash": "f8ae1a312cebebec8ad26e7321f64d8d64dd4c993b257f73b0c3674567c801d7",
+      "id": "B05",
+      "stage": "scene"
+    },
+    {
+      "hash": "75735eab4d0e3753f3f826289a2f1e966c2f5cf3ad5972006a2d50503f02887c",
+      "id": "B05",
+      "stage": "roles"
+    },
+    {
+      "hash": "b8294b190799b4fe919f0a7cfd71ee8672a0c0b77170d0110d80a8a59c30599d",
+      "id": "B06",
+      "stage": "scene"
+    },
+    {
+      "hash": "9a2ac0da1ebf30e9b4ca2263cb4f40a1836c7343e20dda045f77843edfb299bd",
+      "id": "B07",
+      "stage": "scene"
+    },
+    {
+      "hash": "1c208222daeca01b3a879cddba83ae8bc7be6929a09a01344bfe18cb9ce7af35",
+      "id": "B08",
+      "stage": "scene"
+    },
+    {
+      "hash": "d02851884373e3821413431d564b29c2f49fef4ee12c67f97370e1f0e6f570d0",
+      "id": "B09",
+      "stage": "scene"
+    },
+    {
+      "hash": "21b77f3337ebc03f68c2c9eadb8b3b4b54652536fbe83bdf4274a001c4f88aa5",
+      "id": "B09",
+      "stage": "roles"
+    },
+    {
+      "hash": "9508e8f34a6b6f879b7f47cbf6b9ae54081daeff577f17a6557dd0a95dd07dbe",
+      "id": "B10",
+      "stage": "scene"
+    },
+    {
+      "hash": "7f13b533308d3d160ef197c67a2731e35f34805e4279b1e5c17bfe34b62c5c2e",
+      "id": "B10",
+      "stage": "roles"
+    },
+    {
+      "hash": "709ed098b1b235596a39ae540a615fa910e46591535cedcdbbadc07e6e0ce0b4",
+      "id": "B11",
+      "stage": "scene"
+    },
+    {
+      "hash": "85158d2662fce4bf9748910a07efeff82efe5214fb3ad2188fb23b47e840b037",
+      "id": "B11",
+      "stage": "roles"
+    },
+    {
+      "hash": "62170dd89223334cbfeac5634ce4cbc474b575568d9ad18e1cb499880f6e89b4",
+      "id": "B12",
+      "stage": "scene"
+    },
+    {
+      "hash": "5f9670fb19da7645bddcaaf04c7f95892bfe1efb9d29cee5cf33a00d4ead6aff",
+      "id": "B13",
+      "stage": "scene"
+    },
+    {
+      "hash": "d1a11cf85ff3325aa14161746828e67ed2577eab708c7031036a621b54eddf07",
+      "id": "B14",
+      "stage": "scene"
+    },
+    {
+      "hash": "afb65872cac2b717a6e0375fb1fa3351d110798b4debdf24d35c3cbe0b174386",
+      "id": "B15",
+      "stage": "scene"
+    },
+    {
+      "hash": "f23405ecac3a0bb1fb567a1a003898279dfc741fd9cc46bd400875999c98daa1",
+      "id": "B15",
+      "stage": "roles"
+    },
+    {
+      "hash": "8ccce7c78ce9d9c0aa285847338349dd2c538480aff5f36b429167215023ea5c",
+      "id": "B16",
+      "stage": "scene"
+    },
+    {
+      "hash": "c58fd2e602080742223edb0fba253ce87c05ad29e473e4943593b16be7455423",
+      "id": "B16",
+      "stage": "roles"
+    },
+    {
+      "hash": "cabf0fa5f14f5edb24302597361eaa5e2ad7166665839a73bebcdc67facd79dd",
+      "id": "B17",
+      "stage": "scene"
+    },
+    {
+      "hash": "1becb3792ce2f846d7cf171ccd6d276f6e1c91ae7788be3be0b1f98384f75937",
+      "id": "B18",
+      "stage": "scene"
+    },
+    {
+      "hash": "a0c575eb9f13331235fc4ddf7e5c9b0db7f01955f65bd39a49e381b12ad0ff8c",
+      "id": "B19",
+      "stage": "scene"
+    },
+    {
+      "hash": "f2ff00507994652d848e5c4b2413af365429a3fdc352f0cb482aaa0d09def34b",
+      "id": "B19",
+      "stage": "roles"
+    },
+    {
+      "hash": "3c82fb124e470def65b180ff56d8ab1e9b740243345c24d8314a34aac5e1a3bc",
+      "id": "B20",
+      "stage": "scene"
+    },
+    {
+      "hash": "df6de4dd4a1bc146f113d1d1cf22f7083aeba582e64644b7c9569cffd9fc6fb2",
+      "id": "B21",
+      "stage": "scene"
+    },
+    {
+      "hash": "414d840f7ac2a0aed1737472f3fe21f3febb8d9ba483befca958a593cba34e9a",
+      "id": "B22",
+      "stage": "scene"
+    },
+    {
+      "hash": "5c752911a163893be514fe80d238b206d4ea77efd0f142c820567f0c01523605",
+      "id": "B23",
+      "stage": "scene"
+    },
+    {
+      "hash": "f077801973c9caa9dcd49b903d4fc90411de8f6811ba47b928d5fe148ed7f644",
+      "id": "B23",
+      "stage": "roles"
+    },
+    {
+      "hash": "5b1395300bd8f09836e65d14cdc80147324d6ef43580f258e4bc73fc9f78001c",
+      "id": "B24",
+      "stage": "scene"
+    },
+    {
+      "hash": "cd261c81e0c89ac7c533bfc23a15bb324053294a3ee821445d12d754f853c10c",
+      "id": "B24",
+      "stage": "roles"
+    },
+    {
+      "hash": "6b01c0c0773dd7434f686cc2c7aa1ad1406a7cf924ac3b62895817165784738d",
+      "id": "B25",
+      "stage": "scene"
+    },
+    {
+      "hash": "97b2e7baee9bb872a1c862fc3d8c107da8e1f042eecf15cdb3ec9edd1e39f304",
+      "id": "B25",
+      "stage": "roles"
+    },
+    {
+      "hash": "b1abac4a4323753e3fbc11bbf5f09623cb04c0ba94e9f0bb70b32277637007b5",
+      "id": "B26",
+      "stage": "scene"
+    },
+    {
+      "hash": "89bbb3aa43a9aa3d94244245b48a9e4d985b71c537af384da7695bfe708889e6",
+      "id": "B27",
+      "stage": "scene"
+    },
+    {
+      "hash": "778ce80df9e12c428241b0e0c530ef8059d1c74e2fb6fc15ec1d392c7b3c3c98",
+      "id": "B27",
+      "stage": "roles"
+    },
+    {
+      "hash": "6c61087ff170252cb50f4be888464daea273db54d56a1a8a82ab62ce0ef2f080",
+      "id": "B28",
+      "stage": "scene"
+    },
+    {
+      "hash": "9525dbcde87ffb3f6073e98d6b8ea9fa1bc5754ab3d5030f75d226ede50958aa",
+      "id": "B29",
+      "stage": "scene"
+    },
+    {
+      "hash": "fb8d17a7bee9b2327325025a0b550d0360f48708c8e1b324f0635f83face46ec",
+      "id": "B30",
+      "stage": "scene"
+    },
+    {
+      "hash": "55c77675abfe9919c2d13b0a98bce6abbba1c2eae046ebfe45f79eba35b1b551",
+      "id": "B30",
+      "stage": "roles"
+    }
+  ]
+}

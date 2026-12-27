@@ -1,0 +1,164 @@
+[
+  {
+    "id": "X01",
+    "file": "载治侧室何佳氏像.jpg",
+    "size": [
+      636,
+      1440
+    ],
+    "sha256": "39f441f0bcb7f3c2e38730856176cf9bfc2fc9f3082bc816a21e4d147bad28fc",
+    "preview": "576cb2d78b15d3f2086d8e1b21d070d21d87737ede4f7dab974f82d2fcd6f1f2",
+    "pixels": "e6ae7fbccdec5249dd06f948715d61672d122f055c3500970e42246e995df254",
+    "versions": {
+      "medium": {
+        "size": [
+          477,
+          1080
+        ],
+        "pixels": "e121d36f4c1b4885e6c15c08cbc8e3857870f470a042b828b314f8ea1934f166"
+      },
+      "small": {
+        "size": [
+          318,
+          720
+        ],
+        "pixels": "cb09ee8eca5b2594809489a2be60b9f70a4d2898e3e307096af77cf680e1a593"
+      }
+    }
+  },
+  {
+    "id": "X02",
+    "file": "孝贤纯皇后朝服像轴.jpg",
+    "size": [
+      861,
+      1440
+    ],
+    "sha256": "059ecaed88b80c7e8e0ceef51537bda19b8efc09ca83270e1453a63ae435233e",
+    "preview": "781a53acacfcb2c930b2854cadf43e047b331870d07a57276d5a39616d2d1534",
+    "pixels": "90e48631cbbca5d889262c31705596ec06d33faf496abc1b03bd007b1bdcdee0",
+    "versions": {
+      "medium": {
+        "size": [
+          646,
+          1080
+        ],
+        "pixels": "906b53034124f4adf4685e7a90a2c8065f070ce53e1b8119ec6ce3ccc042776a"
+      },
+      "small": {
+        "size": [
+          431,
+          720
+        ],
+        "pixels": "a08a74a3146f30639a3bc7cf34683668f581f63034ca77832f3d5bcf2e2a6839"
+      }
+    }
+  },
+  {
+    "id": "X03",
+    "file": "持烟管女子.jpg",
+    "size": [
+      1109,
+      1440
+    ],
+    "sha256": "c37f9e9321824fed02778b33531d18fc438b44202f41b02d3e84d7819773527b",
+    "preview": "2f60192d9e71c47f1a8c3d3fc9a0809e6e38ce9780fc3d576c7cb28982730ce0",
+    "pixels": "42ac025981fe8fb196c8d1ce908c6ae2b1d3eb7af877f23bde4dc84baf41a5b3",
+    "versions": {
+      "medium": {
+        "size": [
+          832,
+          1080
+        ],
+        "pixels": "2016d0d6fadaea83cab932a459744458693d0ced4315ca63c0388d096eb069bc"
+      },
+      "small": {
+        "size": [
+          555,
+          720
+        ],
+        "pixels": "c6d20d702805f8c907eb92bc83ceece0668b054067ade3957fb09a5eff769c08"
+      }
+    }
+  },
+  {
+    "id": "X04",
+    "file": "仕女绕线图.jpg",
+    "size": [
+      1342,
+      1440
+    ],
+    "sha256": "c814bb8483e9caabccdce289f77dd6de46d4b81a6d62d336cc23b181b67a51be",
+    "preview": "18903b5363abdf977f43623f51115073b2a866d0712b43e97584aa7ccd70a9c4",
+    "pixels": "a38433225460541ba9ba9d6d5fafab9adb0f44677249b0a01b1bd9e174d0661a",
+    "versions": {
+      "medium": {
+        "size": [
+          1007,
+          1080
+        ],
+        "pixels": "6c856ae7ac2b856784a8ab2697b86d53aca5e26e3af9a731eb54b4d7301c958b"
+      },
+      "small": {
+        "size": [
+          671,
+          720
+        ],
+        "pixels": "cfedcce0609fa1766f35a010d6e8c4ec18f1175538a0fa4e3ea4585f362de2f5"
+      }
+    }
+  },
+  {
+    "id": "X05",
+    "file": "春燕报喜图.jpg",
+    "size": [
+      847,
+      1440
+    ],
+    "sha256": "fb3ce6de4d5477dd0c7d23764d421c34e044473137228be18ad5a82b171d4546",
+    "preview": "c94a2047a18146e52187002cca26550b6992c5f29b423e070db63e2531bc292c",
+    "pixels": "70009509400622bd065cf6b5cfc90e7d2f4825f0c087ad137ea5f18d78575749",
+    "versions": {
+      "medium": {
+        "size": [
+          635,
+          1080
+        ],
+        "pixels": "30c3ac99134801fc11b430a4e1b4d004f354b2b1178ba7522f18764040eebcb0"
+      },
+      "small": {
+        "size": [
+          424,
+          720
+        ],
+        "pixels": "8731c221023d79dde27c93ba33f4872efad4cd364a2feb32bbc3c7b62c03b9b8"
+      }
+    }
+  },
+  {
+    "id": "X06",
+    "file": "仕女戏婴图.jpg",
+    "size": [
+      1132,
+      1440
+    ],
+    "sha256": "a8ce2c255ce9e5e92f4a7c98f94dc0be56aeed8fc0f7978b4013ee9ca93974be",
+    "preview": "4c4113d628f5df805b640bf6773eb180260381b4a894efce75482fdab777477c",
+    "pixels": "0e52efb749441c905bb5ff779ec940358e01cd42f475cdd547b23998d230505d",
+    "versions": {
+      "medium": {
+        "size": [
+          849,
+          1080
+        ],
+        "pixels": "1c6fb326fe7181c8dc84804a28eaa9d5b9e37c1a289a483be34ef2547d1ba4de"
+      },
+      "small": {
+        "size": [
+          566,
+          720
+        ],
+        "pixels": "fe9ed8f9e91449975555ce322be37c4a9588d0c43976147564a30c53cac6cea7"
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "cloak", "name": "朱红披风", "color": "#AA4A37", "taps": [0, 4, 4, 5, 5, 5], "score": 99.6},
+  {"id": "comb", "name": "明黄发饰", "color": "#E1C14E", "taps": [1, 1, 1, 6, 6, 7], "score": 99},
+  {"id": "royal", "name": "藏蓝绣袖", "color": "#1A4871", "taps": [3, 3, 3, 4, 7, 7], "score": 99.6},
+  {"id": "apron", "name": "豆绿围裙", "color": "#84A771", "taps": [1, 2, 2, 5, 5, 6, 6], "score": 99},
+  {"id": "peony", "name": "桃粉簪花", "color": "#D69F9F", "taps": [4, 5, 6, 6, 7], "score": 99},
+  {"id": "border", "name": "松绿裙边", "color": "#435B44", "taps": [1, 3, 7, 7], "score": 99.2},
+  {"id": "jacket", "name": "橘红外衫", "color": "#E6704C", "taps": [0, 1, 4, 6], "score": 99.4},
+  {"id": "knot", "name": "湖蓝绳结", "color": "#5491A9", "taps": [3, 6, 7], "score": 99.8},
+  {"id": "brocade", "name": "枣红衣摆", "color": "#662A2A", "taps": [0, 0, 4, 4, 7, 7, 7], "score": 100},
+  {"id": "lilac", "name": "藕紫衣袖", "color": "#987686", "taps": [0, 3, 4, 4, 6, 6, 7], "score": 99.4}
+]

@@ -1,0 +1,158 @@
+{
+  "33": {
+    "job": {
+      "focus": [
+        246,
+        537,
+        755,
+        431
+      ],
+      "size": [
+        755,
+        431
+      ],
+      "points": "252,278|727,590",
+      "index": 1
+    },
+    "key": "d645b6d8fc28fa67394de6629841fe204db06a95c2f3cdc74960644377d5365e",
+    "hash": "104155883d4162952981dda7f7b4a5133635a3000243a638801f9c9c81620819",
+    "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+    "reply": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 661,
+        "completion_tokens": 141,
+        "total_tokens": 802,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 84,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿双腿分成前后交叠两筒，各有独立裤脚并露出鞋尖。\",\"label\":\"裤装\"}"
+    }
+  },
+  "34": {
+    "job": {
+      "focus": [
+        246,
+        542,
+        757,
+        426
+      ],
+      "size": [
+        757,
+        426
+      ],
+      "points": "253,281|721,527",
+      "index": 3
+    },
+    "key": "be358647bef8af858f9579435768768ccfc3f716d37274c3dbb70c7b3e4d2f08",
+    "hash": "c21be4ec546440f90aa2638f555bc5fae83694df0db9ff59575791b20c68314d",
+    "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+    "reply": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 661,
+        "completion_tokens": 176,
+        "total_tokens": 837,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 120,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"蓝布沿两腿分别延伸，右侧与右下各见独立裤口及露出的鞋尖。\",\"label\":\"裤装\"}"
+    }
+  },
+  "35": {
+    "job": {
+      "focus": [
+        250,
+        532,
+        754,
+        436
+      ],
+      "size": [
+        754,
+        436
+      ],
+      "points": "249,275|711,549",
+      "index": 2
+    },
+    "key": "8198a22fefd8620d812c0c54e6d1004f9be31a7b4ebc0851bcfcfe2bd3f93e2b",
+    "hash": "15cd635587c7edc20c4a468da8e6722aeb8f9427d332f93c31e7048c4be5e493",
+    "pixels": "8bd349451421f5065e049323d7eef574cb9664a592173339bd8c57acd6812e0e",
+    "reply": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 661,
+        "completion_tokens": 163,
+        "total_tokens": 824,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 112,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两腿布料前后交叠，右侧可见上下两个独立裤脚。\",\"label\":\"裤装\"}"
+    }
+  },
+  "37": {
+    "job": {
+      "focus": [
+        184,
+        398,
+        568,
+        328
+      ],
+      "size": [
+        568,
+        328
+      ],
+      "points": "256,275|718,569",
+      "index": 1
+    },
+    "key": "436094d561b464e6ba7ca815f44cdc6e7f9a1d2374ba51c1fc57ba81baaf885a",
+    "hash": "b8eecc19ef898b51231240783d31bbd137358603bab19296146feb97eb6c5a6f",
+    "pixels": "27eba116951c636502ffaafda324490f86fc66634cb4e054d5b8188667e5d7c1",
+    "reply": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 495,
+        "completion_tokens": 238,
+        "total_tokens": 733,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 188,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"structure\":\"分腿双筒\",\"evidence\":\"两腿布料前后交叠，分别延伸至两个独立裤脚。\",\"label\":\"裤装\"}"
+    }
+  }
+}

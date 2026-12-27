@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>妈妈的新衣 · 试玩看板</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: light;
+        --green: #143e3b;
+        --red: #a52720;
+        --muted: #735a40;
+        --gold: #dcc7a5;
+        --paper: #fffaf0;
+        --serif: "Noto Serif CJK SC", "Songti SC", "STSong", serif;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        color: var(--green);
+        background: #f6f0e2;
+        font:
+          15px/1.65 system-ui,
+          "PingFang SC",
+          "Microsoft YaHei",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        width: min(1060px, 93%);
+        margin: 0 auto 50px;
+      }
+      header,
+      .row,
+      .buttons,
+      .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header {
+        margin-bottom: 20px;
+        padding: 15px 0;
+        border-bottom: 1px solid #bc9e70;
+      }
+      .brand {
+        font: 700 21px var(--serif);
+        letter-spacing: 0.14em;
+        color: var(--red);
+      }
+      #mode {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        line-height: 1.45;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(27px, 4vw, 36px);
+      }
+      h2 {
+        font-size: 21px;
+      }
+      h3 {
+        font-size: 16px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      .muted,
+      small {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      b {
+        font-weight: 600;
+      }
+      button,
+      input,
+      textarea,
+      select {
+        font: inherit;
+        color: inherit;
+        min-height: 42px;
+        border: 1px solid #d5bd98;
+        border-radius: 7px;
+        background: #fffcf5;
+        padding: 7px 13px;
+      }
+      button,
+      select {
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button:hover,
+      select:hover {
+        border-color: #a47738;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible,
+      input:focus-visible {
+        outline: 2px solid #be9047;
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .primary {
+        background: var(--red);
+        color: #fff3dc;
+        border-color: #942219;
+      }
+      #load {
+        margin-top: 15px;
+        padding: 12px 18px;
+        background: var(--paper);
+        border: 1px solid var(--gold);
+        border-radius: 11px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 16px;
+        min-height: 36px;
+        line-height: 36px;
+      }
+      textarea {
+        display: block;
+        width: 100%;
+        height: 78px;
+        resize: vertical;
+        font-size: 16px;
+        margin: 9px 0;
+      }
+      #prompt {
+        color: #8f2b21;
+        font-size: 14px;
+      }
+      .buttons {
+        justify-content: flex-start;
+        gap: 8px;
+      }
+      #sampleFlag {
+        background: #ffefd4;
+        border-radius: 7px;
+        color: #8f4216;
+        padding: 10px 12px;
+        border: 1px solid #d5af6d;
+        margin: 12px 0;
+      }
+      #summary {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin: 18px 0 12px;
+      }
+      #summary > div,
+      .board {
+        padding: 18px 19px;
+        background: var(--paper);
+        border: 1px solid var(--gold);
+        border-radius: 11px;
+        min-width: 0;
+      }
+      #summary strong {
+        font:
+          600 clamp(26px, 3vw, 34px)/1.35 Georgia,
+          "Songti SC",
+          serif;
+        color: #993028;
+        display: block;
+        margin: 7px 0 5px;
+      }
+      #summary small {
+        display: block;
+        line-height: 1.5;
+      }
+      #summary > div:first-child {
+        color: #fff0d4;
+        background: #143d39;
+        border-color: #143d39;
+        outline: 1px solid #e6c28377;
+        outline-offset: -6px;
+      }
+      #summary > div:first-child small,
+      #summary > div:first-child strong {
+        color: #ffe8b9;
+      }
+      .charts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      .bars {
+        margin: 14px 0 11px;
+      }
+      .bar {
+        display: grid;
+        grid-template-columns: 98px auto 54px;
+        gap: 9px;
+        align-items: center;
+        margin: 9px 0;
+        font-size: 14px;
+      }
+      .bar > span:last-child {
+        text-align: right;
+        font-weight: 600;
+      }
+      .track {
+        height: 13px;
+        border-radius: 3px;
+        background: #ede2cc;
+      }
+      .fill {
+        height: 100%;
+        background: #297162;
+        border-radius: 3px;
+      }
+      #steps .fill {
+        background: #b55236;
+      }
+      .board .muted {
+        margin: 7px 0 0;
+      }
+      .wrap {
+        overflow: auto;
+        max-height: 520px;
+        overscroll-behavior: contain;
+      }
+      table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: 14px;
+        text-align: right;
+        white-space: nowrap;
+        margin-top: 8px;
+      }
+      td,
+      th {
+        padding: 10px 9px;
+        border-bottom: 1px solid #e7d8be;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        position: sticky;
+        left: 0;
+        background: var(--paper);
+        z-index: 1;
+      }
+      th {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: #f3e7d0;
+      }
+      th:first-child {
+        z-index: 3;
+        background: #f3e7d0;
+      }
+      td:nth-child(3) {
+        font-weight: 700;
+        color: var(--red);
+      }
+      td i {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 1px solid #76523133;
+        border-radius: 50%;
+        margin-right: 7px;
+        vertical-align: -2px;
+      }
+      #none {
+        padding: 22px;
+        text-align: center;
+        color: #775e45;
+      }
+      footer {
+        margin-top: 16px;
+        border-top: 1px solid var(--gold);
+        padding: 10px 1px 5px;
+      }
+      #admin {
+        padding-top: 10px;
+        margin-top: 8px;
+        border-top: 1px solid var(--gold);
+      }
+      #admin input {
+        max-width: 100%;
+        font-size: 16px;
+      }
+      #clear {
+        color: var(--red);
+      }
+      #prompt:empty {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        #summary {
+          grid-template-columns: 1fr 1fr;
+        }
+        .charts {
+          grid-template-columns: 1fr;
+        }
+        #summary > div,
+        .board {
+          padding: 14px;
+        }
+        #summary small,
+        .muted {
+          font-size: 13px;
+        }
+        .brand {
+          font-size: 18px;
+        }
+        header {
+          margin-bottom: 14px;
+        }
+        #mode {
+          font-size: 13px;
+        }
+        #load {
+          padding: 9px 13px;
+        }
+        .bar {
+          grid-template-columns: 94px auto 40px;
+          gap: 6px;
+        }
+        #summary strong {
+          font-size: 26px;
+        }
+        button,
+        select {
+          padding: 7px 10px;
+        }
+        #source {
+          font-size: 14px;
+        }
+        #summary h3 {
+          font-size: 15px;
+        }
+        #summary {
+          gap: 7px;
+        }
+        h2 {
+          font-size: 19px;
+        }
+        #load button {
+          font-size: 14px;
+        }
+        td,
+        th {
+          padding: 8px 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand">画个中国年</span
+        ><span id="mode">妈妈的新衣　·　35 题</span>
+      </header>
+      <div class="row">
+        <h1>试玩看板</h1>
+        <div class="buttons">
+          <select id="source" aria-label="筛选小记">
+            <option value="all">全部浏览器</option>
+            <option value="new">新玩家</option>
+            <option value="old">有旧进度</option>
+          </select>
+          <button id="sample">看示例</button>
+        </div>
+      </div>
+      <p id="sampleFlag" hidden>
+        正在看虚构的演示数据。这些数字不会计入真实小记。
+      </p>
+      <details id="load" open>
+        <summary id="loadTitle">导入朋友的试玩小记</summary>
+        <p class="muted">
+          让朋友在游戏里打开「丹青谱 →
+          试玩小记」，点「复制小记给作者」发给你。这里可以一次粘贴多条消息。也可以点开朋友发来的回执链接，再确认导入。
+        </p>
+        <textarea
+          id="codes"
+          aria-label="试玩小记回执"
+          placeholder="粘贴含 DQ1. 或 DQ2. 的消息、回执链接…"
+        ></textarea>
+        <div class="buttons">
+          <button id="import" class="primary">导入小记</button>
+          <button id="files">从文件导入</button>
+          <input id="picker" hidden multiple type="file" accept=".txt,.json" />
+          <button id="backup">备份小记</button
+          ><button id="clear">清空本机看板</button>
+        </div>
+        <p class="muted">
+          手动导入只保存在本机。用同一个浏览器打开看板，重复导入会保留更新的一份。只提取回执，不保存聊天文字。
+        </p>
+        <section id="admin" hidden>
+          <h3>读取测试服</h3>
+          <p class="muted">
+            服务端汇总只在本页显示，刷新后需重新读取。不会把管理口令写入浏览器存储。
+          </p>
+          <div class="buttons">
+            <input
+              id="password"
+              type="password"
+              autocomplete="off"
+              placeholder="管理口令"
+              aria-label="管理口令"
+            /><button id="fetch">读取自愿同步的小记</button
+            ><button id="disconnect" hidden>关闭服务端数据</button>
+          </div>
+        </section>
+      </details>
+      <p id="prompt" role="status"></p>
+      <div id="summary"></div>
+      <div class="charts">
+        <section class="board">
+          <h2>好友同题</h2>
+          <div class="bars" id="visits"></div>
+          <p class="muted" id="socialNote"></p>
+        </section>
+        <section class="board">
+          <h2>每日印记</h2>
+          <div class="bars" id="dayPlayers"></div>
+          <p class="muted" id="dailyNote"></p>
+          <p class="muted">
+            按小记份数计。普通题碰上今日色，交卷也能盖印。跨日盖印不要求连续，旧版回执不含日印。
+          </p>
+        </section>
+        <section class="board">
+          <h2>每次试玩交了几题</h2>
+          <div class="bars" id="depths"></div>
+          <p class="muted" id="depthNote"></p>
+          <details hidden id="firstVisits">
+            <summary>查看首次试玩的具体题数</summary>
+            <p class="muted">
+              每份小记只计首次试玩，按上次回传时已交卷的题数统计。仍在玩的朋友也在其中。
+            </p>
+            <div class="bars" id="firstDetails"></div>
+          </details>
+        </section>
+        <section class="board">
+          <h2>差一点时，还会继续吗？</h2>
+          <div class="bars" id="steps"></div>
+          <p class="muted" id="follow"></p>
+        </section>
+      </div>
+      <section class="board">
+        <div class="row">
+          <h2>哪些题容易卡住</h2>
+          <div class="buttons">
+            <select id="sort" aria-label="排序规则">
+              <option value="retries">重试次数多</option>
+              <option value="repeaters">重试人数多</option>
+              <option value="retryRate">重试率高</option>
+              <option value="near">接近 99% 次数多</option>
+              <option value="skipped">跳过多</option>
+              <option value="cleared">重调多</option>
+              <option value="people">提交人数多</option>
+              <option value="saved">收藏多</option></select
+            ><button id="csv">导出表格</button>
+          </div>
+        </div>
+        <p class="muted" id="insight"></p>
+        <div class="wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>衣物</th>
+                <th>交卷人数</th>
+                <th>重试次数</th>
+                <th>重试人数</th>
+                <th>重试率</th>
+                <th>重调</th>
+                <th>跳过</th>
+                <th>差一点</th>
+                <th>接着画</th>
+                <th>再交卷</th>
+                <th>补到 99%</th>
+                <th>收藏</th>
+                <th>溢出</th>
+                <th>展示</th>
+                <th>提交</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div id="none">还没有题目记录</div>
+        </div>
+      </section>
+      <footer>
+        <details>
+          <summary>统计说明</summary>
+          <p>
+            一份小记代表一个浏览器里的随机编号。清除记录或更换浏览器会产生新编号。新玩家指开始记录时没有游戏成绩和旧藏的浏览器。没有主动回传或同意同步的试玩不会出现在这里。
+          </p>
+          <p>
+            同一浏览器间隔 30
+            分钟无操作后再次打开或操作算新一次试玩。每次按提交过的不同题目数统计，尚未结束的试玩也计入。重试指同一题首次提交后，重新动笔再交卷。重试率是重试人数占交卷人数的比例，样本少时请结合人数看。跳过指本题最高分还没到
+            99% 就进入下一题或成绩单。
+          </p>
+          <p>
+            差一点指提交时处于 98.0% 到
+            98.9%。接着画须在「接着调」后真正落笔。补到 99%
+            指沿用这碟颜色再次提交时达标。每次提交单独计数。清空重调或换题即结束本次追踪。
+          </p>
+          <p>
+            首次收藏用时从新版题面加载完成时开始算，只统计没有旧进度且已收藏的浏览器。后台时间不计，连续无操作最多计
+            60
+            秒。次日按玩家设备的当地日历计算。只在第一天收到回执时，无法判断是否回访。
+          </p>
+        </details>
+        <p class="muted" id="origin"></p>
+      </footer>
+    </main>
+    <script>
+      /*DASHBOARD*/
+    </script>
+  </body>
+</html>

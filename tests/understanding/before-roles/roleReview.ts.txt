@@ -1,0 +1,39 @@
+import type { Scene, Person } from "./scene.ts";
+export type Review = {
+  ids: number[];
+  roles: { clue: string; kind: Person["kind"] }[];
+};
+export function reviewPositions(people: Person[]) {
+  if (people.length > 12 || !people.some((p) => p.kind !== "女子")) return null;
+  return people.map((p) => p.face.join(",")).join("|");
+}
+// Only used when there is no crowded-face check. Re-evaluate the narrative
+// role without disclosing the first answer. A contradictory second answer
+// cannot turn a child's outfit into an eligible dye source.
+export function applyRoleReview(initial: Scene, review: Review): Scene {
+  if (
+    review.ids.length !== initial.people.length ||
+    review.roles.length !== review.ids.length ||
+    review.ids.some((id, i) => initial.people[i].id !== id)
+  )
+    throw Error("角色编号不一致");
+  const challenged = new Set<number>();
+  const people = initial.people.map((p, i) => {
+    const { kind } = review.roles[i];
+    if (kind === p.kind) return p;
+    // A missing classification may be filled; opposite classifications
+    // are a conflict. Do not equate an unknown with an opposing vote.
+    if (p.kind === "未明") return { ...p, kind, modelKind: p.kind };
+    // Lack of consensus on a theme participant is a reason to abstain.
+    if (kind === "女子" || p.kind === "女子") {
+      challenged.add(p.id);
+      return { ...p, kind: "未明" as const, modelKind: p.kind };
+    }
+    if (kind === "未明") return p;
+    return { ...p, kind, modelKind: p.kind };
+  });
+  const regions = initial.regions.map((g) =>
+    challenged.has(g.owner!) ? { ...g, excluded: "角色判断不一致" } : g,
+  );
+  return { people, regions };
+}

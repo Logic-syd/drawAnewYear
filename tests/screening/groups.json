@@ -1,0 +1,2170 @@
+{
+  "receipts": {
+    "130912167c1407f692d407585fd3d5afc8d428f10c3e144cc4a90825176bd2b3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 458,
+        "total_tokens": 1425,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 392,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"着长袍，成人身量，端坐伸手对弈\",\"kind\":\"男子\"},{\"clue\":\"着长袍，成人身量，倚桌托腮观棋\",\"kind\":\"男子\"}]}"
+    },
+    "6c805216113838c8850e34dd959e57e57456408b3ffda75086ab600ef7b082b0": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 697,
+        "completion_tokens": 252,
+        "total_tokens": 949,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 181,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"头大身短，剃发着长袍坐墩伸手对弈\",\"kind\":\"孩童\"},{\"clue\":\"头大身短，蜷腿坐墩托腮看棋\",\"kind\":\"孩童\"}]}"
+    },
+    "aacde846db037d6c6ea4159f2866f7f58a31b8d439203b3031415fcefa65c661": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 319,
+        "total_tokens": 1286,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 247,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"剃额蓄发，着长袍端坐，伸手落子\",\"kind\":\"男子\"},{\"clue\":\"剃额蓄发，着蓝袍屈膝倚桌对弈\",\"kind\":\"男子\"}]}"
+    },
+    "c3d0cafe89f562364f3c4ae9277d45a63696ca8b7bbcca531670c7e2182247a4": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 560,
+        "total_tokens": 1527,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 490,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"剃额着长袍，独坐桌边伸手对弈\",\"kind\":\"男子\"},{\"clue\":\"剃额着蓝色长袍，独坐凳上托腮观棋\",\"kind\":\"男子\"}]}"
+    },
+    "d34412de68a813a5a8ab0982d59aad3930b12ccef9b5f138fe7891630a1d59db": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 219,
+        "total_tokens": 1186,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 148,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"头大身短，双腿短小，坐墩前伸手对弈\",\"kind\":\"孩童\"},{\"clue\":\"头身比例幼小，蜷腿坐墩托腮观棋\",\"kind\":\"孩童\"}]}"
+    },
+    "0e91a18640729f1465b821a6ea619fdd41b6b5d53949cefbffde744c12e2419e": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 67,
+        "total_tokens": 1178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着曳地长裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"高髻簪花，着长裙独立，抬手近伴者鬓边\",\"kind\":\"女子\"}]}"
+    },
+    "e0b2456d2ce639aff20b7660a673d0fc68c6bde2e37efcf93e6317ec582334d9": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 67,
+        "total_tokens": 819,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，俯身与身旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙独立站立，抬手相依\",\"kind\":\"女子\"}]}"
+    },
+    "ddc42e35d620a04fa31bb59655ec598ea553d7b41968c39235b32a2b596b048a": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 110,
+        "total_tokens": 1221,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 39,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，成人身量俯身持花\",\"kind\":\"女子\"},{\"clue\":\"高髻插花，长裙曳地，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "a97d1ba6216bf2c24fa0423b2b1831378c3f0d490831608befc8d68ee44761e3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 102,
+        "total_tokens": 1213,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，长裙曳地，持花侧首\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，抬手为同伴理鬓\",\"kind\":\"女子\"}]}"
+    },
+    "c182c115668421e0bc967ff5e37412487a02cbc816717a5204a72da2be63257d": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 105,
+        "total_tokens": 1216,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着紫色长衫曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花盘髻，着绿衫长裙，抬手为同伴理鬓\",\"kind\":\"女子\"}]}"
+    },
+    "bb7cacc4bba5dc20ad6d1e976aa8004da381db438c15739d98fb377315e5d206": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 63,
+        "total_tokens": 1030,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花挽髻，穿长裙持扇，独立立于庭前\",\"kind\":\"女子\"},{\"clue\":\"高髻佩花饰，着裙装倚栏观花\",\"kind\":\"女子\"}]}"
+    },
+    "1fb4ba12b46cdf2aa780e5174dfb48b93961c3bb66be396f0e8750900bf95976": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 931,
+        "completion_tokens": 97,
+        "total_tokens": 1028,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 28,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙端坐案前执笔\",\"kind\":\"女子\"},{\"clue\":\"梳髻穿长裙，独立站立双手捧盘侍奉\",\"kind\":\"女子\"}]}"
+    },
+    "9b019b89340677ffe1378380ccbeaf91d8d0ddcb719dbc89ce6503098221f9ad": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 129,
+        "total_tokens": 916,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 57,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"珠饰垂额，披红斗篷着长裙，手持梅枝\",\"kind\":\"女子\"},{\"clue\":\"戴毛沿冠帽，着长裙背负琵琶，独立站立\",\"kind\":\"女子\"}]}"
+    },
+    "f14c89c38890695201f83f817e7337ce1b8f845d38b3be173c1ecab4e0813a4a": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 117,
+        "total_tokens": 1228,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 44,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"梳髻戴发饰，穿蓝色绣衣，坐于舟尾持篙\",\"kind\":\"女子\"},{\"clue\":\"挽高髻穿绿色花衣，独坐舟中手持莲花\",\"kind\":\"女子\"}]}"
+    },
+    "612c3adf909fc26a352df50df8b5dce2468d2ccecad7576dcaf36bb754d0c0a9": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1183,
+        "completion_tokens": 68,
+        "total_tokens": 1251,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1180,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花盘髻，着长裙坐凳怀抱琵琶弹奏\",\"kind\":\"女子\"},{\"clue\":\"梳饰髻着长裙，独坐绣墩横笛吹奏\",\"kind\":\"女子\"}]}"
+    },
+    "7f439b6413759d8634a5b003ba819ec4cb46f65d042b7368250046a0416bcf9e": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 63,
+        "total_tokens": 1030,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花挽髻，着长裙独立俯身持扇\",\"kind\":\"女子\"},{\"clue\":\"挽髻戴花饰，穿宽袖衣倚栏观望\",\"kind\":\"女子\"}]}"
+    },
+    "2ce3cf9d4f0dfe058d754de85c75181ca1f0dff9ad5290f7c215d7e9e1b1e874": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 208,
+        "total_tokens": 1355,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1144,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 135,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙披帛，持剑起舞\",\"kind\":\"女子\"},{\"clue\":\"剃额留侧发，身形幼小，跪地持剑与女子相对\",\"kind\":\"孩童\"}]}"
+    },
+    "51e954a35ee570dda64b1220b7e69964d7fb408e9284d116904e146af0336836": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 111,
+        "total_tokens": 898,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 42,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"戴垂珠冠饰，披红氅，手持梅枝\",\"kind\":\"女子\"},{\"clue\":\"梳鬓髻戴风帽，着长裙，背负琵琶\",\"kind\":\"女子\"}]}"
+    },
+    "e1a7859873ea5c9ceace7badb50e9c09297f5c2d8020200418be0fad80840790": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 65,
+        "total_tokens": 1176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"梳髻戴头饰，着交领长衣，独立坐舟执桨\",\"kind\":\"女子\"},{\"clue\":\"梳高髻着长衣，独立坐于舟首持花\",\"kind\":\"女子\"}]}"
+    },
+    "9c2881c4c5b9bca1d002c635d6f0876dc2a284062933e585413107ae5fabf7f2": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 66,
+        "total_tokens": 1033,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花梳髻着长裙，独立持扇俯身观花\",\"kind\":\"女子\"},{\"clue\":\"高髻簪饰着宽袖衣，倚栏探身看花\",\"kind\":\"女子\"}]}"
+    },
+    "849e3eb646ca10a5f2de7e9091ce2527cd718fbdaf62d54034cea06563ab4bf3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 249,
+        "total_tokens": 1396,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1144,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 177,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙披帛，持剑起舞\",\"kind\":\"女子\"},{\"clue\":\"剃额留侧发，头身比例幼小，跪姿与成人舞剑\",\"kind\":\"孩童\"}]}"
+    },
+    "97017199692f38593d28ea4e00e96692173f7c7b0cdef4081e843c0acacc4c25": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 66,
+        "total_tokens": 853,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"戴垂珠冠饰，着长裙披红氅，持花枝\",\"kind\":\"女子\"},{\"clue\":\"梳双侧发髻，着长裙，背负琵琶侍立\",\"kind\":\"女子\"}]}"
+    },
+    "a879b93763c6e850ea0d4e766304fc79af9d0fa6d00dbd129e3162fbd75e6c84": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 261,
+        "total_tokens": 1372,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 188,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"头裹花巾，身着彩衣，成人身形独坐舟尾\",\"kind\":\"女子\"},{\"clue\":\"梳髻簪饰，着宽袖衣衫，独坐舟中持花\",\"kind\":\"女子\"}]}"
+    },
+    "6b4d6a15dd44503dc9f58ab6c81f7d4c5e848e0d2c8e852bacd1b33697f68c5a": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 807,
+        "completion_tokens": 66,
+        "total_tokens": 873,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"梳高髻穿长裙，独坐凳上持笛吹奏\",\"kind\":\"女子\"},{\"clue\":\"簪饰挽髻穿长裙，独坐抱琵琶弹奏\",\"kind\":\"女子\"}]}"
+    },
+    "72a5a687e7347795f373c3bad542cc3c3b169d132075d7a74934eb1e65a51af8": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 669,
+        "completion_tokens": 61,
+        "total_tokens": 730,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花盘髻，着长裙独立俯身持扇\",\"kind\":\"女子\"},{\"clue\":\"盘髻戴发饰，穿宽袖衣倚案观物\",\"kind\":\"女子\"}]}"
+    },
+    "6d6529b44458d848c0ef0a471eefbf05fe096a307030cb7c60b91889fb7a1e2e": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 641,
+        "completion_tokens": 140,
+        "total_tokens": 781,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 74,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙坐于案前执笔\",\"kind\":\"女子\"},{\"clue\":\"梳髻着长裙，独立案旁双手捧盘\",\"kind\":\"女子\"}]}"
+    },
+    "9d4f49f98daa3daac9f5d4ebd6ee363e413d20aa9608767ebdbcbd525551b966": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 586,
+        "completion_tokens": 106,
+        "total_tokens": 692,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻珠饰，披红色长帔，身着曳地裙装\",\"kind\":\"女子\"},{\"clue\":\"梳髻佩簪，着长裙，身后斜背琵琶\",\"kind\":\"女子\"}]}"
+    },
+    "14e7759cecec48d20045c7c3e08038820c119faf46e0201fadf4c280ec1a1a9b": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 181,
+        "total_tokens": 933,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 112,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"梳髻戴头饰，着束腰长衣坐于舟尾\",\"kind\":\"女子\"},{\"clue\":\"梳高髻穿对襟衣，手持花枝坐在舟中\",\"kind\":\"女子\"}]}"
+    },
+    "1cec284491142495250b491b7de9e68c8fd07d42ccfa1b7c175a8c7ba2a4ca12": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 120,
+        "total_tokens": 1267,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1144,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 44,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪花，着长裙飘带，独立持剑起舞\",\"kind\":\"女子\"},{\"clue\":\"额顶剃发留侧髻，身量幼小，与身旁成人持剑相对\",\"kind\":\"孩童\"}]}"
+    },
+    "3d3d4d8a0925f6caad22f900e94ec865f9198d23c5ce5781b0ff3621d5813fac": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 108,
+        "total_tokens": 1219,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 36,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"梳髻戴头饰，穿交领长衫，双手持篙\",\"kind\":\"女子\"},{\"clue\":\"梳高髻穿花纹衫，独坐舟中手持荷花\",\"kind\":\"女子\"}]}"
+    },
+    "c3ade8c48364f0f7af7c899c582dad90dc86787a01c67f51c72cf57e58e20cc3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 967,
+        "completion_tokens": 67,
+        "total_tokens": 1034,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"戴花饰发髻，着长裙，持扇俯身观花蝶\",\"kind\":\"女子\"},{\"clue\":\"梳饰花高髻，着宽袖长衣，倚栏俯看\",\"kind\":\"女子\"}]}"
+    },
+    "57cae87153618b4de2f50895b2aafe6da9b7b5e97b99045d94afa22181e8f052": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 156,
+        "total_tokens": 1303,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1144,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 84,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着裙披帛，独立持剑起舞\",\"kind\":\"女子\"},{\"clue\":\"额顶剃发留侧髻，身量幼小，与长者对舞\",\"kind\":\"孩童\"}]}"
+    },
+    "5964313ef5b9a3f2fd85bf23c8dde0571bd51b5fefb54c78fe7b40c771e6526a": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 787,
+        "completion_tokens": 195,
+        "total_tokens": 982,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 120,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"戴珠饰冠帽，披红斗篷着长裙，身形修长\",\"kind\":\"女子\"},{\"clue\":\"耳畔梳髻，着纹饰长裙，携琵琶立于后方\",\"kind\":\"女子\"}]}"
+    },
+    "5c266f28139e2c81a32f153996cf79cd1bd95ad1b3ac66ab3e0ef3fc158f0d56": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 100,
+        "total_tokens": 1211,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"头覆蓝色包髻，穿花衣系长裙，独立撑篙\",\"kind\":\"女子\"},{\"clue\":\"发髻高挽，穿交领花衣，坐在舟中持荷花\",\"kind\":\"女子\"}]}"
+    },
+    "0b3a6e546bed8965c0c0aea8ab1fa4557a8ca3cbe14df12874c1f341d284db39": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 96,
+        "total_tokens": 1207,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 22,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻饰花簪，穿长裙，俯身持花近面\",\"kind\":\"女子\"},{\"clue\":\"花簪高髻配长裙，独立站立抬手近同伴额侧\",\"kind\":\"女子\"}]}"
+    },
+    "280c48555846d02c5b4304a5fd5676d6c9181e10f24ab1cae9ad14276cc091e0": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 66,
+        "total_tokens": 1177,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙，成年身量持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙，独立站立抬手近同伴\",\"kind\":\"女子\"}]}"
+    },
+    "ad175a55df33bbf95b9d81ff53af14f5a9de902e8143fa140bf276a2d95afc33": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 93,
+        "total_tokens": 845,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 22,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，身着长裙，俯身与同伴相依\",\"kind\":\"女子\"},{\"clue\":\"高髻簪花，身着长裙，独立站立扶伴\",\"kind\":\"女子\"}]}"
+    },
+    "2f4a9edeb0bc8638cfbcd9960f64678d0625e8a01998c1f122fa0ed4f86f14f9": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 63,
+        "total_tokens": 1174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪花高髻，穿曳地长裙，持花近唇\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻配长裙，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "64f4e370f5d6b19077f6b55ff3f5879394e9ba684433fa940b54683463e21786": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 72,
+        "total_tokens": 1183,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，穿长裙，俯身持花与身旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，独立站立抬手相依\",\"kind\":\"女子\"}]}"
+    },
+    "64fd27b82eaff85f53168b800c12dd67111c335a90c9cec1e9e86f34fd780e62": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 93,
+        "total_tokens": 1204,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 18,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着长裙，俯身持花与同伴相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "1e49f3a86bb842743e8d79b468b673cbaf796514095365fdce45ec8e4d61cc7d": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 131,
+        "total_tokens": 1242,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 64,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻饰簪，穿长裙，与身旁女子相依\",\"kind\":\"女子\"},{\"clue\":\"发髻簪花，着长裙，抬手贴近同伴\",\"kind\":\"女子\"}]}"
+    },
+    "233f9aa6d6751ec9697ee74d779ed8d5447706c938d1e1e4bce24934595843cc": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 67,
+        "total_tokens": 1178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长衫曳地裙，持花近唇\",\"kind\":\"女子\"},{\"clue\":\"花簪高髻，长裙曳地，独立站立举手\",\"kind\":\"女子\"}]}"
+    },
+    "e7e8ac9d67fc1e411def0e37a364698620f74c2beba0d72e66a5bb66df1752ef": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 61,
+        "total_tokens": 1172,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，身着长裙，俯身持花\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，独立举手\",\"kind\":\"女子\"}]}"
+    },
+    "d5388a76c871020e19a4f93e1e29e4c89e9d3be8b03d23b59fe0a350fa1d0ef1": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 93,
+        "total_tokens": 1204,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 22,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙，持花倚向身旁人\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙，独立站立并抬手\",\"kind\":\"女子\"}]}"
+    },
+    "5c4c48d0312fd0408c86ac1fe49ae9c0dea606b9c953ea147b54c414dbcd2a15": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 67,
+        "total_tokens": 1178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着长裙，俯身与身旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "ae196bf9cc36d3060525207277f471da982bb8b27441356c96e2dac17837976a": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 67,
+        "total_tokens": 819,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪花，着长裙，身形修长侧身拈花\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，独立站立举手\",\"kind\":\"女子\"}]}"
+    },
+    "170c8b36dcdf3c94c718f7201a1bb81518d7de07e86ec1e9530c44dec7681e99": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 98,
+        "total_tokens": 1209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 22,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，长裙曳地，身形修长并伸手扶伴\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，束腰长裙，独立站立抬手近伴\",\"kind\":\"女子\"}]}"
+    },
+    "f41369a7ec9c3846997ff59c340c8c53344f18c8d775ef2d3071a765d65ce867": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 94,
+        "total_tokens": 1205,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 24,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着长裙，俯身持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，独立举臂\",\"kind\":\"女子\"}]}"
+    },
+    "a72191acfbe79f834d9556145a369c54dc009d8fe56e91eac245666e92e88142": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 66,
+        "total_tokens": 818,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪花，着长裙，俯身与身旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，独立站立举手\",\"kind\":\"女子\"}]}"
+    },
+    "c09ada6097fc75af9421bd941fbc1077f9f5139a8c3e260574913464a9f042c9": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 66,
+        "total_tokens": 1177,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙，身形修长并肩站立\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "cfc3271a7d571150e951b9b52284b51f49f7883d60c49ac415b0c3cc6a1668dc": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 68,
+        "total_tokens": 1179,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长衫曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙独立，抬手近同伴发际\",\"kind\":\"女子\"}]}"
+    },
+    "514726b9640f60a4328f28b394e074042d003b089fdc233e809dd2cfb244b9b3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 294,
+        "total_tokens": 1405,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 217,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着紫色长衣与曳地裙，俯身持花\",\"kind\":\"女子\"},{\"clue\":\"高髻插花，着绿衣长裙，独立站立举手相偎\",\"kind\":\"女子\"}]}"
+    },
+    "1b6a3788d068c44d494a2839143baf539ad8f9b37a99209cb7aa754868e15204": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 95,
+        "total_tokens": 1206,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，持花近面并倚向同伴\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地裙，举手与身旁人相依\",\"kind\":\"女子\"}]}"
+    },
+    "863bb9be6916c72784161c3af0ddf3ebd90976eac748a1692179019dce4f6fa3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 92,
+        "total_tokens": 1203,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙，持花近唇并倚向同伴\",\"kind\":\"女子\"},{\"clue\":\"盘髻簪花，着曳地长裙，抬手靠近同伴鬓边\",\"kind\":\"女子\"}]}"
+    },
+    "b6b49eb6ba203284b705578754883a99bbb9271f18559285ecc00aba087a4d58": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 66,
+        "total_tokens": 1177,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，身形修长持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，立于同伴身侧\",\"kind\":\"女子\"}]}"
+    },
+    "99c9ebd5fd120f64ca2cb8168c0a408f2762d97e560b33e2bde4e64d3a8c51eb": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 103,
+        "total_tokens": 855,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 24,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长袍曳地裙，俯身与同伴相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙独立站立，抬手贴近同伴\",\"kind\":\"女子\"}]}"
+    },
+    "848d7bce0edd446afe593fa235cd05b2643d20c19a6ea3bdb9dacfdcde5c5ec4": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 105,
+        "total_tokens": 1216,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙，俯身持花与同伴相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着曳地长裙，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "393351a204131a58f20f1a807409f867069557d60871d41ed7f837e96548a446": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 94,
+        "total_tokens": 1205,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着紫色长衣曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着绿衣长裙，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "0c99d3d809f6a4556330d567c1ecfda4d7b00ba435ed066dc442fdbb22fa6390": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 108,
+        "total_tokens": 1219,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 34,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着紫色长衣曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着绿衣长裙，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "a6d84db4294203cffbd8833970a88de1daeeccdf74d23662890fb2d5f1165270": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 85,
+        "total_tokens": 1196,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 13,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，成人身量持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙，独立站立抬手近同伴\",\"kind\":\"女子\"}]}"
+    },
+    "3b05fc465fd4c494857721209dde1ba063234251d27f0c3e45d35c704a0ebcde": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 94,
+        "total_tokens": 846,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 19,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪花，身着长裙，俯身与旁人相依\",\"kind\":\"女子\"},{\"clue\":\"挽髻戴饰，长裙曳地，独立站立抬手相依\",\"kind\":\"女子\"}]}"
+    },
+    "67ee06aaa8e17db2533a62500792c1971a3671075ffa76ff100a9a6d398d0f5b": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 151,
+        "total_tokens": 1262,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，紫衣配曳地长裙，持花近唇\",\"kind\":\"女子\"},{\"clue\":\"高髻簪花，绿衣配长裙，身形修长并肩而立\",\"kind\":\"女子\"}]}"
+    },
+    "51cc37843a4ac49d15efdea91d4683e1a46b606a76282ecb78e9cfbbcbeabb02": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 66,
+        "total_tokens": 1177,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着曳地长裙，持花侧身站立\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙束腰，独立站立抬手\",\"kind\":\"女子\"}]}"
+    },
+    "b910ca100265e85628f9c6459a105c2c7f9403037bd95b6938a4cce2d233524d": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 70,
+        "total_tokens": 1181,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着紫色长衣曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"盘髻簪花，着长裙独立，抬手近同伴鬓侧\",\"kind\":\"女子\"}]}"
+    },
+    "8faa3a23292ad756116348fdba27693b46eb7450466168925cb073d9bb0255d3": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 752,
+        "completion_tokens": 68,
+        "total_tokens": 820,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪花，穿长袍曳地裙，抬手相偎\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙独立站立，与同伴相依\",\"kind\":\"女子\"}]}"
+    },
+    "1aef99117b05a803e6516edea09efa36b0c44faf1421460764c6f1df2e131d08": {
+      "model": "gpt-6.1-sol",
+      "usage": {
+        "prompt_tokens": 1111,
+        "completion_tokens": 103,
+        "total_tokens": 1214,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1108,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 25,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着曳地长裙，俯身与旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，独立站立抬手近旁人\",\"kind\":\"女子\"}]}"
+    }
+  },
+  "controls": [
+    {
+      "id": "N02",
+      "hash": "130912167c1407f692d407585fd3d5afc8d428f10c3e144cc4a90825176bd2b3",
+      "positions": "286,263|645,301",
+      "mode": "base",
+      "index": 0,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 458,
+          "total_tokens": 1425,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 392,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"着长袍，成人身量，端坐伸手对弈\",\"kind\":\"男子\"},{\"clue\":\"着长袍，成人身量，倚桌托腮观棋\",\"kind\":\"男子\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "6c805216113838c8850e34dd959e57e57456408b3ffda75086ab600ef7b082b0",
+      "positions": "286,263|645,301",
+      "mode": "small",
+      "index": 1,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 697,
+          "completion_tokens": 252,
+          "total_tokens": 949,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 181,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"头大身短，剃发着长袍坐墩伸手对弈\",\"kind\":\"孩童\"},{\"clue\":\"头大身短，蜷腿坐墩托腮看棋\",\"kind\":\"孩童\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "aacde846db037d6c6ea4159f2866f7f58a31b8d439203b3031415fcefa65c661",
+      "positions": "286,263|645,301",
+      "mode": "medium",
+      "index": 2,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 319,
+          "total_tokens": 1286,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 247,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"剃额蓄发，着长袍端坐，伸手落子\",\"kind\":\"男子\"},{\"clue\":\"剃额蓄发，着蓝袍屈膝倚桌对弈\",\"kind\":\"男子\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "c3d0cafe89f562364f3c4ae9277d45a63696ca8b7bbcca531670c7e2182247a4",
+      "positions": "286,263|645,301",
+      "mode": "chat",
+      "index": 3,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 560,
+          "total_tokens": 1527,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 490,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"剃额着长袍，独坐桌边伸手对弈\",\"kind\":\"男子\"},{\"clue\":\"剃额着蓝色长袍，独坐凳上托腮观棋\",\"kind\":\"男子\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "d34412de68a813a5a8ab0982d59aad3930b12ccef9b5f138fe7891630a1d59db",
+      "positions": "286,263|645,301",
+      "mode": "mobile",
+      "index": 4,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 219,
+          "total_tokens": 1186,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 148,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"头大身短，双腿短小，坐墩前伸手对弈\",\"kind\":\"孩童\"},{\"clue\":\"头身比例幼小，蜷腿坐墩托腮观棋\",\"kind\":\"孩童\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "130912167c1407f692d407585fd3d5afc8d428f10c3e144cc4a90825176bd2b3",
+      "positions": "286,263|645,301",
+      "mode": "base",
+      "index": 5,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 279,
+          "total_tokens": 1246,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 207,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"着长袍坐凳，身形舒展，伸手向棋盘\",\"kind\":\"男子\"},{\"clue\":\"着蓝色长袍，盘腿坐凳，倚桌托腮观棋\",\"kind\":\"男子\"}]}"
+      }
+    },
+    {
+      "id": "N02",
+      "hash": "130912167c1407f692d407585fd3d5afc8d428f10c3e144cc4a90825176bd2b3",
+      "positions": "286,263|645,301",
+      "mode": "base",
+      "index": 6,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 967,
+          "completion_tokens": 185,
+          "total_tokens": 1152,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 110,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"剃额留发，着长袍靴履，坐凳伸手行棋\",\"kind\":\"男子\"},{\"clue\":\"剃额留发，着蓝色长袍，倚桌托腮观棋\",\"kind\":\"男子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "0e91a18640729f1465b821a6ea619fdd41b6b5d53949cefbffde744c12e2419e",
+      "positions": "517,193|650,237",
+      "mode": "base",
+      "index": 0,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 67,
+          "total_tokens": 1178,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1108,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着曳地长裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"高髻簪花，着长裙独立，抬手近伴者鬓边\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "e0b2456d2ce639aff20b7660a673d0fc68c6bde2e37efcf93e6317ec582334d9",
+      "positions": "517,193|650,237",
+      "mode": "small",
+      "index": 1,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 752,
+          "completion_tokens": 67,
+          "total_tokens": 819,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，俯身与身旁人相依\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙独立站立，抬手相依\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "ddc42e35d620a04fa31bb59655ec598ea553d7b41968c39235b32a2b596b048a",
+      "positions": "517,193|650,237",
+      "mode": "medium",
+      "index": 2,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 110,
+          "total_tokens": 1221,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1108,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 39,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，成人身量俯身持花\",\"kind\":\"女子\"},{\"clue\":\"高髻插花，长裙曳地，独立站立抬手\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "a97d1ba6216bf2c24fa0423b2b1831378c3f0d490831608befc8d68ee44761e3",
+      "positions": "517,193|650,237",
+      "mode": "chat",
+      "index": 3,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 102,
+          "total_tokens": 1213,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1108,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 30,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，长裙曳地，持花侧首\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，长裙曳地，抬手为同伴理鬓\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "c182c115668421e0bc967ff5e37412487a02cbc816717a5204a72da2be63257d",
+      "positions": "517,193|650,237",
+      "mode": "mobile",
+      "index": 4,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 105,
+          "total_tokens": 1216,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1108,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 27,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"簪饰高髻，着紫色长衫曳地裙，持花近面\",\"kind\":\"女子\"},{\"clue\":\"簪花盘髻，着绿衫长裙，抬手为同伴理鬓\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "0e91a18640729f1465b821a6ea619fdd41b6b5d53949cefbffde744c12e2419e",
+      "positions": "517,193|650,237",
+      "mode": "base",
+      "index": 5,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 67,
+          "total_tokens": 1178,
+          "prompt_tokens_details": {
+            "cached_tokens": 1108,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙独立站立，持花近唇\",\"kind\":\"女子\"},{\"clue\":\"簪花高髻，着长裙站立，抬手贴近同伴\",\"kind\":\"女子\"}]}"
+      }
+    },
+    {
+      "id": "N09",
+      "hash": "0e91a18640729f1465b821a6ea619fdd41b6b5d53949cefbffde744c12e2419e",
+      "positions": "517,193|650,237",
+      "mode": "base",
+      "index": 6,
+      "reply": {
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 1111,
+          "completion_tokens": 68,
+          "total_tokens": 1179,
+          "prompt_tokens_details": {
+            "cached_tokens": 1108,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙独立站立，持花近唇\",\"kind\":\"女子\"},{\"clue\":\"高髻簪花，着长裙束腰，站立抬手近同伴\",\"kind\":\"女子\"}]}"
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "L06",
+      "n": 1,
+      "face": "527,490|326,429",
+      "hash": "bb7cacc4bba5dc20ad6d1e976aa8004da381db438c15739d98fb377315e5d206",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L16",
+      "n": 1,
+      "face": "472,390|724,498",
+      "hash": "1fb4ba12b46cdf2aa780e5174dfb48b93961c3bb66be396f0e8750900bf95976",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L01",
+      "n": 1,
+      "face": "319,224|624,171",
+      "hash": "9b019b89340677ffe1378380ccbeaf91d8d0ddcb719dbc89ce6503098221f9ad",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 1,
+      "face": "626,351|404,573",
+      "hash": "f14c89c38890695201f83f817e7337ce1b8f845d38b3be173c1ecab4e0813a4a",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L03",
+      "n": 2,
+      "face": "347,260|709,282",
+      "hash": "612c3adf909fc26a352df50df8b5dce2468d2ccecad7576dcaf36bb754d0c0a9",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L06",
+      "n": 2,
+      "face": "526,488|323,424",
+      "hash": "7f439b6413759d8634a5b003ba819ec4cb46f65d042b7368250046a0416bcf9e",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "A04",
+      "n": 2,
+      "face": "747,211|376,449",
+      "hash": "2ce3cf9d4f0dfe058d754de85c75181ca1f0dff9ad5290f7c215d7e9e1b1e874",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L01",
+      "n": 2,
+      "face": "316,231|618,167",
+      "hash": "51e954a35ee570dda64b1220b7e69964d7fb408e9284d116904e146af0336836",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 2,
+      "face": "625,353|405,574",
+      "hash": "e1a7859873ea5c9ceace7badb50e9c09297f5c2d8020200418be0fad80840790",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L06",
+      "n": 3,
+      "face": "524,484|325,422",
+      "hash": "9c2881c4c5b9bca1d002c635d6f0876dc2a284062933e585413107ae5fabf7f2",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "A04",
+      "n": 3,
+      "face": "749,207|370,449",
+      "hash": "849e3eb646ca10a5f2de7e9091ce2527cd718fbdaf62d54034cea06563ab4bf3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L01",
+      "n": 3,
+      "face": "315,229|617,168",
+      "hash": "97017199692f38593d28ea4e00e96692173f7c7b0cdef4081e843c0acacc4c25",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 3,
+      "face": "626,354|403,576",
+      "hash": "a879b93763c6e850ea0d4e766304fc79af9d0fa6d00dbd129e3162fbd75e6c84",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L03",
+      "n": 4,
+      "face": "714,278|345,260",
+      "hash": "6b4d6a15dd44503dc9f58ab6c81f7d4c5e848e0d2c8e852bacd1b33697f68c5a",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L06",
+      "n": 4,
+      "face": "523,486|327,420",
+      "hash": "72a5a687e7347795f373c3bad542cc3c3b169d132075d7a74934eb1e65a51af8",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L16",
+      "n": 4,
+      "face": "473,383|721,487",
+      "hash": "6d6529b44458d848c0ef0a471eefbf05fe096a307030cb7c60b91889fb7a1e2e",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L01",
+      "n": 4,
+      "face": "311,226|610,166",
+      "hash": "9d4f49f98daa3daac9f5d4ebd6ee363e413d20aa9608767ebdbcbd525551b966",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 4,
+      "face": "625,353|399,575",
+      "hash": "14e7759cecec48d20045c7c3e08038820c119faf46e0201fadf4c280ec1a1a9b",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "A04",
+      "n": 5,
+      "face": "748,211|369,452",
+      "hash": "1cec284491142495250b491b7de9e68c8fd07d42ccfa1b7c175a8c7ba2a4ca12",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 5,
+      "face": "625,352|399,574",
+      "hash": "3d3d4d8a0925f6caad22f900e94ec865f9198d23c5ce5781b0ff3621d5813fac",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L06",
+      "n": 6,
+      "face": "529,487|332,424",
+      "hash": "c3ade8c48364f0f7af7c899c582dad90dc86787a01c67f51c72cf57e58e20cc3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "A04",
+      "n": 6,
+      "face": "751,207|372,453",
+      "hash": "57cae87153618b4de2f50895b2aafe6da9b7b5e97b99045d94afa22181e8f052",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L01",
+      "n": 6,
+      "face": "316,224|615,168",
+      "hash": "5964313ef5b9a3f2fd85bf23c8dde0571bd51b5fefb54c78fe7b40c771e6526a",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "L05",
+      "n": 6,
+      "face": "627,349|404,575",
+      "hash": "5c266f28139e2c81a32f153996cf79cd1bd95ad1b3ac66ab3e0ef3fc158f0d56",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 10,
+      "face": "516,193|649,229",
+      "hash": "0b3a6e546bed8965c0c0aea8ab1fa4557a8ca3cbe14df12874c1f341d284db39",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 11,
+      "face": "518,193|648,231",
+      "hash": "280c48555846d02c5b4304a5fd5676d6c9181e10f24ab1cae9ad14276cc091e0",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 12,
+      "face": "518,186|646,231",
+      "hash": "ad175a55df33bbf95b9d81ff53af14f5a9de902e8143fa140bf276a2d95afc33",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 13,
+      "face": "511,187|649,230",
+      "hash": "2f4a9edeb0bc8638cfbcd9960f64678d0625e8a01998c1f122fa0ed4f86f14f9",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 14,
+      "face": "518,195|653,229",
+      "hash": "64f4e370f5d6b19077f6b55ff3f5879394e9ba684433fa940b54683463e21786",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 15,
+      "face": "516,189|648,230",
+      "hash": "64fd27b82eaff85f53168b800c12dd67111c335a90c9cec1e9e86f34fd780e62",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 16,
+      "face": "515,192|647,232",
+      "hash": "1e49f3a86bb842743e8d79b468b673cbaf796514095365fdce45ec8e4d61cc7d",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 17,
+      "face": "515,188|651,232",
+      "hash": "233f9aa6d6751ec9697ee74d779ed8d5447706c938d1e1e4bce24934595843cc",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 18,
+      "face": "518,188|651,226",
+      "hash": "e7e8ac9d67fc1e411def0e37a364698620f74c2beba0d72e66a5bb66df1752ef",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 19,
+      "face": "519,187|649,231",
+      "hash": "d5388a76c871020e19a4f93e1e29e4c89e9d3be8b03d23b59fe0a350fa1d0ef1",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 20,
+      "face": "516,192|651,230",
+      "hash": "5c4c48d0312fd0408c86ac1fe49ae9c0dea606b9c953ea147b54c414dbcd2a15",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 21,
+      "face": "516,183|647,231",
+      "hash": "ae196bf9cc36d3060525207277f471da982bb8b27441356c96e2dac17837976a",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 22,
+      "face": "519,191|650,230",
+      "hash": "170c8b36dcdf3c94c718f7201a1bb81518d7de07e86ec1e9530c44dec7681e99",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 23,
+      "face": "515,190|647,230",
+      "hash": "f41369a7ec9c3846997ff59c340c8c53344f18c8d775ef2d3071a765d65ce867",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 24,
+      "face": "516,185|648,230",
+      "hash": "a72191acfbe79f834d9556145a369c54dc009d8fe56e91eac245666e92e88142",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 25,
+      "face": "518,184|649,229",
+      "hash": "c09ada6097fc75af9421bd941fbc1077f9f5139a8c3e260574913464a9f042c9",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 26,
+      "face": "516,190|648,229",
+      "hash": "cfc3271a7d571150e951b9b52284b51f49f7883d60c49ac415b0c3cc6a1668dc",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 27,
+      "face": "516,184|649,229",
+      "hash": "514726b9640f60a4328f28b394e074042d003b089fdc233e809dd2cfb244b9b3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 28,
+      "face": "518,195|650,229",
+      "hash": "1b6a3788d068c44d494a2839143baf539ad8f9b37a99209cb7aa754868e15204",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 29,
+      "face": "520,190|649,231",
+      "hash": "863bb9be6916c72784161c3af0ddf3ebd90976eac748a1692179019dce4f6fa3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 30,
+      "face": "516,182|649,227",
+      "hash": "b6b49eb6ba203284b705578754883a99bbb9271f18559285ecc00aba087a4d58",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 31,
+      "face": "516,189|645,233",
+      "hash": "99c9ebd5fd120f64ca2cb8168c0a408f2762d97e560b33e2bde4e64d3a8c51eb",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 32,
+      "face": "514,190|651,226",
+      "hash": "848d7bce0edd446afe593fa235cd05b2643d20c19a6ea3bdb9dacfdcde5c5ec4",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 33,
+      "face": "518,189|650,229",
+      "hash": "393351a204131a58f20f1a807409f867069557d60871d41ed7f837e96548a446",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 34,
+      "face": "518,192|648,231",
+      "hash": "0c99d3d809f6a4556330d567c1ecfda4d7b00ba435ed066dc442fdbb22fa6390",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 35,
+      "face": "520,197|647,232",
+      "hash": "a6d84db4294203cffbd8833970a88de1daeeccdf74d23662890fb2d5f1165270",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 36,
+      "face": "517,194|643,235",
+      "hash": "3b05fc465fd4c494857721209dde1ba063234251d27f0c3e45d35c704a0ebcde",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 37,
+      "face": "514,185|649,229",
+      "hash": "67ee06aaa8e17db2533a62500792c1971a3671075ffa76ff100a9a6d398d0f5b",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 100,
+      "face": "518,190|647,234",
+      "hash": "51cc37843a4ac49d15efdea91d4683e1a46b606a76282ecb78e9cfbbcbeabb02",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 101,
+      "face": "516,194|650,231",
+      "hash": "b910ca100265e85628f9c6459a105c2c7f9403037bd95b6938a4cce2d233524d",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N02",
+      "n": 102,
+      "face": "286,263|645,301",
+      "hash": "130912167c1407f692d407585fd3d5afc8d428f10c3e144cc4a90825176bd2b3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 102,
+      "face": "517,193|650,237",
+      "hash": "0e91a18640729f1465b821a6ea619fdd41b6b5d53949cefbffde744c12e2419e",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 103,
+      "face": "518,184|647,232",
+      "hash": "8faa3a23292ad756116348fdba27693b46eb7450466168925cb073d9bb0255d3",
+      "people": 2,
+      "possible": true
+    },
+    {
+      "id": "N09",
+      "n": 104,
+      "face": "518,190|652,230",
+      "hash": "1aef99117b05a803e6516edea09efa36b0c44faf1421460764c6f1df2e131d08",
+      "people": 2,
+      "possible": true
+    }
+  ]
+}

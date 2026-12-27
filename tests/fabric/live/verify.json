@@ -1,0 +1,102 @@
+{
+  "0e2108bfeddef04ef2fe461363b445e91701316de168eeea8fb043485a5a6906": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "81d62a4a914dd185777c11917eaf81edaf7bae522f72de6d67ea34ccfdfbf2f3": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "7e056700de475f8b07b13635e526c351006a70e3d0644f1f5aaa43b2cdcdb278": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 83,
+      "total_tokens": 1324,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"非人脸\"]}"
+  },
+  "efcbd821d27654b0b4dca6dcfb7d8ca045b98de4bef08e01710f764e32a77848": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 931,
+      "completion_tokens": 161,
+      "total_tokens": 1092,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 86,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻饰发，穿长裙披帛，持拂尘立于云上\",\"kind\":\"女子\"},{\"clue\":\"束发穿短袍长裤，跨坐牛背，举臂仰望\",\"kind\":\"男子\"}]}"
+  },
+  "b3e0e44cdb9e9f5eee22a85c33728f3e6c04860bdd18e9c55553d464e61eca88": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1047,
+      "completion_tokens": 423,
+      "total_tokens": 1470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1044,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 300,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻簪饰，穿长裙宽袖，坐于榻边\",\"kind\":\"女子\"},{\"clue\":\"头大身短，短臂持管吹奏，与小儿合乐\",\"kind\":\"孩童\"},{\"clue\":\"身形幼小、四肢短，仰头持拍参与合乐\",\"kind\":\"孩童\"},{\"clue\":\"面颊圆润、身肢短小，站在鼓旁击奏\",\"kind\":\"孩童\"}]}"
+  }
+}

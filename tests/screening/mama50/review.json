@@ -1,0 +1,508 @@
+{
+  "L07": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.4118777777777778,
+      "pixels": 10775.981257834632,
+      "gain": 1
+    },
+    "margin": 38.59646946564885,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着女子外袍右侧的蓝色袖面上，横条的灰蓝色也能代表外袍清楚可见的大面积底色。",
+        "pass": true
+      },
+      "hash": "5f9d8dd3f63ae5ed45c0917bb51157cd853cf7243ab4e7897fd57b2090adcee0"
+    }
+  },
+  "L22": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.29933218326408884,
+      "pixels": 8246.763889927779,
+      "gain": 2.1305418117568506
+    },
+    "margin": 34.870675453047774,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外袍肩部的蓝色衣料上，横条蓝色也与外袍大面积可见的蓝色底料相符。",
+        "pass": true
+      },
+      "hash": "e5a41fea81d4047a52837788c558caa63853ad6667b00bac742df3789a8833ce"
+    }
+  },
+  "M05": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.11255088674317,
+      "pixels": 2102.063052054445,
+      "gain": 1.8524805157214268
+    },
+    "margin": 25.357003708567223,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外袍的右侧上臂衣袖上，横条的暗玫红色也与外袍大面积可见的底料颜色相符。",
+        "pass": true
+      },
+      "hash": "3af0cea8b05f5e953db43cfb1b4f731300933821c53eba015625f5320d23c237"
+    }
+  },
+  "Y10": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.13766510386660574,
+      "pixels": 3175.3814517323976,
+      "gain": 1.5888708424546285
+    },
+    "margin": 27.642628985978018,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着女子外袍的蓝色衣袖上，横条蓝色也能代表外袍上大面积可见的蓝色底料。",
+        "pass": true
+      },
+      "hash": "af4b2431953b57f180318e95ae10be475b40a92edba9ff60a253e6cedb025170"
+    }
+  },
+  "M03": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.212591059754244,
+      "pixels": 4384.629918051233,
+      "gain": 3.1840355992869083
+    },
+    "margin": 31.4874807268462,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着女子外袍的袖部，横条的浅棕米黄色能代表外袍上大面积可见的底料颜色。",
+        "pass": true
+      },
+      "hash": "f5603e64419d15757ecfc24735b7c226687178d36fb42c1cc2cda570917354f1"
+    }
+  },
+  "M06": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.14761442801322178,
+      "pixels": 3028.6762828026676,
+      "gain": 1.9282683432384602
+    },
+    "margin": 35.24245658719,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着女子浅蓝灰色外袍的胸侧衣料上，横条的蓝灰色也能代表外袍大面积可见的底色。",
+        "pass": true
+      },
+      "hash": "c3ced88971216ef7f83f1a9cd9c85bcfc2dd29b29a8930895c092b807a919ca7"
+    }
+  },
+  "L04": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.07094585791687072,
+      "pixels": 1273.0302441832766,
+      "gain": 2.3517643336157357
+    },
+    "margin": 38.4893300490208,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在低头女子下身的红粉色长裙上，横条的灰玫红色也能代表裙身清楚可见的成片底色。",
+        "pass": true
+      },
+      "hash": "8c46eda7505aa018565ace8986cbd1f38ab3ffc46773d362936cf98e4d51d0e4"
+    }
+  },
+  "N06": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.31787895624708373,
+      "pixels": 8794.90019134088,
+      "gain": 1.6903453031609732
+    },
+    "margin": 46.30345285524569,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着女子外袍的左肩下方，横条的金黄橙色也与外袍大面积可见的底料颜色相符。",
+        "pass": true
+      },
+      "hash": "60ebb47a079c577c623d6b1130adea09eb414efe88f3ece6d2edb1c94af8742d"
+    }
+  },
+  "N10": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.15055555555555553,
+      "pixels": 2974.6043677539005,
+      "gain": 1
+    },
+    "margin": 25.098250636132317,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子长裙左下部的浅粉色裙料上，横条的浅粉色也能代表裙上清楚可见的成片底色。",
+        "pass": true
+      },
+      "hash": "a36e70133a47d6e333f051bbb6a4ccc9005f1fae9c362e685e753fa87db37759"
+    }
+  },
+  "B18": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.19374202083253061,
+      "pixels": 3472.507497117283,
+      "gain": 2.910985826913142
+    },
+    "margin": 30.826797149162473,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在站立女子外袍的上臂处，横条的青绿色也与外袍大面积可见的底色相符。",
+        "pass": true
+      },
+      "hash": "d27b3f60a11008005beb69caded8d164708fdc169c6b66225cf483ae837cd9a6"
+    }
+  },
+  "B08": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.22615211070992336,
+      "pixels": 5869.644005999006,
+      "gain": 2.467553029571829
+    },
+    "margin": 29.957084468664853,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外袍右侧红色袖身上，横条的砖红色也能代表外袍躯干和衣袖上清楚可见的大片红色底料。",
+        "pass": true
+      },
+      "hash": "cae74d2b66e76e192be911185e157d06b1bc3f7839be597e0d44eaf761a333c6"
+    }
+  },
+  "P19": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.13120005202490692,
+      "pixels": 3299.57911960701,
+      "gain": 22.58602097833546
+    },
+    "margin": 56.292079207920786,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在坐着牵线女子的外袍胸前，横条的深青绿色也能代表外袍上清楚可见的大片绿色底料。",
+        "pass": true
+      },
+      "hash": "b7f78a8910b421f5563191ad73accf38f58f825570eae3ea97df1ffdad13a92e"
+    }
+  },
+  "B09-v2": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.15361926260346126,
+      "pixels": 3966.2638378627294,
+      "gain": 23.078726719114258
+    },
+    "margin": 48.21880654110592,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在最上方女子上衣的右侧衣袖上，横条的浅赭黄色也能代表该上衣清楚可见的金黄底料。",
+        "pass": true
+      },
+      "hash": "5f3dc70f5a288633d2ffda0245de571d37c212e3d4c3aa1545d542ba2f4dfc0c"
+    }
+  },
+  "P13": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.2854320612499258,
+      "pixels": 5741.184470789203,
+      "gain": 2.3731957600478157
+    },
+    "margin": 28.027089835671042,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外袍的绿色袖身上，横条的青绿色也对应外袍上清楚可见的大片底料。",
+        "pass": true
+      },
+      "hash": "83c3a63ac044a84f0b04a4b66775048b606c3640d70645f17a5ed9c079ec3bd3"
+    }
+  },
+  "P24": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.12340270872621292,
+      "pixels": 3405.913960258726,
+      "gain": 21.781591643099098
+    },
+    "margin": 51.728371501272264,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在抬手指向一旁的女子外袍上臂处，横条的暗玫红色能代表袍上浅色纹样之间成片可见的红色底料。",
+        "pass": true
+      },
+      "hash": "e623055c828be67685da683e1cd5897fe58660a06d3ee3706034defef363e867"
+    }
+  },
+  "B20": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.25954560994561,
+      "pixels": 5080.712244052527,
+      "gain": 1.7485144457345803
+    },
+    "margin": 37.83591641606909,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外袍胸前的蓝色花纹衣料上，横条蓝色也能代表外袍上大面积可见的蓝色底料。",
+        "pass": true
+      },
+      "hash": "bfc809724236c677e851ac7dbc50aecf5cdc9d21bdfc3b8ce6643f538aa36a1e"
+    }
+  },
+  "P10": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.14262555669749913,
+      "pixels": 3870.154522054423,
+      "gain": 25.675606802151098
+    },
+    "margin": 57.12639040348964,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在端着大圆匾女子的粉红色外衣上，横条的暗粉红色也能代表这件外衣清楚可见的成片底料。",
+        "pass": true
+      },
+      "hash": "81a21ef329747e52a367ff0771fa8a8ed7d2df193d020be32d09d7404a8157b8"
+    }
+  },
+  "B17": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.14211647495697852,
+      "pixels": 3146.33430548518,
+      "gain": 2.48802692225512
+    },
+    "margin": 44.373618784530386,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子上衣的蓝绿色衣袖上，横条的蓝绿色也对应上衣花纹之间清楚可见的成片底料。",
+        "pass": true
+      },
+      "hash": "579983324d3354a0234f874c0d5ee874b453c64b8a4a455692e1ebfd97e1ee5f"
+    }
+  },
+  "B30": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.1228080300420702,
+      "pixels": 2980.4625860662095,
+      "gain": 18.92644280355236
+    },
+    "margin": 55.66918429003021,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在最右边女子的蓝色外衣胸前，横条的灰蓝色也能代表这件外衣上清楚可见的成片底料。",
+        "pass": true
+      },
+      "hash": "47d9d8ddaae3d7770c3052099ba612f2967619903bacdb684f4012a6f9e47526"
+    }
+  },
+  "P05": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.1329918992732491,
+      "pixels": 2766.1735639684007,
+      "gain": 17.72853185595568
+    },
+    "margin": 58.28508771929825,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在前方女子绿色外衣的上臂处，横条的青绿色也能代表这件外衣上清楚可见的成片底色。",
+        "pass": true
+      },
+      "hash": "a5b5975a4f420eb249dc586763d88cc61f0e3053421eb833bd59ade805596479"
+    }
+  },
+  "B23": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.13067002274182507,
+      "pixels": 3068.9276913857084,
+      "gain": 19.096834071482593
+    },
+    "margin": 47.18833173973698,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在女子外衣的上臂袖面，横条的赭橙棕色也与外衣大面积可见的底料颜色相符。",
+        "pass": true
+      },
+      "hash": "dc51ffe8b334b391e7f0e2626724d6b99a179dcf5234cd42ebd56420491c40c6"
+    }
+  },
+  "P11": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.1442910079891212,
+      "pixels": 3781.257485700724,
+      "gain": 20.50551797792809
+    },
+    "margin": 51.91352201257862,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在站着伸手女子外衣的粉红色上袖处，横条的暗粉红色也能代表这件外衣大片可见的底料。",
+        "pass": true
+      },
+      "hash": "b9495bb275b47cd3452cbf58579cee806e30fc70ec4c5b7c6f2e4d36323d5879"
+    }
+  },
+  "L08": {
+    "metric": {
+      "pass": true,
+      "errors": [],
+      "retained": 1,
+      "fraction": 0.05374372004714817,
+      "pixels": 964.1625355891605,
+      "gain": 1.601181118170502
+    },
+    "margin": 36.38469794335851,
+    "point": true,
+    "color": {
+      "hit": true,
+      "answer": {
+        "onCloth": true,
+        "baseColor": true,
+        "reason": "白环中心落在俯身女子下身的蓝灰色长裙上，横条色样也能代表裙身清楚可见的成片蓝灰色底料。",
+        "pass": true
+      },
+      "hash": "3747866be3401f1194fea6d7b9404f84741d615af0bc97b1fe4abccefdbdca16"
+    }
+  }
+}

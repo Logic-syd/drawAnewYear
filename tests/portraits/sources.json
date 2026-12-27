@@ -1,0 +1,452 @@
+[
+  {
+    "id": "L07",
+    "title": "抑斋曾叔祖夫人像",
+    "group": 0,
+    "archive": "Ladies-07-12.zip",
+    "file": "07-抑斋曾叔祖夫人像.jpg",
+    "sha256": "9173a5a150bca75bf4a187e4f02b1252e7c4ea956785f04c4771bed1885f75cf",
+    "base": "源图直接解码",
+    "size": [
+      919,
+      1440
+    ],
+    "pixels": "de68f5fb8dffb5b0381ee00b2dde5d52d1158687fbbde207daa02eacee605610",
+    "preview": "050f09336d9fa296c5839ce99a56a7f88b96192a9d017d55d3c49a628b1d6918"
+  },
+  {
+    "id": "L12",
+    "title": "雍正皇后像",
+    "group": 0,
+    "archive": "Ladies-07-12.zip",
+    "file": "12-雍正皇后像.jpg",
+    "sha256": "111f4157538b200b477a6da00302aa374af07e39046af51f85393fd2f6cbb37e",
+    "base": "前次工坊分析底图",
+    "size": [
+      907,
+      1440
+    ],
+    "pixels": "033dfbc7f23cce5bce1cd089e080ffd433d79c02432e3246d78232e29027d67e",
+    "preview": "86662b8ad43e0401ca99f1a8e0106dd9e1903f8759ece264d029ddb7bebdc6f2"
+  },
+  {
+    "id": "L22",
+    "title": "赖太淑人小像",
+    "group": 0,
+    "archive": "Ladies-19-24.zip",
+    "file": "22-赖太淑人小像.jpg",
+    "sha256": "b9c4b0de6b2324d40f9b693e84cf3e3536c6679e2340b717c18220872e8f683c",
+    "base": "源图直接解码",
+    "size": [
+      886,
+      1440
+    ],
+    "pixels": "59336e70f568bc13b929907eff8b46eb483afb54b1973e840ce1b070c5537354",
+    "preview": "dadfea0c01004fda63f9e54befd4ec8f0331d9bbe47ce26aef626d209edb7cee"
+  },
+  {
+    "id": "M02",
+    "title": "倚榻观鹊",
+    "group": 0,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "02-倚榻观鹊/原图.jpg",
+    "sha256": "04c95b5680ce7464c828bb437e6b63439542f431d18bca8deb784927f8cc4967",
+    "base": "源图直接解码",
+    "size": [
+      769,
+      1440
+    ],
+    "pixels": "eaf46bd9f92f776a391ac65ccf4c34b168236b20a899c5793fea8c2437a87156",
+    "preview": "3ad796e048b691127813ef62d12fb04929813f6dcdc15dbb3d562bf7be300e3d"
+  },
+  {
+    "id": "Y10",
+    "title": "裘装对镜",
+    "group": 0,
+    "archive": "Yongzheng_twelve_beauties_women_10.jpg.zip",
+    "file": "Yongzheng_twelve_beauties_women_10.jpg",
+    "sha256": "4e82c212fea542f523bcccd98a0c169de9bce1a9df1615edfb90dc9db840db70",
+    "base": "源图直接解码",
+    "size": [
+      600,
+      1121
+    ],
+    "pixels": "6fdedeac1fd6eab86ba50cca1ee8dece4299551f510f9b4a33f12263a18476ce",
+    "preview": "90cdd7bff34e0b2f6837c1d71fde3f1aa0bb9404011bdde72a6ba692372a9f6a"
+  },
+  {
+    "id": "L04",
+    "title": "麻姑献寿",
+    "group": 1,
+    "archive": "Ladies-01-06.zip",
+    "file": "04-麻姑献寿.jpg",
+    "sha256": "6d9b59d35ae85a70d06032fb2c55e365255b468fd50670bdaa77fc6a3f546c4e",
+    "base": "前次工坊分析底图",
+    "size": [
+      883,
+      1440
+    ],
+    "pixels": "9ac0c48d65a838183310b52e7feb10b8ba7d00adbd08520d969dd67f559ef830",
+    "preview": "8841b992402aa54f8d4cdbc285b4a71556167c599447c0a4a32a091a3fe3e6ec"
+  },
+  {
+    "id": "L08",
+    "title": "美人猫图",
+    "group": 1,
+    "archive": "Ladies-07-12.zip",
+    "file": "08-美人猫图.jpg",
+    "sha256": "807fc1d79a925cc1df210c37fbd4aca1317c0bd294aec9a0991746329389e395",
+    "base": "源图直接解码",
+    "size": [
+      704,
+      1440
+    ],
+    "pixels": "0d5cbe01b5931fefcd04b514cc3eef2bf308aadb9270e451f27433ea25d13798",
+    "preview": "98be2f0ff577608f2243efb4ecc477b12efd94f84585b204350cc98b006006b7"
+  },
+  {
+    "id": "L13",
+    "title": "凤城公主像",
+    "group": 1,
+    "archive": "Ladies-13-18.zip",
+    "file": "13-凤城公主像.jpg",
+    "sha256": "4a0a9718e016025d3617cd4005113442f1e405465327ec0696250d5891f2cc4a",
+    "base": "源图直接解码",
+    "size": [
+      976,
+      1440
+    ],
+    "pixels": "55ef1614f6e5cd760d910d0ff76f7fdd443978599ccf4bddaabb6bb800474a0e",
+    "preview": "7c07db9a95a5aaee627c80e6766d99f68c157e48b70f54b1ede5c85060220cd6"
+  },
+  {
+    "id": "M05",
+    "title": "桐荫品茶",
+    "group": 1,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "05-桐荫品茶/原图.jpg",
+    "sha256": "00182a9226ff7953f52c422c94532e869ebce178f5f2cf6eb39143c28bddf933",
+    "base": "源图直接解码",
+    "size": [
+      750,
+      1440
+    ],
+    "pixels": "ca79bc7b13f35eee7f0346312c2d96b8ceccb8e0071ccec95198526348451c43",
+    "preview": "eac40ea0666bf16b889d6631c983fe9fafda9e15524dffab4870190db1d4bb22"
+  },
+  {
+    "id": "M06",
+    "title": "持表对菊",
+    "group": 1,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "06-持表对菊/原图.jpg",
+    "sha256": "572e30744faa074a92a354bdbf8c3b195721574015515b480116e3cd2e5c587c",
+    "base": "源图直接解码",
+    "size": [
+      756,
+      1440
+    ],
+    "pixels": "5ee54a2b0833403ffbad6bbb4287b643b3c07ac3b2c600c3b126e0fa36d82b75",
+    "preview": "d61d447b860c8d3445f68ee7680366465d0ca7e4026dbe81724c617bb1d58945"
+  },
+  {
+    "id": "L03",
+    "title": "双美奏乐图",
+    "group": 2,
+    "archive": "Ladies-01-06.zip",
+    "file": "03-双美奏乐图.jpg",
+    "sha256": "84b14937547bfba3522dcd14473986f65535e21a104279faecd0d84477cdbe29",
+    "base": "源图直接解码",
+    "size": [
+      1185,
+      1440
+    ],
+    "pixels": "09a10faa931c87f50f6d042f09d82c37bbb5c1d5c12a55c87f2be3aeacaf4233",
+    "preview": "d9a5d2daf06986ceeacf46cc1b48a2dd7e222fd03b9eaf40685eced16aecc686"
+  },
+  {
+    "id": "L06",
+    "title": "双美赏蝶",
+    "group": 2,
+    "archive": "Ladies-01-06.zip",
+    "file": "06-双美赏蝶.jpg",
+    "sha256": "5db0298511479102809d80a78ffb21fe3c21fc1f6c3998dc6ac9e685f5c75a90",
+    "base": "源图直接解码",
+    "size": [
+      867,
+      1440
+    ],
+    "pixels": "7119366f9903949dd1448276e083ea719ae267ea07b5a2487e5ab6b2b751bd68",
+    "preview": "3cbe481376303638b60f8d5a282787082a27f1e57036d9551b7667d004e42efa"
+  },
+  {
+    "id": "L09",
+    "title": "早生贵子",
+    "group": 2,
+    "archive": "Ladies-07-12.zip",
+    "file": "09-早生贵子.jpg",
+    "sha256": "e1132b43269abe9c99bb2c4c3ba2d3b52855eac022f33420f8869aa4b2c96f29",
+    "base": "源图直接解码",
+    "size": [
+      812,
+      1440
+    ],
+    "pixels": "342040a9900b1a7451f38ccaf66072a4c817cead107257d379f26550014925ad",
+    "preview": "5e3235d06f1911b10d1d5e3902e13007261160dadb37a3e3c5dad6c07293062c"
+  },
+  {
+    "id": "L16",
+    "title": "仕女执笔图",
+    "group": 2,
+    "archive": "Ladies-13-18.zip",
+    "file": "16-仕女执笔图.jpg",
+    "sha256": "a4e80a6f4ea5b34d647a005774996a05c55fbeafa9af8709ee92db462e5ac31d",
+    "base": "源图直接解码",
+    "size": [
+      817,
+      1440
+    ],
+    "pixels": "8670e7a0c08a3442eb5bf5378dec6e1e3ae7c336535e3fc1cde8ecea51f5caa0",
+    "preview": "5d88ff94ee59f3fe43e3749388d07d4632287370aa103b86eb37c0fe775586aa"
+  },
+  {
+    "id": "A04",
+    "title": "仕女清娱图册·舞剑",
+    "group": 2,
+    "archive": "A03-A06_妈妈的新衣.zip",
+    "file": "妈妈的新衣/A04_仕女清娱图册·舞剑.jpg",
+    "sha256": "b96c9b13d9e10822795bf5d2ac8f6dbf7140a79830958d3f806aa918b666c47b",
+    "base": "源图直接解码",
+    "size": [
+      1440,
+      1108
+    ],
+    "pixels": "e162bebde9cbd48161463e9697969f4994ea44a2abf4860c60738551f449ee04",
+    "preview": "43c236f82fb2da81d55012fd9d74ae033dc544c8fa1a178e2e66f8c5b485c07c"
+  },
+  {
+    "id": "A05",
+    "title": "仕女册·第9幅",
+    "group": 3,
+    "archive": "A03-A06_妈妈的新衣.zip",
+    "file": "妈妈的新衣/A05_仕女册·第9幅.jpg",
+    "sha256": "9dcd6fd8e31bcd06e0fc5aaae09f0f83c90e14c18015e8b8050b120166f995c7",
+    "base": "前次工坊分析底图",
+    "size": [
+      1440,
+      1169
+    ],
+    "pixels": "e9a6c005799055c08d3e358884d0812e78e6e2013b6c77d6f3ebd0f4e0ee4e58",
+    "preview": "20217d6a38e2efe20907807139d79f73cc2d7979a17cd68a7cc877571cdffba8"
+  },
+  {
+    "id": "A06",
+    "title": "中国女子",
+    "group": 3,
+    "archive": "A03-A06_妈妈的新衣.zip",
+    "file": "妈妈的新衣/A06_中国女子.jpg",
+    "sha256": "85d8f36cbad0088ef1b834fc3a01f9bd0d91e19b5cc6046409f7c0e253246f29",
+    "base": "前次工坊分析底图",
+    "size": [
+      913,
+      1440
+    ],
+    "pixels": "2c6e6cca2bf55f012d53901d68bf7600c6f6ab0e4ab412cffb7bacae2fc5d9d2",
+    "preview": "6bb712f9444cf13d489b248f86f59b865756b72ab3588c20a22c536fea07127b"
+  },
+  {
+    "id": "L30",
+    "title": "仕女图册·红衣一开",
+    "group": 3,
+    "archive": "Ladies-25-30.zip",
+    "file": "30-仕女图册·红衣一开.jpg",
+    "sha256": "dad2145f943cabb7a714434ff827be5391338b20ba981e2b6e3cbf9d2b0d064b",
+    "base": "源图直接解码",
+    "size": [
+      1440,
+      1111
+    ],
+    "pixels": "e1cc5b53c73f03454c71751cf1d216f244d3f52b75b6dfafa24fb77c682f87fb",
+    "preview": "25459eb04ba5e70d22fc83182ed4cc9c0379c01ca783d93c6954fa7fd26e4ed1"
+  },
+  {
+    "id": "L28",
+    "title": "牛郎织女",
+    "group": 3,
+    "archive": "Ladies-25-30.zip",
+    "file": "28-牛郎织女.jpg",
+    "sha256": "478b189b1214e527dabd76d5aee134b52df1e919e8c0b18cebdc5b8800ee2ad6",
+    "base": "源图直接解码",
+    "size": [
+      831,
+      1440
+    ],
+    "pixels": "133788e4711d56e6e8eee2acea642e8c772f814831502936a75dbadcee6ebf12",
+    "preview": "b205e5707c1fbc668c612199c19f1a154c2d7399a64abaf2457f4ec11f783c7f"
+  },
+  {
+    "id": "L25",
+    "title": "姑苏文人·书",
+    "group": 3,
+    "archive": "Ladies-25-30.zip",
+    "file": "25-姑苏文人·书.jpg",
+    "sha256": "d7d37490496ffe088d11f1b4307c359e60bf82c916944f0bc5c94a830a63cf0c",
+    "base": "源图直接解码",
+    "size": [
+      811,
+      1440
+    ],
+    "pixels": "2fb42587ef892c6b89cbd20fe104b9be35940265d45d2a64c2b84945d945d860",
+    "preview": "c3278233bf1c7543aae5f6de979754b7e00aed4e459ed4937f2b29fe8d16904b"
+  },
+  {
+    "id": "L14",
+    "title": "淑嘉皇贵妃像",
+    "group": 4,
+    "archive": "Ladies-13-18.zip",
+    "file": "14-淑嘉皇贵妃像.jpg",
+    "sha256": "6b0931078d497b8a12db78a4f1d91730d7260fef3bee849d4dfe42c3691cd801",
+    "base": "前次工坊分析底图",
+    "size": [
+      985,
+      1440
+    ],
+    "pixels": "e1a6d99c58279d56a0597f3d0d5280860b7d3ee6d7cd36c3399cc7417d2e8b17",
+    "preview": "22c14145ec9c284c563f7773047057fd13be0859b726ef8b55a326bc2011b1ec"
+  },
+  {
+    "id": "A02",
+    "title": "清人画孝仪纯皇后朝服像轴",
+    "group": 4,
+    "archive": "A01-A02_妈妈的新衣.zip",
+    "file": "妈妈的新衣/A02_清人画孝仪纯皇后朝服像轴.png",
+    "sha256": "321ef7c9ec6f51b6405aef58335818d8eeb28ad34957ac330d388d17b5af6a9f",
+    "base": "源图直接解码",
+    "size": [
+      749,
+      1440
+    ],
+    "pixels": "e326780d0246f5ebfc3c84d806a3d6ba67f65cac2187cf5d9edecb47f93eb101",
+    "preview": "2030aa51f1069707a428b38623cd6a7ed13040b384cdbcf60e51bd81fd6dadcd"
+  },
+  {
+    "id": "A03",
+    "title": "雍亲王题书堂深居图屏·立持如意轴",
+    "group": 4,
+    "archive": "A03-A06_妈妈的新衣.zip",
+    "file": "妈妈的新衣/A03_雍亲王题书堂深居图屏·立持如意轴.jpg",
+    "sha256": "28f3d71398b3e6a65887f0a2995087f7aa1655f50f814462769be6e522229147",
+    "base": "源图直接解码",
+    "size": [
+      788,
+      1440
+    ],
+    "pixels": "dfb577fc898c0a45e3cf3425348c5c05e08c0acde678abc2ae1ff35aa325a6dc",
+    "preview": "06a6d30ceac34e046eb20d667e210209576f5fe54ba2e613e8a3b8f662f5c62d"
+  },
+  {
+    "id": "M07",
+    "title": "观书沉吟",
+    "group": 4,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "07-观书沉吟/原图.jpg",
+    "sha256": "ce4193085fadbb4b20f18ee09c7b9cbd2c9eac841e71dadeabf4d64ad830d1a5",
+    "base": "源图直接解码",
+    "size": [
+      788,
+      1440
+    ],
+    "pixels": "2896b16b8ab2a5b6f913faa8c44f7217a1f9c71670e4c983bb8817811e324078",
+    "preview": "bb0b6e8de6ef590221b5b3a4ffe83b1876e07d402ade5c5b9bad63bb7df28284"
+  },
+  {
+    "id": "M03",
+    "title": "烘炉观雪",
+    "group": 4,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "03-烘炉观雪/原图.jpg",
+    "sha256": "9b86d13210743415a9baf019e2cfcd7ab9274e180d51255a925a1d9d34c16595",
+    "base": "源图直接解码",
+    "size": [
+      776,
+      1440
+    ],
+    "pixels": "96b6f94014e29b5879051a6873f73b3a074186ccd4e0d147cc52377e56b066c3",
+    "preview": "861fdcda78a2734b9b51f3b51ff28acc6d9fb5dce07d9b7d3048aa6f7153770a"
+  },
+  {
+    "id": "M01",
+    "title": "烛下缝衣",
+    "group": 5,
+    "archive": "Mama-Originals-01-07.zip",
+    "file": "01-烛下缝衣/原图.jpg",
+    "sha256": "f89ee549f5e2125be7276198243a0ae799769a2eee5a095e2c1c20248ce3d42b",
+    "base": "源图直接解码",
+    "size": [
+      749,
+      1440
+    ],
+    "pixels": "722a8654ff8d2589068daa4eb25cbfbe4ac1d4e8d4a3063fe896a619a95f3ca5",
+    "preview": "d1aed5efbe72284a7c8047278ef0e1824a4838dbc33a29298f7c75e2ebec0e71"
+  },
+  {
+    "id": "L02",
+    "title": "牡丹仕女图",
+    "group": 5,
+    "archive": "Ladies-01-06.zip",
+    "file": "02-牡丹仕女图.jpg",
+    "sha256": "469b74da1c4f3c7dcb5eb102267ad5b634f5dcaef30d4805cd1d7eb249b9a1ef",
+    "base": "源图直接解码",
+    "size": [
+      910,
+      1440
+    ],
+    "pixels": "e3ba67fe781d62cded3dd926db9ac0e8c4f66baf8cfc899e067117e5f155fd23",
+    "preview": "b9c4c6b60cebcd6e32bbb0cae03f43a1dd84911d0de4c98f7fd241629c5d794c"
+  },
+  {
+    "id": "L15",
+    "title": "妇女肖像",
+    "group": 5,
+    "archive": "Ladies-13-18.zip",
+    "file": "15-妇女肖像.jpg",
+    "sha256": "63e4d33c1afc60adee4fa6002f49d85be4abb06e1123c8e144fa71f7734959ec",
+    "base": "源图直接解码",
+    "size": [
+      821,
+      1440
+    ],
+    "pixels": "2ffd517350cc4e7fc009e3f124a1f9dbcef683bb66aa2523de39cf85cbcfd1b0",
+    "preview": "84e6276be1839c256fca3bc404af447a4be9998d57bd78d55dc3e986a826e08b"
+  },
+  {
+    "id": "L17",
+    "title": "双美采枣图",
+    "group": 5,
+    "archive": "Ladies-13-18.zip",
+    "file": "17-双美采枣图.jpg",
+    "sha256": "38508dfa7f32e87df4cb52c182aabfe519744ba9860df7e7b8a3dff0b10c13b8",
+    "base": "源图直接解码",
+    "size": [
+      849,
+      1440
+    ],
+    "pixels": "acb4f0b54d96547f8dd6c6360869f7d23c23ae0bd78bb1b12e21744abbd30410",
+    "preview": "f4fc71fa049476e0459ac229b64dcd2c6b862660ab24944cbb604de9e7135b54"
+  },
+  {
+    "id": "L27",
+    "title": "姑苏文人·棋",
+    "group": 5,
+    "archive": "Ladies-25-30.zip",
+    "file": "27-姑苏文人·棋.jpg",
+    "sha256": "95d0a7a9e2da000eea3f7462e2cd17e4ba8fdb11555f664978d72a6478078c81",
+    "base": "源图直接解码",
+    "size": [
+      811,
+      1440
+    ],
+    "pixels": "4da99fc44a71ea8e408ced9adeea46b84c8713ebb536a323bb4a2ab00c71d5fb",
+    "preview": "e49d182f667f4e044ebe4e3d650bedb14569bce89c59d419b8f59daba8edc613"
+  }
+]

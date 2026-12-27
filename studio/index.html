@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>丹青工坊 __VERSION__ · 古画批量分析</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #233e37;
+        background: #f6f5ef;
+        font:
+          14px/1.6 system-ui,
+          sans-serif;
+        --jade: #19594c;
+        --red: #a83d27;
+        --line: #e1e3d9;
+        --serif: "Noto Serif CJK SC", serif;
+      }
+      button {
+        color: inherit;
+        font: inherit;
+        border: 1px solid #ccd5c9;
+        border-radius: 7px;
+        background: #fffefa;
+        padding: 9px 16px;
+        cursor: pointer;
+        transition: 0.15s;
+      }
+      button:hover:not(:disabled) {
+        background: #e8f0ea;
+        border-color: #94b1a7;
+      }
+      button:disabled {
+        opacity: 0.42;
+        cursor: default;
+      }
+      header,
+      .row,
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      header {
+        height: 68px;
+        padding: 0 4vw;
+        color: #fffbef;
+        background: #163f39;
+      }
+      header small {
+        color: #c3d6c9;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        margin: 0;
+      }
+      h1 {
+        font-size: 23px;
+        letter-spacing: 3px;
+      }
+      h2 {
+        font-size: 27px;
+      }
+      h3 {
+        font-size: 19px;
+      }
+      .seal {
+        display: grid;
+        place-items: center;
+        background: #bd4930;
+        font: bold 22px var(--serif);
+        border: 1px solid #e08b62;
+        color: #ffebc6;
+        width: 35px;
+        height: 37px;
+        border-radius: 4px;
+        box-shadow:
+          inset 0 0 0 2px #bd4930,
+          inset 0 0 0 3px #f4cb9c;
+        transform: rotate(-4deg);
+      }
+      .sp {
+        flex: 1;
+      }
+      main {
+        width: min(1120px, 93%);
+        margin: 32px auto;
+      }
+      #drop {
+        position: relative;
+        overflow: hidden;
+        padding: 32px 38px;
+        border-radius: 14px;
+        background: #efe9da;
+        border: 1px solid #e2d7bd;
+        isolation: isolate;
+      }
+      #scene {
+        position: absolute;
+        inset: 0 0 0 auto;
+        width: 55%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        mask-image: linear-gradient(90deg, transparent 1%, black 92%);
+      }
+      p,
+      small {
+        color: #64776c;
+      }
+      p {
+        margin: 8px 0 20px;
+      }
+      #vision {
+        background: #fffdf5d9;
+        border: 1px solid #d5c9b0;
+        border-radius: 9px;
+        max-width: min(57%, 510px);
+        padding: 12px 15px;
+        margin: 0 0 18px;
+      }
+      #vision:has(:checked) {
+        background: #f7fbf0ec;
+        border-color: #709889;
+      }
+      #vision label { font-weight: 600; cursor: pointer; color: var(--jade); }
+      #vision span { color: #96602d; font-weight: 400; font-size: 13px; margin-left: 5px; }
+      #vision input { margin: 0 4px 0 0; width: 16px; height: 16px; accent-color: var(--jade); vertical-align: middle; }
+      #vision p { font-size: 13px; margin: 6px 0 0; color: #516158; overflow-wrap: anywhere; }
+      #history:not([hidden]) {display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-top:8px;font-size:13px;border-top:1px solid #d5e0d4;padding-top:8px}
+      #history p{margin:0;width:100%}
+      #history button{padding:4px 9px;font-size:13px}
+      #status { overflow-wrap: anywhere; }
+      #screening:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:12px;padding:17px 20px;background:#eff4e9;border:1px solid #c7d7c2;border-radius:12px}
+      #screening h3{font-size:21px;color:#15433b}
+      #screening p{margin:2px 0 0;color:#586e60;font-size:13px}
+      #screening a{color:var(--jade);text-underline-offset:4px}
+      #screening .count{flex:1 1 270px}
+      #rows .duplicate{color:#657264}
+      @media(max-width:440px){#screening:not([hidden]){padding:14px;gap:10px 12px}#screening button {padding:8px 10px}}
+      .actions {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .primary,
+      .primary:hover:not(:disabled) {
+        background: var(--jade);
+        border-color: transparent;
+        color: white;
+        font-weight: 600;
+      }
+      .primary:hover:not(:disabled) {
+        background: #237363;
+      }
+      #demo,
+      #clear {
+        border-color: transparent;
+        background: none;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 24px 0;
+        padding: 16px 0;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: #fffefa;
+      }
+      .stats > div {
+        padding: 0 24px;
+        border-right: 1px solid var(--line);
+        color: #57685e;
+      }
+      .stats > div:last-child {
+        border: 0;
+      }
+      .stats b {
+        font: 600 26px/1.5 Georgia;
+        color: var(--jade);
+        display: block;
+      }
+      .stats #issues {
+        color: var(--red);
+      }
+      progress {
+        width: 100%;
+        height: 7px;
+        accent-color: var(--jade);
+      }
+      #rows {
+        background: #fffefa;
+        border: 1px solid var(--line);
+        border-radius: 11px;
+        margin: 12px 0;
+        overflow: hidden;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(250px, 1.85fr) 1.1fr 1fr 1.1fr;
+        gap: 18px;
+        align-items: center;
+        padding: 11px 22px;
+        border-bottom: 1px solid var(--line);
+      }
+      .head {
+        font-size: 13px;
+        color: #66746b;
+        background: #efefe8;
+      }
+      .grid:last-child {
+        border: 0;
+      }
+      .thumb {
+        width: 74px;
+        height: 70px;
+        object-fit: contain;
+        background: #f4efe4;
+        border-radius: 4px;
+      }
+      .row span {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .lead {
+        outline: 1.5px solid #aa8550;
+        outline-offset: 2px;
+        margin-right: 8px !important;
+      }
+      .swatch {
+        display: inline-block;
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        border: 1px solid #0001;
+        margin: 2px;
+        vertical-align: middle;
+      }
+      .flag {
+        color: #935433;
+      }
+      .good {
+        color: #166553;
+      }
+      #empty {
+        text-align: center;
+        padding: 44px 20px;
+        color: #6b796e;
+      }
+      #empty b {
+        font: 600 19px var(--serif);
+        display: block;
+        margin-bottom: 12px;
+        color: #344e45;
+      }
+      .over {
+        outline: 2px dashed var(--jade);
+      }
+      #status {
+        font-size: 13px;
+        color: #595e51;
+      }
+      #status:empty {
+        display: none;
+      }
+      footer {
+        color: #66776d;
+        font-size: 13px;
+        margin: 12px 0;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 720px) {
+        header #privacy {
+          display: none;
+        }
+        header small{font-size:11px;white-space:nowrap}
+        main {
+          margin: 15px auto;
+        }
+        #vision { max-width: 100%; padding: 10px 12px; }
+        #vision span { display: block; margin-left: 24px; }
+        #scene {
+          opacity: 0.22;
+        }
+        #drop {
+          padding: 20px;
+        }
+        h2 {
+          font-size: 22px;
+        }
+        #actions h3 { width:100%; }
+        #actions .sp { display:none; }
+        #actions button { padding:7px; font-size:13px; }
+        .grid {
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+          gap: 10px;
+          padding: 12px;
+        }
+        .head {
+          display: none;
+        }
+        .stats > div {
+          padding: 0 7px;
+          font-size: 11px;
+        }
+        .row {
+          gap: 6px;
+          flex-wrap: wrap;
+        }
+        button {
+          padding: 8px 10px;
+        }
+        .lead {
+          outline: 1.5px solid #aa8550;
+          outline-offset: 2px;
+          margin-right: 8px !important;
+        }
+        .swatch {
+          width: 18px;
+          height: 18px;
+        }
+        h3 {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <span class="seal">丹</span>
+      <h1>丹青工坊</h1>
+      <small>人物取色　/　__VERSION__</small><span class="sp"></span
+      ><small id="privacy">本机离线处理　·　图片不上传</small>
+    </header>
+    <main>
+      <section id="drop">
+        <img id="scene" alt="" />
+        <h2>把一批古画拖到这里</h2>
+        <p>
+          从画里找出醒目的颜色，验证配方，错开相近颜色。<br />支持
+          JPG、PNG、WebP 及 ZIP 压缩包。
+        </p>
+        <div id="vision" hidden>
+          <label><input id="ai" type="checkbox" /> AI 识别人物和衣物，__METHOD__ <span>妈妈的新衣</span></label>
+          <p>使用 <strong>__DANQING_MODEL__</strong>。新识别会计费，每幅发送一张最长边 960 像素的缩略图。遇到拥挤人脸或需核对角色时，最多追加一次复核。取景与导出在本机完成。</p>
+          <div id="history" hidden>
+            <label><input id="reuse" type="checkbox" checked />同图沿用本机识别结果</label>
+            <button type="button" id="forget">清除记录</button>
+            <p id="historyStatus" role="status"></p>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="open" class="primary">＋ 选择图片或 ZIP</button
+          ><button id="folder">导入文件夹</button
+          ><button id="demo">试跑 4 幅示例</button>
+        </div>
+      </section>
+      <div class="stats">
+        <div>已处理<b id="done">0</b></div>
+        <div><span id="regionLabel">候选蒙版</span><b id="regions">0</b></div>
+        <div><span id="passLabel">达到 99% 的区域</span><b id="pass">0</b></div>
+        <div><span id="issueLabel">需复核的图片</span><b id="issues">0</b></div>
+      </div>
+      <div class="row" id="actions">
+        <h3 id="resultsLabel">蒙版题 · 逐画校验</h3>
+        <span class="sp"></span
+        ><button id="report" disabled>下载自测报告</button
+        ><button id="clear" disabled>清空</button
+        ><button class="primary" id="export" disabled>整批导出 ZIP ↓</button>
+      </div>
+      <progress id="progress" hidden></progress>
+      <div id="status" role="status"></div>
+      <section id="screening" hidden aria-labelledby="screenSummary">
+        <div class="count">
+          <h3 id="screenSummary"></h3>
+          <p id="screenDetails"></p>
+          <p id="otherPeople" hidden></p>
+          <p>__POLICY__推荐包附看图目录，可以隐藏答案试认。暂缓题和同画备选留在整批结果里。</p>
+        </div>
+        <a href="#palette">看选题</a>
+        <button id="exportReady" class="primary" disabled>导出推荐题 ↓</button>
+      </section>
+      <nav class="tabs" id="jump" hidden>
+        <a href="#people" id="toPeople">人物与衣物</a>
+        <a href="#palette" id="toPalette">染色题</a>
+        <a href="#rows">逐画状态</a>
+        <a href="#actions">导出</a>
+      </nav>
+      <div id="people" hidden></div>
+      <div id="palette" hidden></div>
+      <div id="rows">
+        <div class="grid head">
+          <div id="imageLabel">原画　／　留白预览</div>
+          <div>首选色与备选色</div>
+          <div id="countLabel">可达 99% 的区域</div>
+          <div>处理状态</div>
+        </div>
+        <div id="empty">
+          <b>导入后自动开始分析</b
+          >处理完成后，一次导出染色题、蒙版、原色、参考配方和汇总表。
+        </div>
+      </div>
+      <footer id="notes">
+        金圈为蒙版首选色。区域按颜色与空间相邻关系自动划分，可能包含背景或局部纹理。99%
+        仅表示配方与目标色的契合度。程序会保留未达标项供复核。
+      </footer>
+      <input
+        id="files"
+        type="file"
+        accept=".jpg,.jpeg,.png,.webp,.zip"
+        multiple
+        hidden
+      /><input id="dir" type="file" webkitdirectory multiple hidden />
+    </main>
+    <!--app-->
+  </body>
+</html>

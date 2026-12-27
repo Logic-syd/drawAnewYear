@@ -1,0 +1,362 @@
+{
+  "60fb997fe49a937a91b8fe1cadf6417f58770c07c1c8fa56a1bb7a9f996d3e70": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 167,
+      "total_tokens": 1022,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 106,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"乙\",\"reason\":\"乙取到成年女子袍服上成片的深蓝底料，色样对应清楚；甲取的是中央较窄的黄色纹饰区域，不如乙直观。\"}"
+  },
+  "30962dfda2f3fe721ca7ccdc0ed30107dee8896fde9f24cf08a6efff98565a62": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 197,
+      "total_tokens": 1052,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 135,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲取自腰腹、乙取自肩袖，均是同一件金黄上衣的成片衣料，两种色样能表现其底色与明暗差异。\"}"
+  },
+  "b5917b45049b81bcecbfbb4dd2eb703da8b3634d768a65cbbe95f06c4899f7eb": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 264,
+      "total_tokens": 1119,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 198,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"甲\",\"reason\":\"甲取在成年女子腰腹处成片的金黄衣料上，底色更直观；乙靠肩部窄边和纹饰，容易把装饰色当作衣服底色。\"}"
+  },
+  "a7f7170101c558d0161281e43ef5a3e68c90906dc661b9e7a6d7065a1d5bc907": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 263,
+      "total_tokens": 1118,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 198,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"两组都取自站立成年女子同一件橄榄绿色衣服的成片衣料，乙略偏衣褶暗面，色样均能体现衣服底色。\"}"
+  },
+  "a5d5077a6eed04c130949af6c176a4bd811758fb48827362eea97ca6c0ea722e": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 177,
+      "total_tokens": 1032,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 119,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"乙\",\"reason\":\"乙取到成年女子裙袍上成片可辨的蓝色底料，甲的黄色主要集中在较窄的中央衣片，不如乙直观。\"}"
+  },
+  "bb095cdf2067f3e3151ed47112c7029a1c403a4168668c80d372329491ac805a": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 114,
+      "total_tokens": 969,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"乙\",\"reason\":\"乙取到成年女子袍服上成片可辨的蓝色底料，甲则偏向袖部金色绣纹，容易把绣线颜色当成衣服底色。\"}"
+  },
+  "784c1dceec5174695e15602ca661b1cbec553f27b4417b8dc99af9bf30196728": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 184,
+      "total_tokens": 1039,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲取成年女子外衣袖子的暗面，乙取同件外衣较亮的成片衣料，两处都未混入邻人或绣线，色样均能对应衣服底色。\"}"
+  },
+  "b6e32c8210b46f15f5e2114f46985fd069cbc6cc164f3536289033084743d387": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 306,
+      "total_tokens": 1161,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 244,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲乙都取自成年女子袍裙上的蓝色衣料，虽夹有金色纹绣，色样仍能对应同一件衣服的蓝色底色。\"}"
+  },
+  "8a2ee95fd6fcf75cc76ad3b51080387c7997db2cb15035652792a95172636b25": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 121,
+      "total_tokens": 976,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"乙\",\"reason\":\"乙取自成年女子裙身成片的浅褐底色，一眼可认作衣料；甲取在较窄的深色垂带上，不如乙能代表整件衣服。\"}"
+  },
+  "ea813f2474cad346b7b77749722199489e4624f0144015bf6f9cab0a6569ab1b": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 160,
+      "total_tokens": 1015,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 100,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"甲\",\"reason\":\"甲取自成年女子成片的粉褐色裙料，色样对应裙身底色；乙取在领肩处的小块窄边，不如甲直观。\"}"
+  },
+  "db69df420e2a88b645e4dea1f9e8528a2176468587cfccc050d23f879acef058": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 292,
+      "total_tokens": 1147,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"乙\",\"reason\":\"乙的深蓝色样更贴近成年女子袍服上成片可辨的蓝色底料，甲的取色处绣纹密集，色样偏灰。\"}"
+  },
+  "7b43b3cfdc03050c24c5a98790cb7e6dec5d7701536374b172be9ae3069e23ec": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 397,
+      "total_tokens": 1252,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 328,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲取自成年女子的金黄衣袖，乙取自腰腹处的同色衣料，都是可辨认的成片衣服，色样虽有明暗差异但均能代表底色。\"}"
+  },
+  "8d9923dd81df54a52dfdcda8091ee163de3c166041a9b2bc78fcbedd93820297": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 399,
+      "total_tokens": 1254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 341,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"都不合适\",\"reason\":\"甲圈到龙纹的灰白细部，乙圈到中央的黄色绣纹，都未取到衣袍成片的深蓝底色。\"}"
+  },
+  "318ca85f3ffe763b59398d11396e8a8fc12128473ee63978ad4c46b91542a110": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 151,
+      "total_tokens": 1006,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 81,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"甲\",\"reason\":\"甲取自成年女子成片的粉褐色长裙，衣褶暗色也属同一件衣料；乙落在肩头较窄的褐色饰边，难代表衣服底色。\"}"
+  },
+  "be39e8c2a3b6f3ddc78b612b70421fadbd4fdf15131a1c41054c07143ee12b58": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 233,
+      "total_tokens": 1088,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 167,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲乙都取在成年女子同一件橄榄褐色外衣的成片袖料上，色样分别对应暗面与亮面，都能辨认出衣服底色。\"}"
+  },
+  "f32974a85353c768c7faf5fa7f32cec11e57838cbfa2ffc85524e6787d7ab424": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 270,
+      "total_tokens": 1125,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 210,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲取坐姿成年女子裙身的褐色底料，乙取她上衣的灰绿色袖料，两处都属于清楚可辨的成片衣料。\"}"
+  },
+  "515ba2dfbb04522694f829fdff30ff4926b3d627e4181223e0efa7838fd4cdfd": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 453,
+      "total_tokens": 1308,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 391,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"甲\",\"reason\":\"甲取在女子肩背的成片浅色衣料上，底色清楚；乙取在腰间带花纹的束带处，不如甲能代表衣服底色。\"}"
+  },
+  "189c26bff737eaea5c27f8d468adf6a3ab35ee33d9bda3eab7fd2ffcc9cae053": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 855,
+      "completion_tokens": 96,
+      "total_tokens": 951,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 43,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"choice\":\"相当\",\"reason\":\"甲乙都取自成年女子袍服的蓝色衣料区域，色样也近似，都能对应大面积蓝色底色。\"}"
+  }
+}

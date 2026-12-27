@@ -1,0 +1,5 @@
+# Keep the workshop's SHA-256 fixtures reproducible across platforms.
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.csv -text whitespace=cr-at-eol

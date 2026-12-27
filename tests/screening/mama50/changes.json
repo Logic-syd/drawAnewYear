@@ -1,0 +1,715 @@
+[
+  {
+    "number": "012",
+    "group": "主选",
+    "id": "L07",
+    "name": "黛蓝补服",
+    "title": "抑斋曾叔祖夫人像",
+    "from": [
+      667,
+      1116
+    ],
+    "to": [
+      644,
+      553
+    ],
+    "original": "#53707E",
+    "color": "#51717E",
+    "old": [
+      80,
+      80
+    ],
+    "position": [
+      76,
+      22
+    ],
+    "gap": 0.00367,
+    "ring": 0.984,
+    "core": 0.9896,
+    "recipe": 13,
+    "score": 99.1,
+    "source": "legacy"
+  },
+  {
+    "number": "015",
+    "group": "主选",
+    "id": "L22",
+    "name": "湖蓝外衫",
+    "title": "赖太淑人小像",
+    "from": [
+      423,
+      1227
+    ],
+    "to": [
+      583,
+      976
+    ],
+    "original": "#4089B2",
+    "color": "#3D89B0",
+    "old": [
+      48,
+      71
+    ],
+    "position": [
+      82,
+      23
+    ],
+    "gap": 0.00415,
+    "ring": 0.9121,
+    "core": 0.981,
+    "recipe": 14,
+    "score": 99.1,
+    "source": "legacy"
+  },
+  {
+    "number": "018",
+    "group": "主选",
+    "id": "M05",
+    "name": "玫红长衫",
+    "title": "桐荫品茶",
+    "from": [
+      336,
+      977
+    ],
+    "to": [
+      416,
+      738
+    ],
+    "original": "#92324D",
+    "color": "#92324D",
+    "old": [
+      59,
+      55
+    ],
+    "position": [
+      85,
+      19
+    ],
+    "gap": 0,
+    "ring": 0.8203,
+    "core": 0.9084,
+    "recipe": 12,
+    "score": 99.4,
+    "source": "legacy"
+  },
+  {
+    "number": "019",
+    "group": "主选",
+    "id": "Y10",
+    "name": "宝蓝外衣",
+    "title": "裘装对镜",
+    "from": [
+      292,
+      836
+    ],
+    "to": [
+      484,
+      545
+    ],
+    "original": "#1759A5",
+    "color": "#1656AD",
+    "old": [
+      17,
+      76
+    ],
+    "position": [
+      73,
+      23
+    ],
+    "gap": 0.01612,
+    "ring": 0.9192,
+    "core": 0.9383,
+    "recipe": 11,
+    "score": 99.5,
+    "source": "legacy"
+  },
+  {
+    "number": "020",
+    "group": "主选",
+    "id": "M03",
+    "name": "蜜金长衣",
+    "title": "烘炉观雪",
+    "from": [
+      426,
+      961
+    ],
+    "to": [
+      361,
+      685
+    ],
+    "original": "#B0946D",
+    "color": "#B4926C",
+    "old": [
+      45,
+      88
+    ],
+    "position": [
+      22,
+      34
+    ],
+    "gap": 0.00759,
+    "ring": 0.9157,
+    "core": 0.9732,
+    "recipe": 17,
+    "score": 99,
+    "source": "legacy"
+  },
+  {
+    "number": "023",
+    "group": "主选",
+    "id": "M06",
+    "name": "月蓝外衫",
+    "title": "持表对菊",
+    "from": [
+      270,
+      922
+    ],
+    "to": [
+      453,
+      643
+    ],
+    "original": "#95A5BE",
+    "color": "#95A5BE",
+    "old": [
+      20,
+      65
+    ],
+    "position": [
+      72,
+      21
+    ],
+    "gap": 0,
+    "ring": 0.8795,
+    "core": 0.807,
+    "recipe": 17,
+    "score": 99.3,
+    "source": "legacy"
+  },
+  {
+    "number": "032",
+    "group": "主选",
+    "id": "L04",
+    "name": "玫红长裙",
+    "title": "麻姑献寿",
+    "from": [
+      495,
+      993
+    ],
+    "to": [
+      522,
+      872
+    ],
+    "original": "#A15662",
+    "color": "#9E5964",
+    "old": [
+      50,
+      85
+    ],
+    "position": [
+      63,
+      23
+    ],
+    "gap": 0.00817,
+    "ring": 0.5951,
+    "core": 0.7309,
+    "recipe": 16,
+    "score": 99,
+    "source": "legacy"
+  },
+  {
+    "number": "003",
+    "group": "主选",
+    "id": "N06",
+    "name": "明黄长袍",
+    "title": "孝庄文皇后便服像",
+    "from": [
+      620,
+      1040
+    ],
+    "to": [
+      374,
+      603
+    ],
+    "original": "#DC9A2D",
+    "color": "#DD992E",
+    "old": [
+      71,
+      83
+    ],
+    "position": [
+      29,
+      23
+    ],
+    "gap": 0.00313,
+    "ring": 0.969,
+    "core": 0.9413,
+    "recipe": 10,
+    "score": 99,
+    "source": "workshop"
+  },
+  {
+    "number": "005",
+    "group": "主选",
+    "id": "N10",
+    "name": "藕粉长裙",
+    "title": "西洋装仕女像",
+    "from": [
+      193,
+      921
+    ],
+    "to": [
+      178,
+      1148
+    ],
+    "original": "#FDD2CD",
+    "color": "#FAD2D0",
+    "old": [
+      31,
+      25
+    ],
+    "position": [
+      27,
+      66
+    ],
+    "gap": 0.00571,
+    "ring": 0.9424,
+    "core": 0.9913,
+    "recipe": 10,
+    "score": 99.2,
+    "source": "editor"
+  },
+  {
+    "number": "062",
+    "group": "主选",
+    "id": "B18",
+    "name": "孔青长袍",
+    "title": "孝慎成皇后观莲图轴",
+    "from": [
+      415,
+      855
+    ],
+    "to": [
+      351,
+      624
+    ],
+    "original": "#277173",
+    "color": "#2E7273",
+    "old": [
+      54,
+      62
+    ],
+    "position": [
+      22,
+      18
+    ],
+    "gap": 0.00632,
+    "ring": 0.8164,
+    "core": 0.8814,
+    "recipe": 10,
+    "score": 99.3,
+    "source": "workshop"
+  },
+  {
+    "number": "064",
+    "group": "主选",
+    "id": "B08",
+    "name": "朱红花袍",
+    "title": "京剧一百人物像册·王大娘",
+    "from": [
+      493,
+      1101
+    ],
+    "to": [
+      714,
+      892
+    ],
+    "original": "#9F3A32",
+    "color": "#9F3A32",
+    "old": [
+      47,
+      66
+    ],
+    "position": [
+      86,
+      31
+    ],
+    "gap": 0,
+    "ring": 0.7619,
+    "core": 0.7437,
+    "recipe": 12,
+    "score": 99.4,
+    "source": "workshop"
+  },
+  {
+    "number": "071",
+    "group": "主选",
+    "id": "P19",
+    "name": "松青外袍",
+    "title": "制丝图册·坐机引丝",
+    "from": [
+      736,
+      551
+    ],
+    "to": [
+      715,
+      454
+    ],
+    "original": "#236C5E",
+    "color": "#1F685A",
+    "old": [
+      46,
+      71
+    ],
+    "position": [
+      33,
+      24
+    ],
+    "gap": 0.01357,
+    "ring": 0.4818,
+    "core": 0.5644,
+    "recipe": 12,
+    "score": 99.2,
+    "source": "workshop"
+  },
+  {
+    "number": "073",
+    "group": "主选",
+    "id": "B09-v2",
+    "name": "蜜黄花衫",
+    "title": "人物册·妇人抱婴",
+    "from": [
+      851,
+      642
+    ],
+    "to": [
+      868,
+      502
+    ],
+    "original": "#CEB07C",
+    "color": "#D0B080",
+    "old": [
+      65,
+      93
+    ],
+    "position": [
+      79,
+      31
+    ],
+    "gap": 0.00617,
+    "ring": 0.9912,
+    "core": 0.5973,
+    "recipe": 13,
+    "score": 99.4,
+    "source": "workshop"
+  },
+  {
+    "number": "074",
+    "group": "主选",
+    "id": "P13",
+    "name": "翠绿花袍",
+    "title": "京剧一百人物像册·丫鬟",
+    "from": [
+      496,
+      1291
+    ],
+    "to": [
+      361,
+      906
+    ],
+    "original": "#52AF7B",
+    "color": "#49AF7D",
+    "old": [
+      58,
+      95
+    ],
+    "position": [
+      18,
+      37
+    ],
+    "gap": 0.00667,
+    "ring": 0.5957,
+    "core": 0.591,
+    "recipe": 15,
+    "score": 99.4,
+    "source": "workshop"
+  },
+  {
+    "number": "081",
+    "group": "主选",
+    "id": "P24",
+    "name": "胭红花袍",
+    "title": "人物册·捧物侍立",
+    "from": [
+      828,
+      602
+    ],
+    "to": [
+      848,
+      487
+    ],
+    "original": "#A83F58",
+    "color": "#AE5164",
+    "old": [
+      62,
+      76
+    ],
+    "position": [
+      77,
+      26
+    ],
+    "gap": 0.04082,
+    "ring": 0.4731,
+    "core": 0.5569,
+    "recipe": 17,
+    "score": 99,
+    "source": "workshop"
+  },
+  {
+    "number": "082",
+    "group": "主选",
+    "id": "B20",
+    "name": "宝蓝花袍",
+    "title": "清人画孝慎成皇后便服观竹像轴",
+    "from": [
+      480,
+      1084
+    ],
+    "to": [
+      468,
+      657
+    ],
+    "original": "#1959B9",
+    "color": "#1E59B9",
+    "old": [
+      70,
+      82
+    ],
+    "position": [
+      66,
+      19
+    ],
+    "gap": 0.00283,
+    "ring": 0.6588,
+    "core": 0.8274,
+    "recipe": 16,
+    "score": 99,
+    "source": "workshop"
+  },
+  {
+    "number": "083",
+    "group": "主选",
+    "id": "P10",
+    "name": "桃红外衫",
+    "title": "制丝图册·安放蚕匾",
+    "from": [
+      877,
+      625
+    ],
+    "to": [
+      831,
+      500
+    ],
+    "original": "#C76A7D",
+    "color": "#C6697C",
+    "old": [
+      70,
+      82
+    ],
+    "position": [
+      33,
+      23
+    ],
+    "gap": 0.00317,
+    "ring": 0.7722,
+    "core": 0.8275,
+    "recipe": 15,
+    "score": 99.2,
+    "source": "workshop"
+  },
+  {
+    "number": "088",
+    "group": "主选",
+    "id": "B17",
+    "name": "湖蓝花衫",
+    "title": "京剧一百人物像册·化身",
+    "from": [
+      646,
+      1042
+    ],
+    "to": [
+      495,
+      918
+    ],
+    "original": "#14759D",
+    "color": "#10779A",
+    "old": [
+      54,
+      71
+    ],
+    "position": [
+      28,
+      34
+    ],
+    "gap": 0.00869,
+    "ring": 0.748,
+    "core": 0.948,
+    "recipe": 14,
+    "score": 99.6,
+    "source": "workshop"
+  },
+  {
+    "number": "063",
+    "group": "备选",
+    "id": "B30",
+    "name": "靛蓝外衫",
+    "title": "制丝图册·采桑",
+    "from": [
+      687,
+      584
+    ],
+    "to": [
+      704,
+      471
+    ],
+    "original": "#3C6A8B",
+    "color": "#3E6B8A",
+    "old": [
+      38,
+      74
+    ],
+    "position": [
+      53,
+      24
+    ],
+    "gap": 0.00448,
+    "ring": 0.4479,
+    "core": 0.5557,
+    "recipe": 15,
+    "score": 99.3,
+    "source": "workshop"
+  },
+  {
+    "number": "068",
+    "group": "备选",
+    "id": "P05",
+    "name": "松绿外衫",
+    "title": "人物册·榻前相扶",
+    "from": [
+      732,
+      589
+    ],
+    "to": [
+      782,
+      484
+    ],
+    "original": "#2D7D61",
+    "color": "#2C7C66",
+    "old": [
+      38,
+      77
+    ],
+    "position": [
+      63,
+      20
+    ],
+    "gap": 0.00915,
+    "ring": 0.6023,
+    "core": 0.804,
+    "recipe": 11,
+    "score": 100,
+    "source": "workshop"
+  },
+  {
+    "number": "076",
+    "group": "备选",
+    "id": "B23",
+    "name": "柿橙长衫",
+    "title": "制丝图册·展丝",
+    "from": [
+      990,
+      647
+    ],
+    "to": [
+      1019,
+      502
+    ],
+    "original": "#BA6A4F",
+    "color": "#BA6A50",
+    "old": [
+      47,
+      79
+    ],
+    "position": [
+      76,
+      20
+    ],
+    "gap": 0.00123,
+    "ring": 0.6727,
+    "core": 0.86,
+    "recipe": 13,
+    "score": 99.3,
+    "source": "workshop"
+  },
+  {
+    "number": "091",
+    "group": "备选",
+    "id": "P11",
+    "name": "蔷粉外衫",
+    "title": "制丝图册·俯身理线",
+    "from": [
+      1048,
+      566
+    ],
+    "to": [
+      1076,
+      423
+    ],
+    "original": "#C67488",
+    "color": "#C67387",
+    "old": [
+      57,
+      85
+    ],
+    "position": [
+      75,
+      21
+    ],
+    "gap": 0.00238,
+    "ring": 0.8333,
+    "core": 0.6999,
+    "recipe": 16,
+    "score": 99,
+    "source": "workshop"
+  },
+  {
+    "number": "040",
+    "group": "备选",
+    "id": "L08",
+    "name": "烟蓝长裙",
+    "title": "美人猫图",
+    "from": [
+      329,
+      1071
+    ],
+    "to": [
+      300,
+      1026
+    ],
+    "original": "#7C98A4",
+    "color": "#7C98A4",
+    "old": [
+      41,
+      39
+    ],
+    "position": [
+      23,
+      23
+    ],
+    "gap": 0,
+    "ring": 0.8196,
+    "core": 0.5835,
+    "recipe": 16,
+    "score": 99.3,
+    "source": "legacy"
+  }
+]

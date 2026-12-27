@@ -1,0 +1,954 @@
+{
+  "version": "portrait-1.1-4760db62ae48",
+  "challengeVersion": "portrait-review-v1-b98a8a116cb633b9b856",
+  "metrics": {
+    "first": {
+      "label": "首次识别完整",
+      "count": 29,
+      "total": 30,
+      "target": null,
+      "passed": null
+    },
+    "complete": {
+      "label": "补测后记录完整",
+      "count": 30,
+      "total": 30,
+      "target": 100,
+      "passed": true
+    },
+    "located": {
+      "label": "参照位置有重叠",
+      "count": 25,
+      "total": 26,
+      "target": null,
+      "passed": null
+    },
+    "type": {
+      "label": "位置与衣类相符",
+      "count": 25,
+      "total": 26,
+      "target": 90,
+      "passed": true
+    },
+    "found": {
+      "label": "位置、衣类和色系相符",
+      "count": 25,
+      "total": 26,
+      "target": 90,
+      "passed": true
+    },
+    "ready": {
+      "label": "参照衣物有可用色",
+      "count": 25,
+      "total": 26,
+      "target": 80,
+      "passed": true
+    },
+    "primary": {
+      "label": "首选命中参照",
+      "count": 21,
+      "total": 25,
+      "target": 85,
+      "passed": false
+    },
+    "crop": {
+      "label": "近景保留头部",
+      "count": 1,
+      "total": 5,
+      "target": null,
+      "passed": null
+    },
+    "held": {
+      "label": "按初审暂缓",
+      "count": 0,
+      "total": 5,
+      "target": null,
+      "passed": null
+    },
+    "hard": {
+      "label": "像素、轮廓与回放",
+      "count": 56,
+      "total": 56,
+      "target": 100,
+      "passed": true
+    }
+  },
+  "rows": [
+    {
+      "id": "L07",
+      "status": "ok",
+      "primary": "#4C6F7C",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        408,
+        997
+      ],
+      "focus": [
+        0,
+        0,
+        919,
+        1440
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "status": "ok",
+      "primary": "#A87845",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        378,
+        1077
+      ],
+      "focus": [
+        189,
+        222,
+        546,
+        1092
+      ],
+      "piece": "黄外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L22",
+      "status": "ok",
+      "primary": "#468CAD",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        321,
+        971
+      ],
+      "focus": [
+        314,
+        562,
+        342,
+        632
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "status": "ok",
+      "primary": "#BB6F55",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        210,
+        613
+      ],
+      "focus": [
+        0,
+        0,
+        769,
+        1440
+      ],
+      "piece": "红外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "Y10",
+      "status": "ok",
+      "primary": "#115093",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        345,
+        669
+      ],
+      "focus": [
+        0,
+        0,
+        600,
+        1121
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "status": "ok",
+      "primary": "#77986B",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        571,
+        648
+      ],
+      "focus": [
+        224,
+        185,
+        477,
+        921
+      ],
+      "piece": "绿围裙",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        },
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "status": "review",
+      "primary": "#958671",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        365,
+        690
+      ],
+      "focus": [
+        0,
+        0,
+        704,
+        1440
+      ],
+      "piece": "灰外袍",
+      "issues": [
+        "目标在备选里 · 蓝色长裙"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "status": "ok",
+      "primary": "#264F6B",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        627,
+        631
+      ],
+      "focus": [
+        232,
+        103,
+        515,
+        947
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "status": "ok",
+      "primary": "#8F364E",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        429,
+        682
+      ],
+      "focus": [
+        0,
+        0,
+        750,
+        1440
+      ],
+      "piece": "红外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "status": "ok",
+      "primary": "#99A8BB",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        497,
+        620
+      ],
+      "focus": [
+        0,
+        0,
+        756,
+        1440
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "status": "review",
+      "primary": "#898D6A",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        402,
+        490
+      ],
+      "focus": [
+        0,
+        0,
+        1185,
+        1440
+      ],
+      "piece": "绿外衣",
+      "issues": [
+        "首选未命中参照衣物、色系或区域",
+        "未识别预期衣物 · 蓝色背心"
+      ],
+      "checks": [
+        {
+          "found": false,
+          "ready": false
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "status": "review",
+      "primary": "#314958",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        381,
+        797
+      ],
+      "focus": [
+        175,
+        356,
+        386,
+        703
+      ],
+      "piece": "蓝外袍",
+      "issues": [
+        "目标在备选里 · 浅紫外衣"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "status": "ok",
+      "primary": "#34445E",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        403,
+        778
+      ],
+      "focus": [
+        0,
+        0,
+        812,
+        1440
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "status": "ok",
+      "primary": "#5E505D",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        421,
+        704
+      ],
+      "focus": [
+        170,
+        292,
+        370,
+        666
+      ],
+      "piece": "紫外衣",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "status": "ok",
+      "primary": "#B07576",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        940,
+        436
+      ],
+      "focus": [
+        0,
+        0,
+        1440,
+        1108
+      ],
+      "piece": "红上衣",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "status": "review",
+      "primary": "#BCBEAF",
+      "matches": true,
+      "crop": false,
+      "recovered": false,
+      "sample": [
+        478,
+        795
+      ],
+      "focus": [
+        0,
+        0,
+        1440,
+        1169
+      ],
+      "piece": "青外袍",
+      "issues": [
+        "尚未放大人物并保留头部线索"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "status": "review",
+      "primary": "#B99559",
+      "matches": true,
+      "crop": false,
+      "recovered": false,
+      "sample": [
+        374,
+        764
+      ],
+      "focus": [
+        0,
+        0,
+        913,
+        1440
+      ],
+      "piece": "黄上衣",
+      "issues": [
+        "尚未放大人物并保留头部线索"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L30",
+      "status": "ok",
+      "primary": "#D46547",
+      "matches": true,
+      "crop": true,
+      "recovered": false,
+      "sample": [
+        512,
+        642
+      ],
+      "focus": [
+        299,
+        278,
+        320,
+        565
+      ],
+      "piece": "红外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L28",
+      "status": "review",
+      "primary": "#9C5859",
+      "matches": true,
+      "crop": false,
+      "recovered": false,
+      "sample": [
+        587,
+        586
+      ],
+      "focus": [
+        0,
+        0,
+        831,
+        1440
+      ],
+      "piece": "红长裙",
+      "issues": [
+        "尚未放大人物并保留头部线索"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L25",
+      "status": "review",
+      "primary": "#A35342",
+      "matches": true,
+      "crop": false,
+      "recovered": false,
+      "sample": [
+        305,
+        667
+      ],
+      "focus": [
+        0,
+        0,
+        811,
+        1440
+      ],
+      "piece": "红外衣",
+      "issues": [
+        "尚未放大人物并保留头部线索"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "status": "ok",
+      "primary": "#1D4567",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        388,
+        661
+      ],
+      "focus": [
+        282,
+        89,
+        424,
+        778
+      ],
+      "piece": "蓝外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "status": "review",
+      "primary": "#54577A",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        505,
+        846
+      ],
+      "focus": [
+        0,
+        0,
+        749,
+        1440
+      ],
+      "piece": "蓝外袍",
+      "issues": [
+        "目标在备选里 · 金黄朝袍"
+      ],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "status": "ok",
+      "primary": "#8C8D88",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        352,
+        751
+      ],
+      "focus": [
+        0,
+        0,
+        788,
+        1440
+      ],
+      "piece": "灰外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "status": "ok",
+      "primary": "#799275",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        332,
+        497
+      ],
+      "focus": [
+        0,
+        0,
+        788,
+        1440
+      ],
+      "piece": "绿外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "status": "ok",
+      "primary": "#AE8E68",
+      "matches": true,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        388,
+        702
+      ],
+      "focus": [
+        0,
+        0,
+        776,
+        1440
+      ],
+      "piece": "黄外袍",
+      "issues": [],
+      "checks": [
+        {
+          "found": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "status": "review",
+      "primary": "#939681",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        395,
+        586
+      ],
+      "focus": [
+        0,
+        0,
+        749,
+        1440
+      ],
+      "piece": "绿外袍",
+      "issues": [
+        "按初审约定需复核，工坊仍给出首选"
+      ],
+      "checks": []
+    },
+    {
+      "id": "L02",
+      "status": "review",
+      "primary": "#C1AA83",
+      "matches": false,
+      "crop": null,
+      "recovered": true,
+      "sample": [
+        681,
+        1265
+      ],
+      "focus": [
+        0,
+        0,
+        910,
+        1440
+      ],
+      "piece": "白外袍",
+      "issues": [
+        "按初审约定需复核，工坊仍给出首选"
+      ],
+      "checks": []
+    },
+    {
+      "id": "L15",
+      "status": "review",
+      "primary": "#8B6E4C",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        167,
+        963
+      ],
+      "focus": [
+        0,
+        0,
+        821,
+        1440
+      ],
+      "piece": "棕外袍",
+      "issues": [
+        "按初审约定需复核，工坊仍给出首选"
+      ],
+      "checks": []
+    },
+    {
+      "id": "L17",
+      "status": "review",
+      "primary": "#705A43",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        516,
+        1004
+      ],
+      "focus": [
+        0,
+        0,
+        849,
+        1440
+      ],
+      "piece": "棕长裙",
+      "issues": [
+        "按初审约定需复核，工坊仍给出首选"
+      ],
+      "checks": []
+    },
+    {
+      "id": "L27",
+      "status": "review",
+      "primary": "#484D36",
+      "matches": false,
+      "crop": null,
+      "recovered": false,
+      "sample": [
+        395,
+        804
+      ],
+      "focus": [
+        0,
+        0,
+        811,
+        1440
+      ],
+      "piece": "绿外衣",
+      "issues": [
+        "按初审约定需复核，工坊仍给出首选"
+      ],
+      "checks": []
+    }
+  ],
+  "judge": [
+    {
+      "id": "8fb0bbe45dedc6bd829e",
+      "ok": true
+    },
+    {
+      "id": "10533a038154109a1d79",
+      "ok": true
+    },
+    {
+      "id": "0205e1bb38d63a0e270e",
+      "ok": true
+    },
+    {
+      "id": "a0471606d4672aa62658",
+      "ok": true
+    },
+    {
+      "id": "f02cb637d56c8fc45605",
+      "ok": true
+    },
+    {
+      "id": "2d6f6c5fb8598e04ef80",
+      "ok": true
+    },
+    {
+      "id": "6b957469f761aaddd98b",
+      "ok": true
+    },
+    {
+      "id": "cc231d564a3dbde1a03f",
+      "ok": true
+    },
+    {
+      "id": "5f13fb6b579178e1d164",
+      "ok": true
+    },
+    {
+      "id": "39594155b07ffc05c0d7",
+      "ok": true
+    },
+    {
+      "id": "189ab2b0284b652ff3cf",
+      "ok": true
+    },
+    {
+      "id": "ca48f19622d6f0874739",
+      "ok": true
+    },
+    {
+      "id": "080fe4d8f2b7b778cb79",
+      "ok": true
+    },
+    {
+      "id": "1628f21363dd98e34330",
+      "ok": true
+    },
+    {
+      "id": "5d09bcd53f1caad065fe",
+      "ok": true
+    },
+    {
+      "id": "b485e8650e2b343f3100",
+      "ok": true
+    },
+    {
+      "id": "d7083df08789da561396",
+      "ok": true
+    },
+    {
+      "id": "fe04cfe8f4237bcebe4e",
+      "ok": true
+    },
+    {
+      "id": "0bc4b7d50df0b6e44177",
+      "ok": true
+    },
+    {
+      "id": "f833a7030cd456d902c2",
+      "ok": true
+    },
+    {
+      "id": "d28e6883250e23c11ef8",
+      "ok": false
+    },
+    {
+      "id": "4bf364ece960af38f311",
+      "ok": true
+    }
+  ]
+}

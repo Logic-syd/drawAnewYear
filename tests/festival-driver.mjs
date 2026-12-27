@@ -1,0 +1,77 @@
+// Public touch targets only. Inspect the text painted in a frame; no API
+// inside the game or direct changes to its state are needed for testing.
+import assert from "node:assert/strict";
+import { join } from "node:path";
+import { pigments } from "../src/core.ts";
+import { season, progressKey, notesKey, calendarKey } from "./season-deck.mjs";
+import { decodeReport } from "../src/trial/records.ts";
+export const key = progressKey,
+  logKey = notesKey,
+  dayKey = calendarKey;
+export const ids = new Set(season.map((a) => a.id));
+export const near = [0, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6, 6, 6, 7, 7];
+export const fixedDay = new Date(2026, 11, 30, 11, 42).getTime();
+export function drive(p, out, press, read) {
+  const words = () => p.evaluate(() => window.lines);
+  const seen = async (word) => {
+    try {
+      await p.waitForFunction((t) => !!window.lines?.[t], word, {
+        timeout: 7800,
+      });
+    } catch {
+      assert.fail(
+        "未出现 " + word + "  ·  " + JSON.stringify(Object.keys(await words())),
+      );
+    }
+  };
+  const tap = async (t) => {
+    await seen(t);
+    const { x, y } = (await words())[t];
+    await press(x, y);
+  };
+  const layout = async () => {
+    const all = await words(),
+      a = all["朱砂"],
+      b = all["石青"];
+    assert(a && b, "未找到小色碟 " + Object.keys(all).join(","));
+    const k = (b.x - a.x) / 262.5;
+    return { x: a.x + 197.25 * k, y: a.y - 161 * k, k };
+  };
+  const dip = async () => {
+    const { x, y } = await layout();
+    await press(x, y);
+  };
+  const paint = async (indices) => {
+    const { x, y } = await layout();
+    for (let i = 0; i < indices.length; i++) {
+      if (indices[i] !== indices[i - 1]) await tap(pigments[indices[i]]);
+      await press(x, y);
+    }
+  };
+  const shot = (label) =>
+    p.screenshot({ path: join(out, label + ".jpg"), quality: 90 });
+  const bounds = async () => {
+    const { width, height } = p.viewportSize();
+    for (const [text, { x, y, w }] of Object.entries(await words())) {
+      assert(
+        x - w / 2 >= -1 && x + w / 2 <= width + 1 && y >= 0 && y <= height,
+        "文字出界 " + text + JSON.stringify({ x, y, w, width, height }),
+      );
+    }
+  };
+  return {
+    p,
+    words,
+    seen,
+    tap,
+    dip,
+    layout,
+    paint,
+    shot,
+    bounds,
+    data: async () => JSON.parse(await read(key)),
+    report: async () =>
+      decodeReport(JSON.parse(await read(logKey)).report, ids),
+    cal: async () => JSON.parse(await read(dayKey)),
+  };
+}

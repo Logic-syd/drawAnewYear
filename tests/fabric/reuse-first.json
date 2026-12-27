@@ -1,0 +1,11 @@
+{
+  "build": "bf763f6e162fbce0921ac391143f6fe75fad56437a0d81556869a5fce738e373",
+  "status": "failed",
+  "coldImports": [
+    {"name":"run-1","inputs":45,"saved":40,"pngReviews":5,"missingAPIReplies":0},
+    {"name":"run-2","inputs":45,"saved":40,"pngReviews":5,"missingAPIReplies":0},
+    {"name":"variants","inputs":55,"saved":48,"pngReviews":7,"missingAPIReplies":0}
+  ],
+  "reason": "小样本可携版已通过，但整批识别未能保留人脸复核结果。JPEG 使用 Blob，PNG 拼图使用 Uint8Array。首版只支持前者，未重用不完整记录。",
+  "fix": "对 PNG 字节视图的有效范围和 MIME 一起计算摘要，加入局部内容变动及复核人数不符的覆盖。按原流程重新从空记录导入，首轮整批再导入一次并对比所有解包文件。"
+}

@@ -1,0 +1,32 @@
+{
+  "version": "selection-1.0-v1",
+  "model": "gpt-6.1-sol",
+  "budgetUSD": 5,
+  "operatingLimitUSD": 4.85,
+  "ratesPerMillion": {"input": 2, "read": 0.1, "write": 2.5, "output": 10},
+  "framingSha256": "f3d865cde3afd89c88567bf63257c77297be6c930fb3d519723e483602e628b5",
+  "totals": {"paintings":45, "references":59, "primaryPieces":46, "oldUsablePerReplay":114},
+  "baseline": {"first":[35,36], "paired":33, "combined":41},
+  "minimums": {
+    "pairedFirst":40,
+    "pairedRepresentative":35,
+    "representativeGains":3,
+    "legacyFirstLosses":0,
+    "primaryPerRun":42,
+    "liveFirst":36,
+    "liveRepresentative":32,
+    "reviewAcceptedFraction":0.85,
+    "minVotes":125,
+    "recipe":0.99
+  },
+  "evidence":{"radius":0.075, "clothFraction":0.13, "neighborhood":0.40, "radiusFraction":0.01, "step":3},
+  "rules":[
+    "冻结原 45 幅、59 件参照和两轮 0.9 回放。保留 0.9 取景与指认验收。用户偏好与验收分开。不能按文件名、画名、样本编号、坐标清单或特定颜色硬编码首选。",
+    "以原 linkPick 检查首选的穿着者、衣类、色系、区域重合及实际像素。每轮每幅至多一个首选，备选不抵分。两轮必须在同画分别通过，缺失计失败。两轮都通过的原 33 幅不可退步。",
+    "独立按预标主衣料采样。计算与目标色的 OKLab 距离不超过 0.075 的像素占比。整件参照布面至少 13%，取样点附近至少 40%。整件按原画 3 像素步长，邻域取短边 1% 半径的圆，包含范围内的衣褶、图案、边线和背景。两项均过且指向主参照才得分。此判定不用于生产选点。",
+    "额外实测同样的 45 幅，按原工坊请求，首次有效录制，逐图独立报告，不能拼接已有两轮填空。测试新回复的稳定性，不能声称是新画。",
+    "用新的独立 API 请求盲审三轮每个首选的题面、圈心和色样，不透露画名、预选答案、版本与算法评分。首选缺失仍占 45 幅分母。圈在衣物上且能代表主体底色才通过。每轮比例至少 85%，三轮总共至少 125 份有效答复。独立于已封存的无白圈指认。",
+    "每个导出的候选都有真实底图像素、无标记 PNG、合法画框、至少 10 设计单位的圈心余量，以及游戏实证的 7 至 20 笔配方。前六笔含连续长划的全部组合不能达到 99%。角色冲突、男子和孩童禁止入选。三轮实际 ZIP、表格、预览与离线核对。",
+    "采用项目已有美元单价估算，单次请求前预留最坏用量，记录每次原始用量和未决请求，累计不超过 5 美元，失败不换模型。"
+  ]
+}

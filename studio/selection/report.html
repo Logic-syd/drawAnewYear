@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>妈妈的新衣 · 丹青工坊 1.0 选题验收</title>
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <header id="top">
+    <div class="wrap mast"><div><b class="brand">画个中国年</b><span>丹青工坊 1.0</span></div><span class="mark">选题验收</span></div>
+    <div class="wrap hero">
+      <div>
+        <div class="pre">人物画　/　原色选题</div>
+        <h1>妈妈的新衣</h1>
+        <p id="lead"></p>
+        <div class="actions"><a href="#compare">看新旧对照</a><a href="#limits">看失误和边界</a></div>
+      </div>
+      <figure id="heroPair"></figure>
+    </div>
+  </header>
+  <nav aria-label="报告章节"><div class="wrap"><a href="#results">结果</a><a href="#compare">逐画</a><a href="#limits">失误</a><a href="#audit">盲审</a><a href="#stress">加测</a><a href="#cost">用量</a></div></nav>
+  <main class="wrap">
+    <section id="results">
+      <div class="eyebrow">01　同一批画，三次识别</div>
+      <h2>选对衣服，也要选对底色</h2>
+      <div id="kpis" class="grid"></div>
+      <div class="table" id="trials"></div>
+      <p class="note" id="stability"></p>
+      <p class="note">每幅最多算一题，备选不抵分，没出题也算失败。《麻姑献寿》的围裙、长裙都属于预先指定的主衣物。前两轮使用原有模型回复开发和回归，第三轮使用新回复检验稳定性，三轮画作相同。</p>
+      <details>
+        <summary>怎样判定首选和原色</summary>
+        <p>开发前已标出 45 幅画中的 59 件衣物，其中 46 件可作为主要目标。首选须同时认对穿着者、衣类和色系，轮廓重合过线，且取色点确实在该件衣物的预标范围内。</p>
+        <p>再把真实取样色与预标范围内的像素比较。OKLab 色差不超过 0.075 的像素，须占整件衣料至少 13%，占取样点附近至少 40%。整件每隔 3 像素采样，附近取短边 1% 为半径的圆。衣褶、绣纹都有机会入选，验收仍把它们计入分母。</p>
+        <p id="rule"></p>
+      </details>
+    </section>
+    <section id="compare">
+      <div class="eyebrow">02　同一幅画的两个版本</div>
+      <h2>白圈落在哪里</h2>
+      <p>左边是 0.9，右边是 1.0。点击画面可看完整构图。白圈标出取色中心，下方色条取自底图原像素。题面预览做过缩放，颜色以色条和色值为准。</p>
+      <div class="tools">
+        <div id="runs" role="group" aria-label="选择识别轮次"></div>
+        <label class="ringToggle"><input type="checkbox" id="unmarked">隐藏白圈</label>
+      </div>
+      <div class="tools second">
+        <div id="filters" role="group" aria-label="按表现筛选"></div>
+        <label><span class="sr">找画</span><input id="query" type="search" placeholder="输入画名或编号" autocomplete="off"></label>
+      </div>
+      <p id="found" class="note" role="status"></p>
+      <div id="cards"></div>
+      <button id="more" type="button" class="more">显示余下画作</button>
+    </section>
+    <section id="limits">
+      <div class="eyebrow">03　保留失败记录</div>
+      <h2>哪些画还会看错</h2>
+      <p>下面列出三轮中至少一次未通过主衣物、取色或盲审的画。点任意一行，会切到对应轮次的新旧对照。</p>
+      <div id="problems"></div>
+    </section>
+    <section id="audit">
+      <div class="eyebrow">04　看图复核与配方校验</div>
+      <h2>把参考答案藏起来再看</h2>
+      <p>GPT-6.1-sol 每次只看一道题的题干、干净画面、带白圈画面和色条。既要圈在指定人物的衣物上，颜色也要能代表成片底料。审查者看不到版本、画名、评分和预标区域。这里检验看图判断，未做真人试玩。</p>
+      <div class="table" id="reviews"></div>
+      <div class="callout" id="calibration"></div>
+      <div id="order" hidden>
+        <h3>回到全画，互换左右位置再问一次</h3>
+        <p id="pairInfo"></p>
+        <div class="table" id="pairResults"></div>
+        <p id="pairNote" class="note">《凤城公主像》两次被判为都不合适。全画比较把人物认成男子，其中一次提到胡须。核看所供原图，右侧题字为“雍正長女鳳城公主之像”，下巴下方有深色毛领。原图三轮和压缩图一轮均认作女子，本题保留，比较结果照录。《烘炉观雪》一次判为相当，一次偏向旧版，计入分歧。</p>
+        <details><summary>看换了衣服的题和两次判断</summary><div id="pairReasons"></div></details>
+      </div>
+      <h3>解压工坊导出的题图</h3>
+      <p id="safety"></p>
+      <div id="export" class="table"></div>
+    </section>
+    <section id="stress">
+      <div class="eyebrow">05　补充测试</div>
+      <h2>压缩图和陌生画面</h2>
+      <p id="quality"></p>
+      <details id="missedExtra"><summary>查看压缩图失误和盲审分歧</summary>
+        <div id="missedGrid"></div>
+      </details>
+      <h3>再换十幅画</h3>
+      <div id="other"></div>
+      <p class="note" id="extrasNote"></p>
+      <p class="note">这十幅来自项目已有素材，含多人横卷和低分辨率片段。未给它们预先指定唯一目标。报告保留出题、空缺和复核结果，单独记录，不并入 45 幅主测试。</p>
+    </section>
+    <section id="cost">
+      <div class="eyebrow">06　公开计算口径</div>
+      <h2>本版 API 用量</h2>
+      <div id="bill" class="table"></div>
+      <p id="estimate" class="note"></p>
+    </section>
+  </main>
+  <footer class="wrap"><span>丹青工坊 1.0　·　内部制题测试</span><a href="#top">回到顶部 ↑</a></footer>
+  <dialog id="picture"><form method="dialog"><strong id="artTitle"></strong><button aria-label="关闭全画">关闭</button></form><div id="zoom"></div><div id="caption"></div></dialog>
+  <script type="application/json" id="record">/*DATA*/</script>
+  <script>/*CLIENT*/</script>
+</body>
+</html>

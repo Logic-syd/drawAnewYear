@@ -1,0 +1,122 @@
+{
+  "f1819864dc8f291db6994e2af5044dbc1615f257a1ce9a9dacd49add1bddf73b": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 121,
+      "total_tokens": 982,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":true,\"reason\":\"画中仅一位坐着的成年女子，白圈中心在其主要外袍的下部衣料上，色条的灰蓝色能代表外袍成片的蓝色底料，而非金线或局部绣色。\"}"
+  },
+  "1b74837a8d305f60fc4f087f586e3578a450b5b8413274145d8aee4c7016fa75": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 139,
+      "total_tokens": 1000,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":true,\"reason\":\"画中仅一位坐着的成年女子，白圈中心位于其蓝底外袍的下摆，属全身显眼的主要衣物，底部色条能代表外袍成片的深蓝底料。\"}"
+  },
+  "e1bbfe5fdaf85b4ab8a218aeb5d2236ecda3f6a4f60a93b0729e2dc720f2dcbe": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 860,
+      "completion_tokens": 339,
+      "total_tokens": 1199,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 259,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":false,\"reason\":\"画中仅一位成年女子，白圈中心位于其显眼的金黄色外层上衣，但圈中浅米金色团花纹饰不能代表上衣成片的金黄底料。\"}"
+  },
+  "c15d6d0ca07960e29d3b39dbe4e82e7c257b28871c7f72555dda9b8df59ed263": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 197,
+      "total_tokens": 1059,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 109,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":false,\"reason\":\"题干可指向画中俯身的成年女子，白圈中心在其显眼的橄榄黄褐色外衣袖部，但色条偏灰褐，不能代表外衣成片的黄绿色底料。\"}"
+  },
+  "0f4b88a8d227da82a517e2157ebc8edb3f765103cc80efcb9376c85bdd1c4356": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 166,
+      "total_tokens": 1028,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":true,\"reason\":\"画中仅一位坐着的成年女子，白圈中心落在其灰米色外袍垂至膝下的衣片上，外袍占据主要衣着面积，底部色条能代表其成片底料而非深色褶影或红色内层。\"}"
+  },
+  "3afe6c4a211380efad8e813081661ce602dc879842e3960b0c2b5016e1061a5b": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 160,
+      "total_tokens": 1022,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"person\":true,\"piece\":true,\"prominent\":true,\"dye\":true,\"reason\":\"抱孩子的成年女子可唯一确定，白圈中心落在其外袍向下延伸的黄褐色衣料上，并非下露的红色内裙；外袍面积显眼，色条也与其成片底料相符。\"}"
+  }
+}

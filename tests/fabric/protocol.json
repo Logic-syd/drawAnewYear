@@ -1,0 +1,32 @@
+{
+  "version": "fabric-1.1",
+  "model": "gpt-6.1-sol",
+  "baseline": {
+    "works": 45, "garments": 59, "primaryReferences": 46,
+    "representative": [43, 44, 40, 37],
+    "primary": [44, 45, 44, 44],
+    "originalIntersection": 40, "allIntersection": 35,
+    "oldGeometry": 41
+  },
+  "minimums": {
+    "representative": [43, 44, 42, 39],
+    "paired": 43, "originalIntersection": 42, "allIntersection": 38,
+    "priorAllLost": 0, "primaryPerRun": 43, "safetyFailures": 0,
+    "blindOfWorks": 0.88, "blindOnChanges": 0.90,
+    "eligiblePerRun": 34, "recommendedPrecision": 0.94,
+    "gallerySafety": 0, "negativeControls": 4
+  },
+  "unseenReplay": {
+    "count": 24, "sort": "sha256(fabric-1.1|<full pixel hash>)",
+    "note": "方案封定后，再用同一批中按像素摘要选出的画，另取一次全新识别，比较相同输入下的两套算法。是相同画作的新回答，不称为陌生画。不用结果反向改本轮算法。"
+  },
+  "checks": [
+    "按 1.0 同一原画、预标区域、衣物穿着者、衣类、色系、轮廓重合、整件与邻域代表性计分。空缺和暂缓保留在分母。预标数据只进入独立评分程序。",
+    "前三次全图及一次 720 图均以 45 幅为分母。每画每轮仅一件首选，备选不抵分。报告四轮交集、得失明细、额外 6 幅场景与 4 幅对照，至少保留此前四轮全部通过的 35 幅。",
+    "所有画框、人物、归属和题干沿用 0.9，核对每件的一致性。未修改的 0.9 独立指认仅用于原题回归。重新发起本版首选题目盲审，按圈心和色条同时通过，旧答卷不充当本版新投票。未完成时注明待验证。",
+    "画名、样本号、文件名、标注和审核答复禁止进入算法。保留所有候选的原像素和 7 至 20 笔规则，含长划前六笔达不到 99%。新取点必须落在同一预测衣料，保留原始画框和足够边距。做真实浏览器整批导入、导出、回读及离线回归。",
+    "推荐与暂缓按本幅预测和像素判断。推荐精度按推荐集中预标与底色均通过的比例计，不能取代全 45 幅。角色争议、男子、儿童不得成为目标。",
+    "保留旧请求、旧协议和旧结果。核算开发测试累计预算，默认使用离线录制，不改变已发布的游戏或题库。"
+  ],
+  "budget": {"limitUSD": 5, "stopUSD": 4.82, "previousUSD": 3.348583, "maxParallel": 4}
+}

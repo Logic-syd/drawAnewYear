@@ -1,0 +1,402 @@
+{
+  "a88a2a645ecd4e5ad7362612c83920699c2daf0c026eb3d3afc154c63062d22a": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 245,
+      "total_tokens": 886,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 168,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻长裙，披帛绕臂，手持拂尘立于云上\",\"kind\":\"女子\"},{\"clue\":\"束发着袍独自骑牛，举起双臂仰望云上人\",\"kind\":\"男子\"}]}"
+  },
+  "bf1f5b72144f78662efdf81acb0da69839a495d186c67079d134f9678d3d77a6": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 779,
+      "completion_tokens": 349,
+      "total_tokens": 1128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 277,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙披帛，持剑展臂\",\"kind\":\"女子\"},{\"clue\":\"额顶光裸留侧发，身形幼小，与高者持剑相对\",\"kind\":\"孩童\"}]}"
+  },
+  "044df82830e051497205de790a89b003767b3f911a4458b47894c52c42bef816": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 138,
+      "total_tokens": 1379,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"人脸\"]}"
+  },
+  "e996a38903e72fdd17c2d3b5298a00b8d93c3ecb39712bd5233b58feada23321": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "cee5700cd735be0dc9530f3a7a3ffe1a63d2619f1c4890caee322ebf087dbdc4": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 96,
+      "total_tokens": 793,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 28,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"挽高髻着长裙，坐于椅上怀抱幼儿\",\"kind\":\"女子\"},{\"clue\":\"身形幼小，穿红衣依偎长辈怀中\",\"kind\":\"孩童\"}]}"
+  },
+  "6c05c2a59606a714391fbd4b19f277c0db3421e404a3be39514da6e9d7620d1d": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "80c676a3629529140f516766c4633e519547e742980f564224e8a0226d2f4814": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 657,
+      "completion_tokens": 688,
+      "total_tokens": 1345,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙，身形高挑立于群童之间\",\"kind\":\"女子\"},{\"clue\":\"圆脸短身着彩衣，攀坐树枝间\",\"kind\":\"孩童\"},{\"clue\":\"头顶束发，红衣短身，俯身与两童相嬉\",\"kind\":\"孩童\"},{\"clue\":\"双髻圆脸，穿花衣黄裤，身量幼小\",\"kind\":\"孩童\"},{\"clue\":\"剃发留髻，短身前倾，伸手与同伴嬉戏\",\"kind\":\"孩童\"},{\"clue\":\"双髻圆脸穿绿衣，身量矮小，举手执物\",\"kind\":\"孩童\"}]}"
+  },
+  "9baabd7f82f0c7dc99ba7bb3f58746621a8fddb12bd60b45b323f0b2bb7404c7": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 748,
+      "completion_tokens": 236,
+      "total_tokens": 984,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"戴垂帷帽、披长氅，内着曳地裙装\",\"kind\":\"女子\"}]}"
+  },
+  "9f7ca1e4c2165f5158a5474e0930e775bbeca98c2904ad3e618f91e82d06bbe9": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "11a4dd103479d42353cc4ad82c58cd017d485d9b07da92586ab4b97d3a614a88": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 59,
+      "total_tokens": 1300,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"非人脸\",\"人脸\"]}"
+  },
+  "27dde3f7a7a84a01819d2bd12a08fdcb91104e5863525e4fd2524b964f3f7359": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 109,
+      "total_tokens": 750,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"挽髻着长裙，俯身伸手与幼童相戏\",\"kind\":\"女子\"},{\"clue\":\"身躯短小，穿短衣裤，仰头伸手与长辈嬉戏\",\"kind\":\"孩童\"}]}"
+  },
+  "c9bbb095471b2997d04252e32a929fdb728d8af2efdf1038a6545565646e3c75": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 732,
+      "completion_tokens": 348,
+      "total_tokens": 1080,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 234,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻长裙，俯身注视身前玩耍者\",\"kind\":\"女子\"},{\"clue\":\"红衣戴帽，身量幼小，与同伴奏乐\",\"kind\":\"孩童\"},{\"clue\":\"绿衣短身，双手执槌在鼓前敲击\",\"kind\":\"孩童\"},{\"clue\":\"身形幼小，仰头举手与同伴嬉戏\",\"kind\":\"孩童\"}]}"
+  },
+  "e6154d0697eca3fb9c1adbc4f35da75265f33cd12c10a7b5abdc72e0aa54315a": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 109,
+      "total_tokens": 1350,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\"]}"
+  },
+  "b6632c6a646c9ef56e3c03659e5d6bbfe27b317c7717544f67cbf4796abad0dd": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 699,
+      "completion_tokens": 411,
+      "total_tokens": 1110,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 292,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"簪饰高髻，披帛裙装，独自骑于马上\",\"kind\":\"女子\"},{\"clue\":\"戴冠着宽袍，颌下有须，骑马随行\",\"kind\":\"男子\"},{\"clue\":\"束发戴巾，穿交领束腰衣，迈步牵马\",\"kind\":\"男子\"},{\"clue\":\"戴黑帽着束腰袍，成人身量，随马步行\",\"kind\":\"男子\"}]}"
+  },
+  "e7a1a6b924f95f1a19c26167b3dba9aa598e8e3c624f1b1a2ff3bbc6c77bf6e2": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 559,
+      "completion_tokens": 324,
+      "total_tokens": 883,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 245,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"梳高髻、垂长鬓，面容无须，与蓄须者相对\",\"kind\":\"女子\"},{\"clue\":\"唇上及颏下蓄须，宽袍束带，举臂持曲尺\",\"kind\":\"男子\"}]}"
+  },
+  "67d45837f0873e57b011ce5b964748885c7b6b66ac55325805b0f902028de8ae": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 693,
+      "total_tokens": 1934,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 642,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\",\"人脸\"]}"
+  },
+  "e86baba2b3d36e85d0613f8a31497d7fd0c762d2e45e0e1426eb8b0b7a23b3a3": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 38,
+      "total_tokens": 457,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"蓄须戴黑色幞头，着红袍拱手端坐\",\"kind\":\"男子\"}]}"
+  },
+  "9708f89efaa643da0058c27776ff84f6eae9f74b172fa65c53bf18303789df38": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 84,
+      "total_tokens": 503,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"头戴黑色官帽，蓄有髭须与长髯\",\"kind\":\"男子\"}]}"
+  },
+  "6cb0ae79ad0434a1b853e92ed011233886c63b816082ba5345908cd5f4bb8114": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 435,
+      "completion_tokens": 387,
+      "total_tokens": 822,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 244,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"居中端坐，蓄须戴冠，身形高大\",\"kind\":\"男子\"},{\"clue\":\"头顶留发绺，头大身短，举手近长者\",\"kind\":\"孩童\"},{\"clue\":\"额前剃发留髻，头大身短，持物嬉戏\",\"kind\":\"孩童\"},{\"clue\":\"下方露出圆头小脸，剃发留髻\",\"kind\":\"孩童\"},{\"clue\":\"下方小儿梳双髻，仰脸靠近长者\",\"kind\":\"孩童\"}]}"
+  },
+  "26ffb03ed2a11aa8796e76e4950d7c6e84a73c725011782848da79779b08c3d2": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 427,
+      "completion_tokens": 812,
+      "total_tokens": 1239,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 714,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"额顶少发，着绿袍俯身伸手指向盆中\",\"kind\":\"男子\"},{\"clue\":\"额顶少发蓄须，着红袍俯身观看\",\"kind\":\"男子\"},{\"clue\":\"头顶稀发，着宽袖长袍俯身观盆\",\"kind\":\"男子\"}]}"
+  }
+}

@@ -1,0 +1,4970 @@
+{
+  "description": "最初的 1.2 和几次关键修订。这里是浏览器实际导出、按原始画作编号对齐的存档摘要，不参与选题。每一轮都来自同十幅画，开发期复核统一采用修订后的衣袖标签与部位对应。画名只用于展示。",
+  "answers": {
+    "original": {
+      "10": {
+        "page": "0115e2e81c287ea7d0356d7b4938fa3ccc4fed1438bac6aee327e3e242357cbb",
+        "readyZip": "3acb3df32ccb0a04b5a0e5bb6bf22fafb75024fb06bd8be48aac54352a23a4ae",
+        "ready": 7,
+        "hit": 5,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "miss",
+            "reason": "衣料接近黑色，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N08",
+            "status": "wrong",
+            "name": null,
+            "question": "画中的女子身上的外衣",
+            "color": "#996F66",
+            "point": [
+              301,
+              1025
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "衣料接近灰白，色相不明显，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DC9A2D",
+            "point": [
+              620,
+              1040
+            ],
+            "steps": 20
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#D0848D",
+            "point": [
+              580,
+              1026
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5D5D",
+            "point": [
+              526,
+              578
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "wrong",
+            "name": null,
+            "question": "右边坐着的女子身上的外袍",
+            "color": "#6A6B56",
+            "point": [
+              722,
+              755
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "11": {
+        "page": "0115e2e81c287ea7d0356d7b4938fa3ccc4fed1438bac6aee327e3e242357cbb",
+        "readyZip": "fb72d3b742a9c60926ff1793b0d4fcb13ccdfe3c76a1e73ba43b8248617979b2",
+        "ready": 6,
+        "hit": 5,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "miss",
+            "reason": "衣料接近黑色，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N08",
+            "status": "miss",
+            "reason": ""
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "衣料接近灰白，色相不明显，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9E2D",
+            "point": [
+              662,
+              1013
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CE848F",
+            "point": [
+              579,
+              1021
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FCCFC9",
+            "point": [
+              200,
+              939
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "wrong",
+            "name": null,
+            "question": "右边低头的女子身上的外袍",
+            "color": "#636552",
+            "point": [
+              691,
+              725
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "12": {
+        "page": "0115e2e81c287ea7d0356d7b4938fa3ccc4fed1438bac6aee327e3e242357cbb",
+        "readyZip": "d05630a3533de4c9c3ce1e0480effde80835338a5fd70109281b94b37ec9d0fe",
+        "ready": 8,
+        "hit": 5,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "miss",
+            "reason": "衣料接近黑色，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N08",
+            "status": "wrong",
+            "name": null,
+            "question": "俯身的女子身上的外衣",
+            "color": "#876450",
+            "point": [
+              138,
+              517
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N04",
+            "status": "wrong",
+            "name": null,
+            "question": "下方的女子身上的外袍",
+            "color": "#3579BA",
+            "point": [
+              419,
+              413
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9B2E",
+            "point": [
+              329,
+              494
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CB838E",
+            "point": [
+              210,
+              309
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9B5E5D",
+            "point": [
+              262,
+              280
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              103,
+              467
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "wrong",
+            "name": null,
+            "question": "右边的女子身上的外袍",
+            "color": "#696B56",
+            "point": [
+              325,
+              374
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "13": {
+        "page": "0115e2e81c287ea7d0356d7b4938fa3ccc4fed1438bac6aee327e3e242357cbb",
+        "readyZip": "ffb1df383b0772dacc1a318b27d18352766b23503fe033fd0a8a7c691a378bac",
+        "ready": 5,
+        "hit": 4,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "miss",
+            "reason": "衣料接近黑色，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N08",
+            "status": "miss",
+            "reason": ""
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "衣料接近灰白，色相不明显，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#305A70",
+            "point": [
+              241,
+              572
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "站着的女子身上的外袍",
+            "color": "#D48892",
+            "point": [
+              441,
+              763
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9D6160",
+            "point": [
+              392,
+              429
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              152,
+              703
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "wrong",
+            "name": null,
+            "question": "右边俯身的女子身上的外袍",
+            "color": "#6A6B59",
+            "point": [
+              488,
+              546
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      }
+    },
+    "v5": {
+      "10": {
+        "page": "1a76b26c7c6b90629e5710e3adf2ba5cf132fbc83cf0a8f69504d480b9b6792d",
+        "readyZip": "22d9da03ccaace87a3a9411ff44760157c95f7fe8682ec4ffa13761e87a7223e",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              786,
+              768
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DC9A2D",
+            "point": [
+              620,
+              1040
+            ],
+            "steps": 20
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#D0848D",
+            "point": [
+              580,
+              1026
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5D5D",
+            "point": [
+              526,
+              578
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "11": {
+        "page": "1a76b26c7c6b90629e5710e3adf2ba5cf132fbc83cf0a8f69504d480b9b6792d",
+        "readyZip": "414b350f58d07763f384aa6594dbf68eb291fb68572ebaae660ca5ec2e606c63",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              790,
+              776
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9E2D",
+            "point": [
+              662,
+              1013
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CE848F",
+            "point": [
+              579,
+              1021
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FCCFC9",
+            "point": [
+              200,
+              939
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "12": {
+        "page": "1a76b26c7c6b90629e5710e3adf2ba5cf132fbc83cf0a8f69504d480b9b6792d",
+        "readyZip": "11cf34aa70b1978b3e12f18c3d05a2fd06235fa0ed4ca930cad29b4a137798a5",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#634D64",
+            "point": [
+              175,
+              243
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "衣料接近灰白，色相不明显，同色衣片相隔太远，无法确认是同一件上衣"
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9B2E",
+            "point": [
+              329,
+              494
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CB838E",
+            "point": [
+              210,
+              309
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9B5E5D",
+            "point": [
+              262,
+              280
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              103,
+              467
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "13": {
+        "page": "1a76b26c7c6b90629e5710e3adf2ba5cf132fbc83cf0a8f69504d480b9b6792d",
+        "readyZip": "73b37e6dbd848d68c48b5f6a4c9249198c010bb25234e0a0bbc40d351cd92013",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              592,
+              579
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#305A70",
+            "point": [
+              241,
+              572
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "站着的女子身上的外袍",
+            "color": "#D48892",
+            "point": [
+              441,
+              763
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9D6160",
+            "point": [
+              392,
+              429
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              152,
+              703
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "14": {
+        "page": "1a76b26c7c6b90629e5710e3adf2ba5cf132fbc83cf0a8f69504d480b9b6792d",
+        "readyZip": "0a3c8ef7321bc40dcc99905e13f679fe288b18175ac49d5ccacec56ea8dbaa26",
+        "ready": 8,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "wrong",
+            "name": null,
+            "question": "俯身的女子身上的外衣",
+            "color": "#9C7266",
+            "point": [
+              308,
+              1029
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              275,
+              1018
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC858D",
+            "point": [
+              580,
+              1024
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      }
+    },
+    "v6": {
+      "10": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "6dbc79eec77ea6348540efab7d003aeac4af7403c884fb9d2a8a82d3a295e94e",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              786,
+              768
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DC9A2D",
+            "point": [
+              620,
+              1040
+            ],
+            "steps": 20
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#D0848D",
+            "point": [
+              580,
+              1026
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5D5D",
+            "point": [
+              526,
+              578
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "11": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "7b4d85837e4169b039cde62d7bec3427eb18069493454b848206ded1e1098bee",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              790,
+              776
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9E2D",
+            "point": [
+              662,
+              1013
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CE848F",
+            "point": [
+              579,
+              1021
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FCCFC9",
+            "point": [
+              200,
+              939
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "12": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "67508d75573c427f4d9ac784a810de3feadc1d58df248843cc6a8f458ffe9c57",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#634D64",
+            "point": [
+              175,
+              243
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "同色衣片相隔太远，无法确认是同一件上衣，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9B2E",
+            "point": [
+              329,
+              494
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CB838E",
+            "point": [
+              210,
+              309
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9B5E5D",
+            "point": [
+              262,
+              280
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              103,
+              467
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "13": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "c0bd54e0eef5116d43180d95c8e6d81b9abab15a3f9b76966e53627ce3c12bd8",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              592,
+              579
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#305A70",
+            "point": [
+              241,
+              572
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "站着的女子身上的外袍",
+            "color": "#D48892",
+            "point": [
+              441,
+              763
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9D6160",
+            "point": [
+              392,
+              429
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              152,
+              703
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "14": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "2f8482c8f41997f317f7e8eb1f7c4ea7c37403b82fc47daf87a3d7ccb0c8e2ca",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的衣袖",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              275,
+              1018
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC858D",
+            "point": [
+              580,
+              1024
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "15": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "d828b44ef71d157c2d504756cc14a74665a23cc281c266a279c9239ed13e1939",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              773
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#E09D2D",
+            "point": [
+              633,
+              1030
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2F5A6E",
+            "point": [
+              478,
+              980
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CE848F",
+            "point": [
+              579,
+              1021
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#A15B63",
+            "point": [
+              307,
+              511
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FDD1D5",
+            "point": [
+              210,
+              941
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "16": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "098c740fd5e2441fc9e5f42ef566d32bc95ffdfd01d70a45ee161247bce71ce8",
+        "ready": 9,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "wrong",
+            "name": null,
+            "question": "上方坐着的女子身上的外衣",
+            "color": "#9A8C6F",
+            "point": [
+              275,
+              733
+            ],
+            "steps": 8
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              292,
+              1010
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#22455E",
+            "point": [
+              325,
+              726
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC858D",
+            "point": [
+              580,
+              1024
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9F6362",
+            "point": [
+              526,
+              570
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#F8CBC6",
+            "point": [
+              210,
+              986
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "wrong",
+            "name": null,
+            "question": "右边低头的女子身上的外袍",
+            "color": "#696B5A",
+            "point": [
+              706,
+              748
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "17": {
+        "page": "2d86ee4a2babf75a024130375213b38556ec89eb5dd52defc1c2b37dc4552431",
+        "readyZip": "b083fbb5022d19d6ffa3547af5552f90de33ca9067aa6ec8afd7b2bb38a796c3",
+        "ready": 8,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "wrong",
+            "name": null,
+            "question": "上方坐着的女子身上的外衣",
+            "color": "#90816C",
+            "point": [
+              240,
+              706
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9C2E",
+            "point": [
+              288,
+              995
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#35576F",
+            "point": [
+              325,
+              781
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC858D",
+            "point": [
+              580,
+              1024
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9B5857",
+            "point": [
+              517,
+              566
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FACAC0",
+            "point": [
+              217,
+              932
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      }
+    },
+    "v8": {
+      "10": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "649efcc7755f5cda60c12c30adcbf73276a712738606d08623287f46a464f77f",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              786,
+              768
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DC9A2D",
+            "point": [
+              620,
+              1040
+            ],
+            "steps": 20
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C58891",
+            "point": [
+              463,
+              681
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5D5D",
+            "point": [
+              526,
+              578
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "11": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "a9d6dd2ae85b4d8bed5525b512e8e9c4023637fdb4666686d780f8dfee1bf45f",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              790,
+              776
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9E2D",
+            "point": [
+              662,
+              1013
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8D96",
+            "point": [
+              422,
+              562
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FCCFC9",
+            "point": [
+              200,
+              939
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "12": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "4506b7c891d63f5a30fc40ee0aa53817d28f09fd65060aea0bd97f050518db66",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#634D64",
+            "point": [
+              175,
+              243
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "同色衣片相隔太远，无法确认是同一件上衣，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9B2E",
+            "point": [
+              329,
+              494
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA828D",
+            "point": [
+              211,
+              307
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9B5E5D",
+            "point": [
+              262,
+              280
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              103,
+              467
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "13": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "6ca8f4547812ad7c58c7eb72ef777c528a272486dfd67a0f9b4095a461ea49e1",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              592,
+              579
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#305A70",
+            "point": [
+              241,
+              572
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "站着的女子身上的外袍",
+            "color": "#CC808C",
+            "point": [
+              323,
+              469
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9D6160",
+            "point": [
+              392,
+              429
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              152,
+              703
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "14": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "a1ec93d31c38fd9b6e67b74a0ee306ad69c9af093e7855706405583982ef50e3",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的衣袖",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              275,
+              1018
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC818C",
+            "point": [
+              421,
+              610
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "15": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "8d4ba41818f5e24ba61897e6728bd3889aa526cc21d05de50a5ba2de84fb6fe3",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              773
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#E09D2D",
+            "point": [
+              633,
+              1030
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2F5A6E",
+            "point": [
+              478,
+              980
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8C99",
+            "point": [
+              420,
+              569
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#A15B63",
+            "point": [
+              307,
+              511
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FDD1D5",
+            "point": [
+              210,
+              941
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "16": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "7e59d7215141fede50896f78bc9548f756903ff1a7a90a183d4e8aa485837b34",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3B7BBB",
+            "point": [
+              790,
+              775
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              292,
+              1010
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#22455E",
+            "point": [
+              325,
+              726
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC8D93",
+            "point": [
+              463,
+              696
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9F6362",
+            "point": [
+              526,
+              570
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#F8CBC6",
+            "point": [
+              210,
+              986
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "17": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "01750e48b4a030d9749d1e51c73ca3dad125a630537135fbdd23eb58cf96a119",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              787,
+              779
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9C2E",
+            "point": [
+              288,
+              995
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#35576F",
+            "point": [
+              325,
+              781
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#D08C8F",
+            "point": [
+              460,
+              685
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9B5857",
+            "point": [
+              517,
+              566
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FACAC0",
+            "point": [
+              217,
+              932
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "18": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "3eb041af6891e4296482007d0319878d1217760bfebc0fe57748010f3ac94279",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              788,
+              763
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#E09A2E",
+            "point": [
+              656,
+              994
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#244763",
+            "point": [
+              385,
+              740
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8185",
+            "point": [
+              418,
+              621
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FACAC1",
+            "point": [
+              213,
+              985
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "19": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "b169f01f43e0eb3f8b14d92f2db7a2997b9ba5cbf732fe730b2198b961e2da14",
+        "ready": 8,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "wrong",
+            "name": null,
+            "question": "画中的女子身上的外衣",
+            "color": "#876560",
+            "point": [
+              303,
+              1027
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方伸手的女子身上的裤装",
+            "color": "#3B7BBB",
+            "point": [
+              788,
+              773
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DA982D",
+            "point": [
+              599,
+              1096
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的衣袖",
+            "color": "#CA8A94",
+            "point": [
+              404,
+              537
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#A26064",
+            "point": [
+              153,
+              538
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FFD2CE",
+            "point": [
+              212,
+              987
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "20": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "0c725a80bbbb37c89bcb1a16809b7b283eb2db96faab3ab8b1f14618a52498eb",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "miss",
+            "reason": ""
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DE9B2E",
+            "point": [
+              648,
+              986
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#21435E",
+            "point": [
+              342,
+              780
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C98187",
+            "point": [
+              631,
+              647
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#975757",
+            "point": [
+              523,
+              579
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FED3CC",
+            "point": [
+              198,
+              939
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "21": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "8ad0569601222b0d3650217ac86c5953531944accfee61d16f933ffadfbe9fcf",
+        "ready": 5,
+        "hit": 5,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "miss",
+            "reason": "衣料接近黑色，手机上看得清的衣料太少"
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "miss",
+            "reason": "同色衣片相隔太远，无法确认是同一件上衣，衣色和背景太接近"
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CB838E",
+            "point": [
+              210,
+              309
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9D605D",
+            "point": [
+              261,
+              290
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#F9D1C7",
+            "point": [
+              114,
+              504
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "22": {
+        "page": "8c32d53ba1b8e80c528cedf3cb0fcc5d478ff5ec8a2d68566465d71a1316f8ad",
+        "readyZip": "3d951d97bf0819b198aa3a07a45d7596e4b63567386867982a62e82b3f3734a6",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              595,
+              582
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#376072",
+            "point": [
+              342,
+              724
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C98590",
+            "point": [
+              321,
+              460
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#A36568",
+            "point": [
+              233,
+              375
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#F9CAC0",
+            "point": [
+              174,
+              753
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      }
+    },
+    "v9": {
+      "10": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "33b93c5f902ad7d226506e8d9d2c6138e867f10154a942ccddf89f3d1b0af500",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              786,
+              768
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DC9A2D",
+            "point": [
+              620,
+              1040
+            ],
+            "steps": 20
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C58891",
+            "point": [
+              463,
+              681
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5D5D",
+            "point": [
+              526,
+              578
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "11": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "3a86d73a142bf14e5a1fd39b54d337307ffc0a1314db997c6dcb8f1c71c08f73",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              790,
+              776
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9E2D",
+            "point": [
+              662,
+              1013
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8D96",
+            "point": [
+              422,
+              562
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FCCFC9",
+            "point": [
+              200,
+              939
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "12": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "7277932ff684ac4035e5fb67a571f76b51b497174edecf5861cd5d7fb10fff9c",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#634D64",
+            "point": [
+              175,
+              243
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝上衣",
+            "question": "下方的女子身上的上衣",
+            "color": "#13589B",
+            "point": [
+              241,
+              366
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9B2E",
+            "point": [
+              329,
+              494
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA828D",
+            "point": [
+              211,
+              307
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9B5E5D",
+            "point": [
+              262,
+              280
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              103,
+              467
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "13": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "40aaf37caf7f8629b47c821b6060b3309753ed988f5854edbf2175acd49cbaee",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              592,
+              579
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#305A70",
+            "point": [
+              241,
+              572
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "站着的女子身上的外袍",
+            "color": "#CC808C",
+            "point": [
+              323,
+              469
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9D6160",
+            "point": [
+              392,
+              429
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FBCECB",
+            "point": [
+              152,
+              703
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "14": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "4d8fab353053db3326c716e04e5bc9ae3bd41c093e26e6800885696efaab3e87",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的衣袖",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              275,
+              1018
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#354E6D",
+            "point": [
+              328,
+              803
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC818C",
+            "point": [
+              421,
+              610
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FDD2CD",
+            "point": [
+              193,
+              921
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "15": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "3ab8e81baa28001e9fd50635fafc4d9770e6d2bc945a8f7da1e312d7eca7d1e2",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              773
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#E09D2D",
+            "point": [
+              633,
+              1030
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2F5A6E",
+            "point": [
+              478,
+              980
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8C99",
+            "point": [
+              420,
+              569
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#A15B63",
+            "point": [
+              307,
+              511
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FDD1D5",
+            "point": [
+              210,
+              941
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "16": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "0f4d94bda56f62adfce5f7b99f4cf157e636f501df770f8c008d404d4ad9c7fd",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3B7BBB",
+            "point": [
+              790,
+              775
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DD9B2D",
+            "point": [
+              292,
+              1010
+            ],
+            "steps": 18
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#22455E",
+            "point": [
+              325,
+              726
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CC8D93",
+            "point": [
+              463,
+              696
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9F6362",
+            "point": [
+              526,
+              570
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#F8CBC6",
+            "point": [
+              210,
+              986
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "17": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "07fdfc5f9d5585c88cb08878cae5aa7c0f563f2f618b2881f201b263c1cb83ec",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              787,
+              779
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DF9C2E",
+            "point": [
+              288,
+              995
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#35576F",
+            "point": [
+              325,
+              781
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#D08C8F",
+            "point": [
+              460,
+              685
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9B5857",
+            "point": [
+              517,
+              566
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FACAC0",
+            "point": [
+              217,
+              932
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "18": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "6a74004097122b879e75be57e5e6e628cd22fb7d008adcbd4aa244702d8dde20",
+        "ready": 8,
+        "hit": 8,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#727150",
+            "point": [
+              57,
+              774
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              788,
+              763
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#E09A2E",
+            "point": [
+              656,
+              994
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#244763",
+            "point": [
+              385,
+              740
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CA8185",
+            "point": [
+              418,
+              621
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#9E5F67",
+            "point": [
+              306,
+              503
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "画中的女子身上的长裙",
+            "color": "#FACAC1",
+            "point": [
+              213,
+              985
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "孩童的衣物不用于妈妈的新衣"
+          }
+        ]
+      },
+      "19": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "ff8e8331cf91d596e1214fcd9fe028614b434ab17a758472ceb184f346a33d10",
+        "ready": 8,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "wrong",
+            "name": null,
+            "question": "画中的女子身上的外衣",
+            "color": "#876560",
+            "point": [
+              303,
+              1027
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方伸手的女子身上的裤装",
+            "color": "#3B7BBB",
+            "point": [
+              788,
+              773
+            ],
+            "steps": 15
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DA982D",
+            "point": [
+              599,
+              1096
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#224860",
+            "point": [
+              389,
+              747
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的衣袖",
+            "color": "#CA8A94",
+            "point": [
+              404,
+              537
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#A26064",
+            "point": [
+              153,
+              538
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FFD2CE",
+            "point": [
+              212,
+              987
+            ],
+            "steps": 14
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "20": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "5aaa9f8278bba33d9b98ad3565f60c134c9b3043d9ba90a942cf9474c994ea4f",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边俯身的女子身上的外袍",
+            "color": "#624C66",
+            "point": [
+              355,
+              488
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N08",
+            "status": "miss",
+            "reason": ""
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3A7ABA",
+            "point": [
+              792,
+              770
+            ],
+            "steps": 16
+          },
+          {
+            "id": "N06",
+            "status": "hit",
+            "name": "金黄袍",
+            "question": "坐着的女子身上的外袍",
+            "color": "#DE9B2E",
+            "point": [
+              648,
+              986
+            ],
+            "steps": 17
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#21435E",
+            "point": [
+              342,
+              780
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C98187",
+            "point": [
+              631,
+              647
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的上衣",
+            "color": "#975757",
+            "point": [
+              523,
+              579
+            ],
+            "steps": 9
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#FED3CC",
+            "point": [
+              198,
+              939
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "21": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "b1345ebafc5ea88761b226b8579a7dd1207a2298df536acdf1be2042ad8bd838",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边的女子身上的外袍",
+            "color": "#634D64",
+            "point": [
+              175,
+              243
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#757253",
+            "point": [
+              34,
+              386
+            ],
+            "steps": 7
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝上衣",
+            "question": "下方的女子身上的上衣",
+            "color": "#1D5894",
+            "point": [
+              250,
+              357
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#2D5A6F",
+            "point": [
+              226,
+              483
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#CB838E",
+            "point": [
+              210,
+              309
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#9D605D",
+            "point": [
+              261,
+              290
+            ],
+            "steps": 10
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#F9D1C7",
+            "point": [
+              114,
+              504
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      },
+      "22": {
+        "page": "ade34469aa1bc79fea654d2f1a2e5f8e6d2325e759da3455d1569372fcdb4c3a",
+        "readyZip": "1134cd2b0eb2004f9854749a9f3e701bb300fc8020a926f923bc303f931d58c7",
+        "ready": 7,
+        "hit": 7,
+        "rows": [
+          {
+            "id": "N09",
+            "status": "hit",
+            "name": "紫色长衣",
+            "question": "左边低头的女子身上的外袍",
+            "color": "#655061",
+            "point": [
+              203,
+              426
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N08",
+            "status": "hit",
+            "name": "绿上衣",
+            "question": "俯身的女子身上的上衣",
+            "color": "#747150",
+            "point": [
+              59,
+              562
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N04",
+            "status": "hit",
+            "name": "蓝裤",
+            "question": "下方的女子身上的裤装",
+            "color": "#3878B8",
+            "point": [
+              595,
+              582
+            ],
+            "steps": 13
+          },
+          {
+            "id": "N06",
+            "status": "miss",
+            "reason": "角色判断不一致"
+          },
+          {
+            "id": "N05",
+            "status": "hit",
+            "name": "蓝外衣",
+            "question": "坐着的女子身上的外袍",
+            "color": "#376072",
+            "point": [
+              342,
+              724
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N01",
+            "status": "hit",
+            "name": "粉红衣料",
+            "question": "画中的女子身上的外袍",
+            "color": "#C98590",
+            "point": [
+              321,
+              460
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N07",
+            "status": "hit",
+            "name": "玫红上衣",
+            "question": "画中的女子身上的外衣",
+            "color": "#A36568",
+            "point": [
+              233,
+              375
+            ],
+            "steps": 11
+          },
+          {
+            "id": "N10",
+            "status": "hit",
+            "name": "粉色长裙",
+            "question": "坐着的女子身上的长裙",
+            "color": "#F9CAC0",
+            "point": [
+              174,
+              753
+            ],
+            "steps": 12
+          },
+          {
+            "id": "N03",
+            "status": "skip",
+            "reason": "衣色和背景太接近，衣料接近灰白，色相不明显"
+          },
+          {
+            "id": "N02",
+            "status": "skip",
+            "reason": "角色判断不一致"
+          }
+        ]
+      }
+    }
+  },
+  "clarification": "N01 第 19 号答卷原结果将衣袖算错。首次开发预标已写衣袖，验收区原先漏写该衣名。补齐只限原先的两块袖区，旧标签错误单独留痕。",
+  "offsets": [
+    {
+      "dx": -10,
+      "dy": -10,
+      "eligible": [],
+      "reason": "衣色和背景太接近"
+    },
+    {
+      "dx": -10,
+      "dy": -5,
+      "eligible": [],
+      "reason": "衣色和背景太接近"
+    },
+    {
+      "dx": -10,
+      "dy": 0,
+      "eligible": [],
+      "reason": "衣色和背景太接近"
+    },
+    {
+      "dx": -10,
+      "dy": 5,
+      "eligible": [],
+      "reason": "衣色和背景太接近"
+    },
+    {
+      "dx": -10,
+      "dy": 10,
+      "eligible": [],
+      "reason": "衣色和背景太接近"
+    },
+    {
+      "dx": -5,
+      "dy": -10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": -5,
+      "dy": -5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": -5,
+      "dy": 0,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": -5,
+      "dy": 5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": -5,
+      "dy": 10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 0,
+      "dy": -10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 0,
+      "dy": -5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 0,
+      "dy": 5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 0,
+      "dy": 10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 5,
+      "dy": -10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 5,
+      "dy": -5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 5,
+      "dy": 0,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 5,
+      "dy": 5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 5,
+      "dy": 10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 10,
+      "dy": -10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 10,
+      "dy": -5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 10,
+      "dy": 0,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 10,
+      "dy": 5,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    },
+    {
+      "dx": 10,
+      "dy": 10,
+      "eligible": [
+        0
+      ],
+      "reason": ""
+    }
+  ]
+}

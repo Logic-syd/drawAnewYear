@@ -1,0 +1,290 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #163e37;
+  --seal: #ac3825;
+  --muted: #665d50;
+  --paper: #f6f2e8;
+  --line: #ded5c3;
+  --title: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  --frame: clamp(246px, 25vw, 325px);
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    16px/1.6 system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+header {
+  background: #103e36;
+  border-top: 4px solid #be904b;
+  padding: 24px 0;
+  color: #faefd5;
+}
+header > div,
+main {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 36px;
+}
+header span {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 0.1em;
+  color: #e8d7af;
+}
+i {
+  font: 700 19px var(--title);
+  display: inline-grid;
+  place-items: center;
+  transform: rotate(-4deg);
+  background: #b43c28;
+  color: #fff4d8;
+  box-shadow:
+    inset 0 0 0 1px #e6c793,
+    inset 0 0 0 3px #ad3824,
+    inset 0 0 0 4px #f4d395;
+  padding: 3px 4px;
+  border-radius: 4px;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--title);
+  line-height: 1.45;
+  font-weight: 650;
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(29px, 4vw, 40px);
+  margin: 7px 0 6px;
+  letter-spacing: 0.05em;
+}
+header p {
+  font-size: 18px;
+  color: #e9e9d8;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 21px;
+  padding-bottom: 10px;
+}
+input {
+  width: 18px;
+  height: 18px;
+  vertical-align: -3px;
+  accent-color: var(--ink);
+  margin: 0 6px 0 0;
+}
+input,
+label,
+summary {
+  cursor: pointer;
+}
+label {
+  display: inline-block;
+  margin: 20px 19px 0 0;
+}
+:focus-visible {
+  outline: 2px solid #b16525;
+  outline-offset: 3px;
+}
+#plain:checked ~ section svg,
+#hide:checked ~ section .answer {
+  display: none;
+}
+.row {
+  margin: 24px 0 13px;
+  display: flex;
+  gap: 4px 20px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.row p,
+footer {
+  color: var(--muted);
+}
+.paintings {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 16px;
+}
+article {
+  min-width: 0;
+  background: #fffdf6;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  overflow-wrap: anywhere;
+}
+.picture {
+  height: var(--frame);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ede7da;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.frame {
+  width: min(100%, calc(var(--frame) * var(--ratio)));
+  position: relative;
+}
+.frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.frame svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  pointer-events: none;
+}
+.ask {
+  margin: 10px 0 8px;
+  line-height: 1.4;
+  font-weight: 500;
+  min-height: 1.4em;
+}
+.dye {
+  height: 38px;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px #0001;
+}
+.key {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  margin: 6px 0 0;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.key span {
+  font-size: 15px;
+  color: var(--muted);
+}
+.key b {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+details {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+details p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+footer {
+  margin: 22px 0 28px;
+  font-size: 15px;
+}
+@media (max-width: 1120px) {
+  .paintings {
+    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  section:first-of-type .paintings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 745px) {
+  .paintings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  header > div,
+  main {
+    padding: 0 14px;
+  }
+  .row {
+    margin: 18px 0 10px;
+  }
+  body,
+  .row p,
+  header p,
+  footer {
+    font-size: 14px;
+  }
+  header span {
+    font-size: 13px;
+  }
+  label {
+    margin: 15px 9px 0 0;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 17px;
+  }
+  article {
+    padding: 9px;
+  }
+  .ask {
+    min-height: 2.8em;
+  }
+  .dye {
+    height: 28px;
+  }
+  .key b,
+  .key span,
+  details {
+    font-size: 13px;
+  }
+  :root {
+    --frame: clamp(182px, 56vw, 270px);
+  }
+}
+@media (max-width: 359px) {
+  header > div,
+  main {
+    padding: 0 9px;
+  }
+  .paintings {
+    gap: 8px;
+  }
+  article {
+    padding: 7px;
+  }
+  h3 {
+    font-size: 16px;
+  }
+  .key b,
+  .key span {
+    font-size: 12px;
+  }
+}
+@media print {
+  :root {
+    --frame: 24vh;
+  }
+  input,
+  label,
+  details {
+    display: none;
+  }
+  article {
+    break-inside: avoid;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}

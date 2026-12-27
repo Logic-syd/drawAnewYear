@@ -1,0 +1,852 @@
+[
+  {
+    "n": 1,
+    "batch": "details-1",
+    "id": "1-L13",
+    "hash": "72c84489ad2aa314090ea61ba90b9ddd927847321978d296942cc025685d55eb",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 194,
+      "total_tokens": 1055,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 104,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "8925ff74b7aff3c4281479b70ccf08ba6055725a9d338d1fc591aa1d71969d29"
+  },
+  {
+    "n": 2,
+    "batch": "details-1",
+    "id": "1-L16",
+    "hash": "1e0506985136496e16d8d6c29cd612ef546c910e96620ec70bbd4aa6a3108beb",
+    "reserve": 0.021185,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 83,
+      "total_tokens": 947,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "3bdf2cf1e55042c287acde220fd0f0c0bafe01e53a06cb3f0c4a9f528ee3f57e"
+  },
+  {
+    "n": 3,
+    "batch": "details-1",
+    "id": "1-A06",
+    "hash": "20305eb5a84157e2924c37ab3c4a7d81fc403ec069da048af40c74acc41ceac3",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 860,
+      "completion_tokens": 80,
+      "total_tokens": 940,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "dafe654fc14aa74330b1880f5467946475577e478a4156ab83eb822798c7aec7"
+  },
+  {
+    "n": 4,
+    "batch": "details-1",
+    "id": "1-L14",
+    "hash": "eb351e87afe70576b5fdd1613f4f2ce2a32e6b3fe876147d07ad767ee51091a4",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 138,
+      "total_tokens": 999,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "53b78caa0a337d65ec5621a920ef88be5c6ced585575943937d8ebe0cb4180e1"
+  },
+  {
+    "n": 5,
+    "batch": "details-1",
+    "id": "1-A02",
+    "hash": "2488cada8b4a4e25be7939085c9430d47d445e5af039e94b09a117726c02867e",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 178,
+      "total_tokens": 1040,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "e9e2cb2eeb83c367b2f7c0e10d19aee78b27612eb2d6e8c3370a651af4c0d857"
+  },
+  {
+    "n": 6,
+    "batch": "details-1",
+    "id": "1-L17",
+    "hash": "88cda054156f9af57fd61d93f9f107931334a84fc6984c75a45d4f010cd0b642",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 129,
+      "total_tokens": 991,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "70deeee9a9394c91ae36d3ab5ffc0c3078fe86cae5e94fab425031ea3bf84c05"
+  },
+  {
+    "n": 7,
+    "batch": "details-1",
+    "id": "1-L27",
+    "hash": "94e2129e358caa693e5bcef3822b8ec834c20e4a7ddb58575a560c1b40d744ce",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 536,
+      "total_tokens": 1398,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 453,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "9d5c0a2e4f98351b0bc59763e73a155b3bdd599101262a1016bb48603c243d25"
+  },
+  {
+    "n": 8,
+    "batch": "details-2",
+    "id": "2-L13",
+    "hash": "f1819864dc8f291db6994e2af5044dbc1615f257a1ce9a9dacd49add1bddf73b",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 121,
+      "total_tokens": 982,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "1cf5d5247fdee6631bb48569dbe8c0798103747681d2fe583b80875b08d1fe3f"
+  },
+  {
+    "n": 9,
+    "batch": "details-2",
+    "id": "2-A06",
+    "hash": "e1bbfe5fdaf85b4ab8a218aeb5d2236ecda3f6a4f60a93b0729e2dc720f2dcbe",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 860,
+      "completion_tokens": 339,
+      "total_tokens": 1199,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 259,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "cab77cd3fe2a2639e7a0e5bb1c0aefb808ee89bf215f0795d12a5c28eafc484e"
+  },
+  {
+    "n": 10,
+    "batch": "details-2",
+    "id": "2-L14",
+    "hash": "1b74837a8d305f60fc4f087f586e3578a450b5b8413274145d8aee4c7016fa75",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 139,
+      "total_tokens": 1000,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "472ceeda5f5d4f1af3ba78063990213707118726d0c64ab7dc91abbd9b0c310e"
+  },
+  {
+    "n": 11,
+    "batch": "details-2",
+    "id": "2-L27",
+    "hash": "c15d6d0ca07960e29d3b39dbe4e82e7c257b28871c7f72555dda9b8df59ed263",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 197,
+      "total_tokens": 1059,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 109,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "c383734dc4fe7d6d6fdb3c70f059ca24ad8d50d5c97e3d279e0ef8f1159757a9"
+  },
+  {
+    "n": 12,
+    "batch": "details-2",
+    "id": "2-L10",
+    "hash": "0f4b88a8d227da82a517e2157ebc8edb3f765103cc80efcb9376c85bdd1c4356",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 166,
+      "total_tokens": 1028,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "eba4b2be222d19ef0185bd8eb8303522adf1f69d88e5c0260fb1a6ae98f85ac6"
+  },
+  {
+    "n": 13,
+    "batch": "details-2",
+    "id": "2-L18",
+    "hash": "3afe6c4a211380efad8e813081661ce602dc879842e3960b0c2b5016e1061a5b",
+    "reserve": 0.0211775,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 160,
+      "total_tokens": 1022,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "4dacbb9479240051fba89d8191a43dbed0ab436d6b96e8cd6514ea4cc5e7f11a"
+  },
+  {
+    "n": 14,
+    "batch": "details-3",
+    "id": "3-L13",
+    "hash": "188b36f9b65cf71268d88b7abca58b2b132a70dcfd516fe2dd676e97a58f626a",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 166,
+      "total_tokens": 1027,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "434bed2df0274365c4b991f61d2a388db8e6d3228ced7956c78999b9eab0269f"
+  },
+  {
+    "n": 15,
+    "batch": "details-3",
+    "id": "3-A06",
+    "hash": "ac261dab2373c8e14a1f3fc2c20a67ff324c8ef9db333abddf10dc5d5437b7b4",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 80,
+      "total_tokens": 941,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "544b1159e88f33c11f860b55efdc4b60d0155eb833e7c22429b2af47742dd98b"
+  },
+  {
+    "n": 16,
+    "batch": "details-3",
+    "id": "3-L14",
+    "hash": "28b46859d25a9beaa534feecee3d09299410db178c7ad96647ceb67aeb2a69fb",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 173,
+      "total_tokens": 1034,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 88,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "56ffada00b152f0ddd50ea66e18d995b8ce941d73b62a3b567166ae3f33d6e5d"
+  },
+  {
+    "n": 17,
+    "batch": "details-3",
+    "id": "3-A02",
+    "hash": "668c4f796f89c2478ec47c6d5d27b5d453cf396b46aaa139282fb8002b322022",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 362,
+      "total_tokens": 1224,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 274,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "caa955fe690f180b3279edd4048e8603d31ff163fcff844f843d6d319fe57b37"
+  },
+  {
+    "n": 18,
+    "batch": "details-3",
+    "id": "3-L27",
+    "hash": "22c767305922fb9bde10b5bd336898c9c25abc8344d5e993c78c6926c9b1c3d8",
+    "reserve": 0.02117,
+    "status": "error",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 640,
+      "total_tokens": 1502,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 640,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "error": "响应未正常完成"
+  },
+  {
+    "n": 19,
+    "batch": "details-3",
+    "id": "3-L10",
+    "hash": "46224419a207c94f01d0df7a32b3abf374220529337f209ef8f0e2be7f9995e8",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 133,
+      "total_tokens": 995,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "deb65013b169999ccb5432feed3642454e9d0c1215883691fc443ba6aaa93e77"
+  },
+  {
+    "n": 20,
+    "batch": "details-3",
+    "id": "3-L18",
+    "hash": "0964f92e8425289b05a13cae320305de28a74158d94e0a640116e3c2d795c6bf",
+    "reserve": 0.0211775,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 208,
+      "total_tokens": 1069,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 118,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "eb379a9127fc323093e89526af293d2c7e8370ad8d7da801499d1a8101cf69d1"
+  },
+  {
+    "n": 21,
+    "batch": "details-4",
+    "id": "4-L16",
+    "hash": "37c9379975276f7beb757379eb1b34055c285aadb0ec8039af86d11083350754",
+    "reserve": 0.021185,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 141,
+      "total_tokens": 1005,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "8dc6ab31ea53bba38705545fd02e9ed9138b6375502af05c7e8c4ccacac8d118"
+  },
+  {
+    "n": 22,
+    "batch": "details-4",
+    "id": "4-A04",
+    "hash": "7bcd19142dcb4e476fb6862b115500d9565055d8b9d7345e4c9ab3f44c3d1b76",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 376,
+      "total_tokens": 1237,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 301,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "274ba8cb0436a563e7004ea725e4b0914f75d7675cf2dd88be47466d2cde5e92"
+  },
+  {
+    "n": 23,
+    "batch": "details-4",
+    "id": "4-A06",
+    "hash": "f929139e280cc3f7a10a8ab4dd88d04f99d9d635ef62f09d0569fbe472004a61",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 140,
+      "total_tokens": 1001,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "5033971ffbaf783c1d5e8ed21b0cd5e3288e175ef2594f464c25630b71d83c89"
+  },
+  {
+    "n": 24,
+    "batch": "details-3",
+    "id": "3-L27",
+    "hash": "22c767305922fb9bde10b5bd336898c9c25abc8344d5e993c78c6926c9b1c3d8",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 183,
+      "total_tokens": 1045,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 93,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "dd2d6ad011613a1cd5a9b1e01ad18720234f61cd797da3f5ef69541574953daa"
+  },
+  {
+    "n": 25,
+    "batch": "details-4",
+    "id": "4-L14",
+    "hash": "da89038793c47c1c39e38608654f0b0d7db5771a32af206848221235d95b9997",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 501,
+      "total_tokens": 1362,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 423,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "f11d39871d0b327cddeb2129eaa50d370b9566b2d0c4b0b652432245cda10dbc"
+  },
+  {
+    "n": 26,
+    "batch": "details-4",
+    "id": "4-A02",
+    "hash": "6bb7b5317addc63b5e25d2656c1232f02120a24177f0bddb71a92777fcf9c855",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 188,
+      "total_tokens": 1050,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 98,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "94358fbef39de928e393ddc08462223d435fc70949017359ccef5c5baac88534"
+  },
+  {
+    "n": 27,
+    "batch": "details-4",
+    "id": "4-L15",
+    "hash": "1d211c1d3219489ef08715d9dd4574249e431181f7309595cfdecb2309998b97",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 151,
+      "total_tokens": 1012,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "bdc7ae82361bf649ba44b1681e6ffb027d7b3688dbd01d103a2a46196b77fc91"
+  },
+  {
+    "n": 28,
+    "batch": "details-4",
+    "id": "4-L27",
+    "hash": "c9548a4b757c18d8c2dcbcce4ff7b6846bf7236a422d46efeba619d4cd130dc0",
+    "reserve": 0.021185,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 481,
+      "total_tokens": 1345,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 386,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "4386a5aa6210db0fc9f69008c5214cfa9d58a38cb370b78d5b15ff60e41ad171"
+  },
+  {
+    "n": 29,
+    "batch": "details-4",
+    "id": "4-L10",
+    "hash": "5a4e44e91b0268a9d02008590053546b3542cf6d57f96020ef8a7530360541ab",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 82,
+      "total_tokens": 944,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "2f9a15de1767d1eec38e4b80bdd1f04288ec10da5149f7d29f5f86b95159ca2c"
+  },
+  {
+    "n": 30,
+    "batch": "details-4",
+    "id": "4-L18",
+    "hash": "deca476ec68ab9f250d521638b885a9a219e9b24a6fbdcc065ba8c1923a27847",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 138,
+      "total_tokens": 1000,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "44e63776302028c4181bd92a03868be23f6d80656b2f33d637a008c0790708ed"
+  },
+  {
+    "n": 31,
+    "batch": "details-5",
+    "id": "5-L18",
+    "hash": "e439a23ad10d7e85501e933c0680ea3ad36c4aca615c28f1fb173b5e7d9f4646",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 862,
+      "completion_tokens": 211,
+      "total_tokens": 1073,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "6ca16a299e41b29011271fd0055db279be4eec42ba7da62a05447eb07f9093ac"
+  },
+  {
+    "n": 32,
+    "batch": "details-5",
+    "id": "5-L16",
+    "hash": "078002eca9cbb70606da5f38b7cfa6264adc2daa1eacc991b6b2e6cfd1a5508b",
+    "reserve": 0.021185,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 142,
+      "total_tokens": 1006,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "af9b5171efc8d0c0ad825888a4f9a9e3f556e7fd1776c54c1777a2c999740496"
+  },
+  {
+    "n": 33,
+    "batch": "details-5",
+    "id": "5-L13",
+    "hash": "5f889ab5f04430f21d7d5a5607b9e9bc31e65288de617265308c250401da35e8",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 203,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "8215c65f9c79cb7c51b85348d2dd61704a0580910c046bf335e9a7b27c7bd8f2"
+  },
+  {
+    "n": 34,
+    "batch": "details-5",
+    "id": "5-L14",
+    "hash": "7ccf8ddb64d419ddd292852f63f167de725d03987d81e78731b4e7c931d24817",
+    "reserve": 0.02117,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 154,
+      "total_tokens": 1015,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "replyHash": "cdf28b921114b35647bfe1b26f3fc3ebc04a378406e4b020e552b474a112ad65"
+  }
+]

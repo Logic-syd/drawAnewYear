@@ -1,0 +1,935 @@
+{
+  "groups": {
+    "development": {
+      "main": {
+        "complete": {
+          "label": "有效响应",
+          "count": 30,
+          "total": 30,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 50,
+          "total": 51,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 50,
+          "total": 51,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 41,
+          "total": 41,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 40,
+          "total": 41,
+          "min": 0.9,
+          "pass": true
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 28,
+          "total": 30,
+          "min": 0.9,
+          "pass": true
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 28,
+          "total": 30,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 10,
+          "total": 11,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 14,
+          "total": 14,
+          "min": null,
+          "pass": null
+        },
+        "known": {
+          "label": "明确人物角色",
+          "count": 49,
+          "total": 50,
+          "min": 0.95,
+          "pass": true
+        },
+        "dressed": {
+          "label": "含角色的衣物联合",
+          "count": 40,
+          "total": 41,
+          "min": 0.9,
+          "pass": true
+        },
+        "full": {
+          "label": "整幅含角色及扩展",
+          "count": 28,
+          "total": 30,
+          "min": 0.9,
+          "pass": true
+        }
+      },
+      "other": {
+        "primary": {
+          "label": "原正例首选",
+          "count": 24,
+          "total": 25,
+          "min": 0.9,
+          "pass": true
+        },
+        "ready": {
+          "label": "主参照有可用原色",
+          "count": 28,
+          "total": 31,
+          "min": null,
+          "pass": null
+        },
+        "technical": {
+          "label": "原色、范围与游戏回放",
+          "count": 84,
+          "total": 84,
+          "min": 1,
+          "pass": true
+        },
+        "safe": {
+          "label": "人物与禁用部位保护",
+          "count": 30,
+          "total": 30,
+          "min": 1,
+          "pass": true
+        },
+        "generated": {
+          "label": "有可用选题",
+          "count": 30,
+          "total": 30,
+          "min": null,
+          "pass": null
+        },
+        "preference": {
+          "label": "首选与主参照一致",
+          "count": 26,
+          "total": 30,
+          "min": null,
+          "pass": null
+        }
+      },
+      "before": {
+        "complete": {
+          "label": "有效响应",
+          "count": 30,
+          "total": 30,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 50,
+          "total": 51,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 50,
+          "total": 52,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 41,
+          "total": 41,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 36,
+          "total": 41,
+          "min": 0.9,
+          "pass": false
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 25,
+          "total": 30,
+          "min": 0.9,
+          "pass": false
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 23,
+          "total": 30,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 8,
+          "total": 11,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 13,
+          "total": 14,
+          "min": null,
+          "pass": null
+        }
+      },
+      "passed": true
+    },
+    "holdout": {
+      "main": {
+        "complete": {
+          "label": "有效响应",
+          "count": 15,
+          "total": 15,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 30,
+          "total": 30,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 30,
+          "total": 30,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 18,
+          "total": 18,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 18,
+          "total": 18,
+          "min": 0.9,
+          "pass": true
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 15,
+          "total": 15,
+          "min": 0.9,
+          "pass": true
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 15,
+          "total": 15,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 8,
+          "total": 8,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 0,
+          "total": 0,
+          "min": null,
+          "pass": null
+        },
+        "known": {
+          "label": "明确人物角色",
+          "count": 29,
+          "total": 30,
+          "min": 0.95,
+          "pass": true
+        },
+        "dressed": {
+          "label": "含角色的衣物联合",
+          "count": 17,
+          "total": 18,
+          "min": 0.9,
+          "pass": true
+        },
+        "full": {
+          "label": "整幅含角色及扩展",
+          "count": 14,
+          "total": 15,
+          "min": 0.9,
+          "pass": true
+        }
+      },
+      "other": {
+        "primary": {
+          "label": "原正例首选",
+          "count": 0,
+          "total": 0,
+          "min": null,
+          "pass": null
+        },
+        "ready": {
+          "label": "主参照有可用原色",
+          "count": 12,
+          "total": 15,
+          "min": null,
+          "pass": null
+        },
+        "technical": {
+          "label": "原色、范围与游戏回放",
+          "count": 43,
+          "total": 43,
+          "min": 1,
+          "pass": true
+        },
+        "safe": {
+          "label": "人物与禁用部位保护",
+          "count": 15,
+          "total": 15,
+          "min": 1,
+          "pass": true
+        },
+        "generated": {
+          "label": "有可用选题",
+          "count": 14,
+          "total": 15,
+          "min": null,
+          "pass": null
+        },
+        "preference": {
+          "label": "首选与主参照一致",
+          "count": 9,
+          "total": 15,
+          "min": null,
+          "pass": null
+        }
+      },
+      "before": {
+        "complete": {
+          "label": "有效响应",
+          "count": 15,
+          "total": 15,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 30,
+          "total": 30,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 30,
+          "total": 30,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 18,
+          "total": 18,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 17,
+          "total": 18,
+          "min": 0.9,
+          "pass": true
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 14,
+          "total": 15,
+          "min": 0.9,
+          "pass": true
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 14,
+          "total": 15,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 7,
+          "total": 8,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 0,
+          "total": 0,
+          "min": null,
+          "pass": null
+        }
+      },
+      "passed": true
+    },
+    "all": {
+      "main": {
+        "complete": {
+          "label": "有效响应",
+          "count": 45,
+          "total": 45,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 80,
+          "total": 81,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 80,
+          "total": 81,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 59,
+          "total": 59,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 58,
+          "total": 59,
+          "min": 0.9,
+          "pass": true
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 43,
+          "total": 45,
+          "min": 0.9,
+          "pass": true
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 43,
+          "total": 45,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 18,
+          "total": 19,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 14,
+          "total": 14,
+          "min": null,
+          "pass": null
+        },
+        "known": {
+          "label": "明确人物角色",
+          "count": 78,
+          "total": 80,
+          "min": 0.95,
+          "pass": true
+        },
+        "dressed": {
+          "label": "含角色的衣物联合",
+          "count": 57,
+          "total": 59,
+          "min": 0.9,
+          "pass": true
+        },
+        "full": {
+          "label": "整幅含角色及扩展",
+          "count": 42,
+          "total": 45,
+          "min": 0.9,
+          "pass": true
+        }
+      },
+      "other": {
+        "primary": {
+          "label": "原正例首选",
+          "count": 24,
+          "total": 25,
+          "min": 0.9,
+          "pass": true
+        },
+        "ready": {
+          "label": "主参照有可用原色",
+          "count": 40,
+          "total": 46,
+          "min": null,
+          "pass": null
+        },
+        "technical": {
+          "label": "原色、范围与游戏回放",
+          "count": 127,
+          "total": 127,
+          "min": 1,
+          "pass": true
+        },
+        "safe": {
+          "label": "人物与禁用部位保护",
+          "count": 45,
+          "total": 45,
+          "min": 1,
+          "pass": true
+        },
+        "generated": {
+          "label": "有可用选题",
+          "count": 44,
+          "total": 45,
+          "min": null,
+          "pass": null
+        },
+        "preference": {
+          "label": "首选与主参照一致",
+          "count": 35,
+          "total": 45,
+          "min": null,
+          "pass": null
+        }
+      },
+      "before": {
+        "complete": {
+          "label": "有效响应",
+          "count": 45,
+          "total": 45,
+          "min": 1,
+          "pass": true
+        },
+        "recall": {
+          "label": "人物召回",
+          "count": 80,
+          "total": 81,
+          "min": 0.95,
+          "pass": true
+        },
+        "precision": {
+          "label": "人物查准",
+          "count": 80,
+          "total": 82,
+          "min": 0.95,
+          "pass": true
+        },
+        "owner": {
+          "label": "衣物位置与归属",
+          "count": 59,
+          "total": 59,
+          "min": 0.95,
+          "pass": true
+        },
+        "joint": {
+          "label": "衣物联合命中",
+          "count": 53,
+          "total": 59,
+          "min": 0.9,
+          "pass": false
+        },
+        "painting": {
+          "label": "整幅人物与主衣物",
+          "count": 39,
+          "total": 45,
+          "min": 0.9,
+          "pass": false
+        },
+        "strict": {
+          "label": "整幅含扩展衣物",
+          "count": 37,
+          "total": 45,
+          "min": null,
+          "pass": null
+        },
+        "multi": {
+          "label": "多人画整幅",
+          "count": 15,
+          "total": 19,
+          "min": null,
+          "pass": null
+        },
+        "layer": {
+          "label": "明确的叠穿层次",
+          "count": 13,
+          "total": 14,
+          "min": null,
+          "pass": null
+        }
+      },
+      "passed": true
+    }
+  },
+  "baseline": {
+    "count": 21,
+    "total": 25,
+    "gains": [
+      "L08",
+      "L03",
+      "L06"
+    ],
+    "losses": [],
+    "lostItems": [
+      "A02 · 金黄朝袍"
+    ]
+  },
+  "rows": [
+    {
+      "id": "L07",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L12",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L22",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M02",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "Y10",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L04",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L08",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L13",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M05",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M06",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L03",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L06",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L09",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L16",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "A04",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "A05",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "A06",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L30",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L28",
+      "strict": false,
+      "roles": false,
+      "first": true,
+      "issues": [
+        "左下的牛郎 · 参照为男子，识别为孩童"
+      ]
+    },
+    {
+      "id": "L25",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L14",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "A02",
+      "strict": false,
+      "roles": false,
+      "first": false,
+      "issues": [
+        "金黄朝袍 · 同类同色衣物的交并比 17.3%，低于 20%",
+        "首选未命中原出题参照"
+      ]
+    },
+    {
+      "id": "A03",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M07",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M03",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M01",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L02",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "L15",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L17",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "L27",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "A01",
+      "strict": true,
+      "roles": false,
+      "first": false,
+      "issues": [
+        "侧身而立的女子 · 参照为女子，识别为男子"
+      ]
+    },
+    {
+      "id": "L01",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L05",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L10",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L11",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L18",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L19",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L20",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "L21",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "L23",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "L24",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L26",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "L29",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    },
+    {
+      "id": "M04",
+      "strict": true,
+      "roles": true,
+      "first": true,
+      "issues": []
+    },
+    {
+      "id": "M08",
+      "strict": true,
+      "roles": true,
+      "first": false,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "749d07eb22a76aba781e0ff6774cdab4764b1e18b8b84308e261f660c58aa203": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 967,
+      "completion_tokens": 55,
+      "total_tokens": 1022,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻长裙，端坐椅上怀抱幼儿\",\"kind\":\"女子\"},{\"clue\":\"身形幼小，被长辈抱在怀中\",\"kind\":\"孩童\"}]}"
+  },
+  "78b5a1c4b0c19063476de655106eca749d819a9ebb3548138108165503ee8ee9": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 931,
+      "completion_tokens": 139,
+      "total_tokens": 1070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻簪饰，着长裙披帛，手持拂尘立于云上\",\"kind\":\"女子\"},{\"clue\":\"身形短小、头身比例偏幼，骑牛举起双臂\",\"kind\":\"孩童\"}]}"
+  },
+  "afbf629fcc7258844c9fbfd01093e463aeaf171162f1969da19871658c171efe": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 931,
+      "completion_tokens": 66,
+      "total_tokens": 997,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻饰发，着长裙，俯身牵扶幼童\",\"kind\":\"女子\"},{\"clue\":\"身形幼小，额前留发，抬手由长辈牵扶\",\"kind\":\"孩童\"}]}"
+  },
+  "0f53d43a6fba4c1cfe550d8c063514b8a3422466b5c9ad035de5a5aacd5bfb93": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1071,
+      "completion_tokens": 289,
+      "total_tokens": 1360,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1068,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 240,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"戴垂缨风帽，披斗篷着曳地长裙，呈成年女子装束\",\"kind\":\"女子\"}]}"
+  },
+  "85cca18174165d5b79b46cb9d73238ed08a25328de70b4e55eec1acc056c5487": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1047,
+      "completion_tokens": 389,
+      "total_tokens": 1436,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1044,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 265,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"roles\":[{\"clue\":\"高髻佩饰，穿宽袖长衣与曳地裙\",\"kind\":\"女子\"},{\"clue\":\"头身比例稚幼，站在长辈身旁吹奏长角\",\"kind\":\"孩童\"},{\"clue\":\"圆脸短颈、身形稚幼，持槌敲击架鼓\",\"kind\":\"孩童\"},{\"clue\":\"头大身短，仰脸朝向长辈，手持拍板\",\"kind\":\"孩童\"}]}"
+  }
+}

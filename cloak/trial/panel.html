@@ -1,0 +1,184 @@
+<style>
+  #diary[hidden],
+  #diary [hidden] {
+    display: none !important;
+  }
+  #diary {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    overflow: auto;
+    background: #260e0a9c;
+    overscroll-behavior: contain;
+    color: #193e39;
+    font:
+      15px/1.6 system-ui,
+      "PingFang SC",
+      "Microsoft YaHei",
+      sans-serif;
+    touch-action: pan-y;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #diary article {
+    box-sizing: border-box;
+    width: min(100%, 392px);
+    background: #fff8e9;
+    max-height: 100%;
+    overflow: auto;
+    box-shadow: 0 12px 50px #240a0a53;
+    border-radius: 14px;
+    border: 2px solid #d6aa63;
+    outline: 1px solid #d6aa63;
+    outline-offset: -7px;
+    padding: 20px;
+    align-self: safe center;
+  }
+  #diary h2 {
+    font:
+      700 23px/1.5 "Noto Serif CJK SC",
+      serif;
+    margin: 0;
+    color: #a81f19;
+    letter-spacing: 0.06em;
+  }
+  #diary .line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: space-between;
+  }
+  #diary p {
+    margin: 8px 0;
+  }
+  #diary button,
+  #diary textarea {
+    font: inherit;
+    color: inherit;
+    box-sizing: border-box;
+  }
+  #diary button {
+    background: transparent;
+    min-height: 42px;
+    border: 0;
+    padding: 5px 7px;
+    cursor: pointer;
+    border-radius: 7px;
+    touch-action: manipulation;
+  }
+  #diary header {
+    padding-bottom: 6px;
+    border-bottom: 1px solid #dfcfac;
+  }
+  #diary .key {
+    background: #ae211e;
+    color: #fff4d6;
+    border: 1px solid #a51717;
+    outline: 1px solid #f1c480aa;
+    outline-offset: -5px;
+    font-weight: 600;
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 7px 10px;
+    margin-top: 12px;
+  }
+  #diary .soft {
+    border: 1px solid #43695d;
+    background: #edf3e9;
+    width: 100%;
+    margin-top: 8px;
+  }
+  #diary .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 15px 0 11px;
+    text-align: center;
+    gap: 4px;
+  }
+  #diary .stats b {
+    font:
+      600 25px/1.35 Georgia,
+      serif;
+    display: block;
+    color: #a8211c;
+  }
+  #diary .stats span {
+    font-size: 13px;
+    color: #705337;
+  }
+  #diary .tiny {
+    font-size: 13px;
+    color: #705138;
+  }
+  #diary textarea {
+    width: 100%;
+    font-size: 16px;
+    background: #fffef9;
+    border: 1px solid #ceaf81;
+    border-radius: 6px;
+    margin-top: 8px;
+    padding: 5px;
+    height: 80px;
+  }
+  #diary footer {
+    font-size: 14px;
+    margin-top: 9px;
+    border-top: 1px solid #e4d7b6;
+    padding-top: 5px;
+  }
+  #diary #noteMessage {
+    color: #8e291c;
+    margin: 8px 0 0;
+    font-size: 14px;
+  }
+  #diary #noteDeleteConfirm {
+    margin: 10px 0 0;
+  }
+</style>
+<section
+  hidden
+  id="diary"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="diaryTitle"
+>
+  <article>
+    <header class="line">
+      <h2 id="diaryTitle">试玩小记</h2>
+      <button id="noteBack">返回</button>
+    </header>
+    <div id="noteFacts">
+      <div class="stats">
+        <div><b id="notePlayed">0</b><span>交过卷</span></div>
+        <div><b id="noteSaved">0</b><span>新收藏</span></div>
+        <div><b id="noteRetry">0</b><span>再次提交</span></div>
+      </div>
+      <p id="noteWin"></p>
+      <p id="noteClose"></p>
+    </div>
+    <p class="tiny" id="noteInfo"></p>
+    <p class="tiny" id="notePrivacy">
+      小记含随机编号、试玩日期、用时、各题次数、年签和每日挑战次数。不含姓名、微信号、好友关系、笔迹或配方。
+    </p>
+    <button class="key" id="noteCopy">复制小记给作者</button>
+    <textarea hidden readonly id="noteText" aria-label="小记回执"></textarea>
+    <div id="noteServer" hidden>
+      <p class="tiny" id="noteUpload"></p>
+      <button class="soft" id="noteAllow"></button>
+    </div>
+    <p role="status" id="noteMessage"></p>
+    <footer class="line">
+      <button id="notePause">暂停记录</button
+      ><button id="noteDelete">清除小记</button>
+    </footer>
+    <div id="noteDeleteConfirm" hidden>
+      <p id="noteExplain"></p>
+      <div class="line">
+        <button id="noteCancel">取消</button
+        ><button id="noteErase">确认清除</button>
+      </div>
+    </div>
+  </article>
+</section>

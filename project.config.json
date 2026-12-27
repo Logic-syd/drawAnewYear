@@ -1,0 +1,8 @@
+{
+  "description": "画个中国年",
+  "compileType": "game",
+  "miniprogramRoot": "minigame/",
+  "appid": "touristappid",
+  "projectname": "drawAnewYear",
+  "setting": { "es6": false, "minified": true }
+}

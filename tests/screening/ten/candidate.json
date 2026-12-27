@@ -1,0 +1,48 @@
+{
+  "entries": {
+    "0001/frames/1.png": {
+      "bytes": 1998055,
+      "sha256": "9d830679e3a518716166b64b4e191fa0e09b89a9dfc71a8b29d85d9b0d399f02"
+    },
+    "0002/frames/1.png": {
+      "bytes": 1991496,
+      "sha256": "870f2ce7358065b0577b962885d9331290936c28c144ec89a70d1051f03bfb0d"
+    },
+    "0003/frames/1.png": {
+      "bytes": 1088881,
+      "sha256": "6f6933900d8c3e574e0481c6929b4c2d893d924cbcd71cafce60158ad55beef9"
+    },
+    "0004/frames/3.png": {
+      "bytes": 1379047,
+      "sha256": "0940e8c7d5dbb5bd4accc51e37b61636780d8571be19c3094bc1f8b5da294139"
+    },
+    "0005/image.png": {
+      "bytes": 2380177,
+      "sha256": "f86b9b4eb2c4b068230574ecbca2a45efc8f2c0efd1ab7dbdf1deec254505377"
+    },
+    "0007/frames/1.png": {
+      "bytes": 934182,
+      "sha256": "7aeb778bea0c82ec3911a3f9e76a0721a88d77328c3dd6210d4251ab1f25122f"
+    },
+    "0008/frames/1.png": {
+      "bytes": 1335578,
+      "sha256": "9ef6ad3bf02b70f8b816360e9059c4e973992841e90151d32c2c5a7c2d5f4b52"
+    },
+    "0010/frames/1.png": {
+      "bytes": 735827,
+      "sha256": "5c97b277725363f80b71e0ad43a0061abe2a280be909a78b199102610a1ebe18"
+    },
+    "palette.json": {
+      "bytes": 41304,
+      "sha256": "f4750abc138ad56d9f65b8061106029831927f7061c2990d8a9f95625319de11"
+    },
+    "questions.csv": {
+      "bytes": 3586,
+      "sha256": "3d796fe1c9d55fef076409e7bcf4d3f47ee2620d3885ad177f7070b7a90bcaf7"
+    },
+    "题目一览.html": {
+      "bytes": 14429,
+      "sha256": "affc837c452a7020f78e693d61f392482710986cf82393153e322563f9e366f8"
+    }
+  }
+}

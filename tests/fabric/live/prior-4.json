@@ -1,0 +1,122 @@
+{
+  "9a8ef07d174c88f56cf7784e031ff5a262873e385249b0fc0c538bfeceb6721f": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 89,
+      "total_tokens": 709,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在站立女子上衣的金黄色袖子上，横条的赭金色可代表衣上清楚可见的大片底料。\"}"
+  },
+  "69c3eedeadb9b980f01720280fac48e0f282ec4c914ed638c3162a16f698cb9d": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 623,
+      "completion_tokens": 67,
+      "total_tokens": 690,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在女子腰背部的橄榄绿色花纹马甲上，横条色样也能代表马甲清楚可见的成片灰橄榄绿底色。\"}"
+  },
+  "0763cbf8b309df131212737246a5e3f91868b4e2a005572a367e429cadb3c413": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 130,
+      "total_tokens": 750,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 61,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在女子外衣前襟的蓝底金色纹样处，横条的深灰蓝色可代表外衣上成片可见的蓝色底料。\"}"
+  },
+  "2e83d634f5b232f67964fea68b3a6a1821f0be2ec2091816e5d539ecce3aa707": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 174,
+      "total_tokens": 794,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 108,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":false,\"reason\":\"白环中心落在女子外衣的浅黄色龙纹上，但横条呈灰褐色，不能代表外衣清楚可见的大片深蓝色底料。\"}"
+  },
+  "9f3ccd258feb432ac6d7b68b63900fcebef8640fc124257d7a7a839d0a88569e": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 147,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 77,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在俯身女子马甲的肩胸部，横条的灰棕褐色可代表马甲上清楚可见的成片褐色底料。\"}"
+  },
+  "6456e4956f1b32abbfc141b42c88a1b5dc19b41cf7788b06504c2e0d6a47709f": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 622,
+      "completion_tokens": 188,
+      "total_tokens": 810,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 120,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在左侧坐着女子外衣的下摆上，横条的橄榄褐色可代表该处清楚可见的成片底料。\"}"
+  }
+}

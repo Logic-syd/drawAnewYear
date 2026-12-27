@@ -1,0 +1,62 @@
+{
+  "1f82ba46011d180e599ed68a07fbb4d504c0f4d37d499bc43e62c7ffad8d36c2": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 131,
+      "total_tokens": 750,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 62,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在女子外衣垂下的褐色衣片上，横条的暗黄褐色也能代表外衣上成片可见的底料颜色。\"}"
+  },
+  "6756ae4b9bafbda02212d7c7391223276f098d69516959d482930f02f0e2a807": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 111,
+      "total_tokens": 732,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在俯身女子外衣的胸前土褐色区域，横条的黄褐色也可代表其肩胸处清楚可见的成片底料。\"}"
+  },
+  "3bb969fdecb460e962bb79a0a3d593679902c6cf8dbcd1f95552775812b4bb7c": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 160,
+      "total_tokens": 780,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 91,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在坐着女子外衣下摆的蓝色龙纹区域，横条的灰靛蓝色可代表外衣上成片可见的蓝色底料。\"}"
+  }
+}

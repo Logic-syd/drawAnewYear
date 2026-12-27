@@ -1,0 +1,844 @@
+{
+  "theme": "妈妈的新衣",
+  "eraRule": "按作品创作年代，最晚清代。民国及以后不收，跨清末民初或年代未定的作品待考。",
+  "paintings": [
+    {
+      "id": "royal",
+      "code": "原03",
+      "title": "淑嘉皇贵妃像",
+      "source": {
+        "file": "14-淑嘉皇贵妃像.jpg",
+        "sha256": "6b0931078d497b8a12db78a4f1d91730d7260fef3bee849d4dfe42c3691cd801",
+        "period": "清 · 19 世纪",
+        "collection": "大都会艺术博物馆",
+        "accession": "42.141.10",
+        "url": "https://www.metmuseum.org/art/collection/search/53533",
+        "evidence": "依画上题识称淑嘉皇贵妃。馆方题名 Portrait of a Qianlong Empress。"
+      },
+      "decision": "建议入选",
+      "reason": "从肩头看到下摆，金龙和花纹之间一直露着同一种蓝。取画面左侧袖子上的一段素面，给整件绣袍定色。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "royal",
+          "name": "藏蓝绣袍",
+          "color": "#1D4567",
+          "size": [
+            985,
+            1440
+          ],
+          "focus": [
+            167,
+            114,
+            650,
+            1045
+          ],
+          "sample": [
+            388,
+            661
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.9,
+          "tapCount": 12,
+          "tapScore": 99.2,
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            7,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "code": "A06",
+      "title": "中国女子",
+      "source": {
+        "file": "A06_中国女子.jpg",
+        "sha256": "85d8f36cbad0088ef1b834fc3a01f9bd0d91e19b5cc6046409f7c0e253246f29",
+        "period": "清 · 约 1850 年",
+        "collection": "惠康收藏馆（Wellcome Collection）",
+        "url": "https://wellcomecollection.org/works/ctatm87j",
+        "evidence": "A Chinese lady. Painting by a Chinese artist, ca. 1850. Wellcome Collection, 581441i. Public Domain Mark."
+      },
+      "decision": "建议入选",
+      "reason": "深色披巾绕过手肘，金黄的两只袖子格外显眼。取横在身前的下半截袖面，避开黑边和白色翻袖。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A06",
+          "name": "金黄绣衫",
+          "color": "#B89F67",
+          "size": [
+            913,
+            1440
+          ],
+          "focus": [
+            105,
+            404,
+            379,
+            551
+          ],
+          "sample": [
+            342,
+            769
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.1,
+          "tapCount": 11,
+          "tapScore": 99.3,
+          "steps": [
+            1,
+            1,
+            2,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "code": "A05",
+      "title": "仕女册·第9幅",
+      "source": {
+        "file": "A05_仕女册·第9幅.jpg",
+        "sha256": "9dcd6fd8e31bcd06e0fc5aaae09f0f83c90e14c18015e8b8050b120166f995c7",
+        "period": "清 · 1890 年",
+        "collection": "上海博物馆",
+        "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00004897",
+        "evidence": "吴嘉猷 《仕女册·第9幅》，上海博物馆藏。图源 Wikimedia Commons，PD-Art (PD-old-auto-expired)。"
+      },
+      "decision": "留作进阶",
+      "reason": "看坐着的女子。沿着蓝色滚边往下找，膝头铺着一片浅青。这里能和纸色分开，缩小看仍很接近，适合放在后面。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A05",
+          "name": "浅青外衫",
+          "color": "#BBBFAE",
+          "size": [
+            1440,
+            1169
+          ],
+          "focus": [
+            220,
+            342,
+            520,
+            704
+          ],
+          "sample": [
+            477,
+            811
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.8,
+          "tapCount": 10,
+          "tapScore": 99,
+          "steps": [
+            1,
+            3,
+            6,
+            6,
+            6,
+            6,
+            6,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "code": "A02",
+      "title": "清人画孝仪纯皇后朝服像轴",
+      "source": {
+        "file": "A02_清人画孝仪纯皇后朝服像轴.png",
+        "sha256": "321ef7c9ec6f51b6405aef58335818d8eeb28ad34957ac330d388d17b5af6a9f",
+        "period": "清代",
+        "collection": "故宫博物院（北京）",
+        "url": "https://digicol.dpm.org.cn/cultural/detail?id=e5f6264e4b77419b89d7792702c25df2",
+        "evidence": "《清人画孝仪纯皇后朝服像轴》，故宫博物院（北京）藏，故00006522。图源 Wikimedia Commons，PD-Art (PD-old-100)。"
+      },
+      "decision": "保留",
+      "reason": "胸前的纹样把衣料隔开了，两只朝服袖仍能互相呼应。保留黛蓝。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A02",
+          "name": "黛蓝朝服袖",
+          "color": "#514E68",
+          "size": [
+            2494,
+            4798
+          ],
+          "focus": [
+            597,
+            443,
+            1310,
+            2290
+          ],
+          "sample": [
+            946,
+            1921
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.8,
+          "tapCount": 10,
+          "tapScore": 99.1,
+          "steps": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "code": "A03",
+      "title": "雍亲王题书堂深居图屏·立持如意轴",
+      "source": {
+        "file": "A03_雍亲王题书堂深居图屏·立持如意轴.jpg",
+        "sha256": "28f3d71398b3e6a65887f0a2995087f7aa1655f50f814462769be6e522229147",
+        "period": "清代",
+        "collection": "故宫博物院（北京）",
+        "url": "https://www.dpm.org.cn/collection/paint/231828.html",
+        "evidence": "清宫廷画师 《雍亲王题书堂深居图屏·立持如意轴》，故宫博物院（北京）藏，故00006458-4/12。图源 Wikimedia Commons，PD-Art (PD-old-100)。"
+      },
+      "decision": "保留",
+      "reason": "手里的如意很小，两只宽袖却从肩头一直垂到腰间。保留袖上的银灰。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A03",
+          "name": "银灰宽袖",
+          "color": "#939393",
+          "size": [
+            3092,
+            5652
+          ],
+          "focus": [
+            553,
+            1007,
+            1674,
+            2797
+          ],
+          "sample": [
+            1339,
+            2940
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.7,
+          "tapCount": 9,
+          "tapScore": 99,
+          "steps": [
+            0,
+            2,
+            3,
+            6,
+            6,
+            6,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lilac",
+      "code": "原10",
+      "title": "仕女执笔图",
+      "source": {
+        "file": "16-仕女执笔图.jpg",
+        "sha256": "a4e80a6f4ea5b34d647a005774996a05c55fbeafa9af8709ee92db462e5ac31d",
+        "period": "清乾隆时期",
+        "collection": "大都会艺术博物馆",
+        "accession": "2025.434",
+        "url": "https://www.metmuseum.org/art/collection/search/911980",
+        "evidence": "苏州版画，馆方题名 Lady Holding a Brush。"
+      },
+      "decision": "保留",
+      "reason": "提笔的手旁边，宽袖上几道浓淡不同的紫褶连在一起。保留藕紫。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "lilac",
+          "name": "藕紫衣袖",
+          "color": "#967783",
+          "size": [
+            817,
+            1440
+          ],
+          "focus": [
+            202,
+            339,
+            309,
+            562
+          ],
+          "sample": [
+            367,
+            676
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.6,
+          "tapCount": 13,
+          "tapScore": 99.1,
+          "steps": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "code": "A04",
+      "title": "仕女清娱图册·舞剑",
+      "source": {
+        "file": "A04_仕女清娱图册·舞剑.jpg",
+        "sha256": "b96c9b13d9e10822795bf5d2ac8f6dbf7140a79830958d3f806aa918b666c47b",
+        "period": "清代",
+        "collection": "故宫博物院（北京）",
+        "url": "https://www.dpm.org.cn/collection/paint/228745.html",
+        "evidence": "喻兰 《仕女清娱图册·舞剑》，故宫博物院（北京）藏，故00005620-7/8。图源 Wikimedia Commons，PD-Art (PD-old-100)。"
+      },
+      "decision": "保留",
+      "reason": "右边女子双臂展开，蓝色披帛顺着肩和手臂往下垂。保留这道醒目的宝蓝。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A04",
+          "name": "宝蓝披帛",
+          "color": "#356AA0",
+          "size": [
+            4304,
+            3312
+          ],
+          "focus": [
+            2370,
+            315,
+            1640,
+            2630
+          ],
+          "sample": [
+            3285,
+            1319
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.8,
+          "tapCount": 15,
+          "tapScore": 99.8,
+          "steps": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brocade",
+      "code": "原09",
+      "title": "雍正皇后像",
+      "source": {
+        "file": "12-雍正皇后像.jpg",
+        "sha256": "111f4157538b200b477a6da00302aa374af07e39046af51f85393fd2f6cbb37e",
+        "period": "清 · 19 世纪",
+        "collection": "大都会艺术博物馆",
+        "accession": "42.141.4",
+        "url": "https://www.metmuseum.org/art/collection/search/53528",
+        "evidence": "按馆藏创作年代记载。画名中的雍正指人物所属时期。"
+      },
+      "decision": "沿用复测",
+      "reason": "从肩头铺到膝下的是整件金黄外袍，正中露出的枣红衣摆不单独出题。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "brocade",
+          "name": "金黄外袍",
+          "color": "#A87845",
+          "size": [
+            907,
+            1440
+          ],
+          "focus": [
+            189,
+            222,
+            546,
+            1092
+          ],
+          "sample": [
+            378,
+            1077
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.9,
+          "tapCount": 9,
+          "tapScore": 99.1,
+          "steps": [
+            0,
+            1,
+            1,
+            2,
+            4,
+            5,
+            5,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apron",
+      "code": "原04",
+      "title": "麻姑献寿",
+      "source": {
+        "file": "04-麻姑献寿.jpg",
+        "sha256": "6d9b59d35ae85a70d06032fb2c55e365255b468fd50670bdaa77fc6a3f546c4e",
+        "period": "清乾隆时期",
+        "collection": "大都会艺术博物馆",
+        "accession": "2025.368",
+        "url": "https://www.metmuseum.org/art/collection/search/911846",
+        "evidence": "苏州版画，馆方题名 Magu Bestows Longevity。"
+      },
+      "decision": "可出两题",
+      "reason": "上层是绿围裙，下层是红长裙。两题分开放，给同一幅画留点新鲜感。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "apron",
+          "name": "玫红长裙",
+          "color": "#9F686A",
+          "size": [
+            883,
+            1440
+          ],
+          "focus": [
+            224,
+            185,
+            477,
+            921
+          ],
+          "sample": [
+            567,
+            963
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.7,
+          "tapCount": 14,
+          "tapScore": 99.3,
+          "steps": [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "id": "apron2",
+          "name": "豆绿围裙",
+          "color": "#5C755A",
+          "size": [
+            883,
+            1440
+          ],
+          "focus": [
+            224,
+            185,
+            477,
+            921
+          ],
+          "sample": [
+            585,
+            665
+          ],
+          "base": "工坊导出底图",
+          "model": "gpt-6.1-sol",
+          "earlyBest": 98.9,
+          "tapCount": 10,
+          "tapScore": 99,
+          "steps": [
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comb",
+      "code": "原02",
+      "title": "双美赏蝶",
+      "source": {
+        "file": "06-双美赏蝶.jpg",
+        "sha256": "5db0298511479102809d80a78ffb21fe3c21fc1f6c3998dc6ac9e685f5c75a90",
+        "period": "清乾隆时期",
+        "collection": "大都会艺术博物馆",
+        "accession": "2025.391",
+        "url": "https://www.metmuseum.org/art/collection/search/911887",
+        "evidence": "苏州版画，馆方题名 Two Beauties Enjoy a Butterfly。"
+      },
+      "decision": "保留",
+      "reason": "取左侧女子的青蓝花衫，保留双人赏蝶的画面。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "comb",
+          "name": "青蓝花衫",
+          "color": "#324C5A",
+          "size": [
+            867,
+            1440
+          ],
+          "focus": [
+            175,
+            356,
+            386,
+            703
+          ],
+          "sample": [
+            352,
+            820
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.8,
+          "tapCount": 9,
+          "tapScore": 99.1,
+          "steps": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            6,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peony",
+      "code": "原05",
+      "title": "赖太淑人小像",
+      "source": {
+        "file": "22-赖太淑人小像.jpg",
+        "sha256": "b9c4b0de6b2324d40f9b693e84cf3e3536c6679e2340b717c18220872e8f683c",
+        "period": "清 · 19 世纪",
+        "collection": "大都会艺术博物馆",
+        "accession": "52.177.5",
+        "url": "https://www.metmuseum.org/art/collection/search/51780",
+        "evidence": "画上家属题跋提及咸丰戊午年，约合 1858 年。"
+      },
+      "decision": "保留",
+      "reason": "袖口绣满了花，向肩头看，外衫的湖蓝更清楚。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "peony",
+          "name": "湖蓝外衫",
+          "color": "#448CAC",
+          "size": [
+            886,
+            1440
+          ],
+          "focus": [
+            314,
+            562,
+            342,
+            632
+          ],
+          "sample": [
+            518,
+            982
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.9,
+          "tapCount": 11,
+          "tapScore": 99.1,
+          "steps": [
+            0,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            6,
+            6,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "border",
+      "code": "原06",
+      "title": "凤城公主像",
+      "source": {
+        "file": "13-凤城公主像.jpg",
+        "sha256": "4a0a9718e016025d3617cd4005113442f1e405465327ec0696250d5891f2cc4a",
+        "period": "清代",
+        "collection": "大都会艺术博物馆",
+        "accession": "42.141.7",
+        "url": "https://www.metmuseum.org/art/collection/search/53530",
+        "evidence": "据大都会博物馆开放目录的时期字段，未定具体年份。"
+      },
+      "decision": "保留",
+      "reason": "保留人物上半身，让两只深蓝绣袖一起入画。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "border",
+          "name": "深蓝绣袖",
+          "color": "#224761",
+          "size": [
+            976,
+            1440
+          ],
+          "focus": [
+            232,
+            103,
+            515,
+            947
+          ],
+          "sample": [
+            375,
+            649
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.7,
+          "tapCount": 11,
+          "tapScore": 99.1,
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacket",
+      "code": "原07",
+      "title": "仕女图册·红衣一开",
+      "source": {
+        "file": "30-仕女图册·红衣一开.jpg",
+        "sha256": "dad2145f943cabb7a714434ff827be5391338b20ba981e2b6e3cbf9d2b0d064b",
+        "period": "清 · 1882 年",
+        "collection": "大都会艺术博物馆",
+        "accession": "2024.549.13a–u",
+        "url": "https://www.metmuseum.org/art/collection/search/737741",
+        "evidence": "胡锡珪《仕女图》册中的一开。"
+      },
+      "decision": "保留",
+      "reason": "倚窗女子的橘红衣衫，与窗外的远山相映。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "jacket",
+          "name": "橘红外衫",
+          "color": "#D86B4A",
+          "size": [
+            1440,
+            1111
+          ],
+          "focus": [
+            299,
+            278,
+            320,
+            565
+          ],
+          "sample": [
+            448,
+            679
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.8,
+          "tapCount": 11,
+          "tapScore": 99.1,
+          "steps": [
+            0,
+            0,
+            0,
+            1,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A01",
+      "code": "A01",
+      "title": "彩衣流苏头饰女子",
+      "source": {
+        "file": "A01_彩衣流苏头饰女子.jpg",
+        "sha256": "f86d9bc135b9af67749ab9e9994161f78b1bb0863a2b0a0b9221c6598574bce0",
+        "period": "清 · 约 1800 年",
+        "collection": "惠康收藏馆（Wellcome Collection）",
+        "url": "https://wellcomecollection.org/works/pfjega5s",
+        "evidence": "A woman wearing brightly coloured robes and a tasselled head dress. Watercolour by a Chinese artist, ca. 1800. Wellcome Collection, 572365i. Public Domain Mark."
+      },
+      "decision": "保留",
+      "reason": "金黄披风从肩头铺开，头上的橙红流苏留在画里作点缀。",
+      "era": "清",
+      "topics": [
+        {
+          "id": "A01",
+          "name": "金黄披风",
+          "color": "#CC9531",
+          "size": [
+            2244,
+            3131
+          ],
+          "focus": [
+            530,
+            650,
+            1160,
+            2070
+          ],
+          "sample": [
+            1082,
+            1875
+          ],
+          "base": "上一轮取色底图",
+          "earlyBest": 98.8,
+          "tapCount": 14,
+          "tapScore": 99.1,
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            5,
+            5,
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "id": "cloak",
+      "code": "原01",
+      "title": "仕女与侍女",
+      "source": {
+        "file": "01-仕女与侍女.jpg",
+        "sha256": "f6107a90e9ffcd4237407873042a5e60fa43410ba442e320cf15e2302004b548",
+        "period": "年代待核",
+        "evidence": "原图没有馆藏号，暂时无法把这幅红斗篷与同名馆藏逐一核对。"
+      },
+      "decision": "待考",
+      "reason": "原图没有能直接匹配的馆藏号。馆方有同名画，仍需用画面核实。"
+    },
+    {
+      "id": "knot",
+      "code": "原08",
+      "title": "仙女图",
+      "source": {
+        "file": "23-仙女图.jpg",
+        "sha256": "6122b1a2c25757a0e9d4a57afd9a73a676cf37dc8ec5c331a8da85ebc49959b0",
+        "period": "年款待核",
+        "evidence": "题款可辨“壬午”和“黄山寿”。可能作于 1882 年，尚缺能对应这张图的馆藏记录。"
+      },
+      "decision": "待考",
+      "reason": "题款有“壬午”和“黄山寿”，可能是 1882 年。待找到能对应原图的出处再收录。"
+    }
+  ]
+}

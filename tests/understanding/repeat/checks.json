@@ -1,0 +1,102 @@
+{
+  "dd1842fefe9035ede38c03defc4235625e6f757d0000129cc0730067aac1cf7a": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 53,
+      "total_tokens": 1294,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"非人脸\",\"人脸\"]}"
+  },
+  "ebe432871525dd59ddd4586a61544d19e00b4fe79480a1be8c1eee85b8d1a703": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 164,
+      "total_tokens": 918,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 140,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "b5e08e244341f66ded0c575c2fefe3d9985d0c5dd2cb8a1079a75b333a0cb702": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 261,
+      "total_tokens": 1502,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1238,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 234,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\",\"人脸\"]}"
+  },
+  "ffc7f15076b5965a0cdfffba8677bc801081a3ad17aeb8cea8ae267e497a0ef5": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  },
+  "04078b750b03ae90d98b7552d4221f0251d319670e7a270a986bc856f6fa9e64": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 754,
+      "completion_tokens": 18,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"verdicts\":[\"人脸\",\"人脸\"]}"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "e1ca72555ff8e326dc9ac962cb7e582846e0d1952e026f007de1476b8f36c210": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 100,
+      "total_tokens": 720,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在坐着女子外衣下摆的深蓝色绣纹区域，横条深蓝色可代表这件外衣上清楚可见的蓝色底料。\"}"
+  },
+  "592645744fb35ada363d61415d6d934016339e0fbb0ad4489781a29e920c4ab2": {
+    "model": "gpt-6.1-sol",
+    "usage": {
+      "prompt_tokens": 621,
+      "completion_tokens": 119,
+      "total_tokens": 740,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "content": "{\"onCloth\":true,\"baseColor\":true,\"reason\":\"白环中心落在俯身女子上衣右侧的橄榄绿色衣袖上，横条的橄榄褐绿色能代表该上衣清楚可见的成片底料。\"}"
+  }
+}
