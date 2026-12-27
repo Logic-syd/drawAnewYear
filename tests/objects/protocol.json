@@ -1,0 +1,34 @@
+{
+  "version": "home-furniture-v1",
+  "description": "先用无标题缩略图选画，锁定 10 幅再在原图上检查家具本体。开发样本不代表新图准确率。",
+  "pool": 92,
+  "limit": 10,
+  "positiveControls": {
+    "N02": "两人之间的绿桌面，排除棋盘和手",
+    "N05": "下方绿鼓凳，排除同色衣袖及流苏架",
+    "R85": "左侧斜放的案，排除摆件、蓝衣和墙面"
+  },
+  "negativeControls": {
+    "R67": "木盆",
+    "R70": "手提货箱",
+    "R72": "门窗、栏杆和衣服",
+    "R75": "细腿小架",
+    "R82": "蓝衣和石头",
+    "R89": "木桶",
+    "X06": "人物衣裙"
+  },
+  "criteria": {
+    "minActualFurnitureInTen": 9,
+    "minPositiveControlsShortlisted": 3,
+    "minPositiveControlsPassed": 3,
+    "maxNegativeControlsShortlisted": 0,
+    "maxNegativeControlsPassed": 0,
+    "maxAcceptedSamplesOffObject": 0,
+    "maxIncorrectOriginalPixels": 0,
+    "minConsistentAfterResizing": 9,
+    "minOriginalFraction": 0.01,
+    "minViewFraction": 0.03,
+    "maxZoom": 2.2,
+    "minDiameterAt160": 8
+  }
+}
