@@ -314,7 +314,15 @@ test("按固定输入回放 92 幅选画，三幅正例和七幅对照均符合�
   const { rows } = fixtures;
   assert.equal(new Set(rows.map((r) => r.sha)).size, protocol.pool);
   assert.equal(rows.filter((r) => r.structure).length, 41);
-  assert.equal(rows.filter((r) => r.detail).length, 17);
+  const measuredIds = rows.filter((r) => r.detail).map((r) => r.id);
+  assert.deepEqual(
+    measuredIds.sort(),
+    [
+      ...fixtures.selected,
+      ...Object.keys(protocol.negativeControls),
+      ...fixtures.supplement,
+    ].sort(),
+  );
   for (const row of rows) {
     assert.equal(!!row.structure, !!rank(row.screen));
     if (row.detail)
@@ -322,6 +330,11 @@ test("按固定输入回放 92 幅选画，三幅正例和七幅对照均符合�
   }
   const picked = shortlist(rows, protocol.limit).map((r) => r.id);
   assert.deepEqual(picked, fixtures.selected);
+  const remaining = rows.filter((r) => !picked.includes(r.id));
+  assert.deepEqual(
+    shortlist(remaining, fixtures.supplement.length).map((r) => r.id),
+    fixtures.supplement,
+  );
   assert.deepEqual(
     shortlist([...rows].reverse(), protocol.limit).map((r) => r.id),
     picked,

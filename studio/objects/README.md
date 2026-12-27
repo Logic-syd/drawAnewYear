@@ -44,10 +44,10 @@ npm run studio:objects -- --budget 1
 
 ```sh
 npm run test:objects
-# 有对应的 17 个原始文件时，可再指向包含它们的目录
+# 有对应的 20 个原始文件时，可再指向包含它们的目录
 node tests/objects/replay.mjs /path/to/paintings
 ```
 
-可用 `CHROME` 指定本机 Chromium 或 Chrome 可执行文件。测试使用[预先固定的样本和指标](../../tests/objects/protocol.json)与[真实识别记录](../../tests/objects/records.json)。默认重排 92 幅、测试浏览器上传下载，再用仓库里已有的 9 张对应缩图测量。完整复测按文件内容查找 10 幅入选图和 7 幅反例。每幅在原文件及长边 720、540 像素的压缩图上重算，校验取样位置和原始像素。几何范围复用已保存的模型结果，所以这个测试不衡量模型重新识别时的波动。
+可用 `CHROME` 指定本机 Chromium 或 Chrome 可执行文件。测试使用[预先固定的样本和指标](../../tests/objects/protocol.json)与[真实识别记录](../../tests/objects/records.json)。默认重排 92 幅、测试浏览器上传下载，再用仓库里已有的 10 张对应缩图测量。完整复测按文件内容查找 首批 10 幅、7 幅反例和另测的 3 幅备选。每幅在原文件及长边 720、540 像素的压缩图上重算，校验取样位置和原始像素。几何范围复用已保存的模型结果，所以这个测试不衡量模型重新识别时的波动。
 
 [本次开发记录](../../docs/home-furniture.md)保留第一次失败、修订效果与已知限制。

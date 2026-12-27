@@ -16,9 +16,11 @@ const protocol = JSON.parse(
 const zones = {
   A05: [204, 226, 272, 453],
   A06: [466, 410, 514, 534],
+  L16: [126, 580, 164, 604],
   L19: [198, 243, 256, 302],
   N02: [542, 409, 591, 513],
   N05: [291, 726, 411, 833],
+  R65: [932, 490, 986, 553],
   R80: [146, 542, 263, 597],
   R85: [272, 568, 350, 636],
   X02: [220, 872, 800, 911],
@@ -51,6 +53,7 @@ const executablePath =
 const browser = await chromium.launch({ executablePath });
 let tested = 0,
   passed = 0,
+  supplement = 0,
   positive = 0;
 try {
   const page = await browser.newPage();
@@ -126,6 +129,7 @@ try {
         assert.ok(metrics.diameter >= protocol.criteria.minDiameterAt160);
         if (!edge) {
           passed++;
+          if (records.supplement.includes(id)) supplement++;
           if (id in protocol.positiveControls) positive++;
         }
       }
@@ -133,9 +137,10 @@ try {
     console.log(id, decision, "三档一致");
   }
   if (originals) {
-    assert.equal(tested, 17);
+    assert.equal(tested, 17 + records.supplement.length);
     assert.ok(positive >= protocol.criteria.minPositiveControlsPassed);
-    assert.equal(passed, 8);
+    assert.equal(passed - supplement, 8);
+    assert.equal(supplement, 2);
   } else assert.ok(tested >= 8 && passed >= 1);
   console.log(
     originals ? "原始文件" : "仓库缩图",

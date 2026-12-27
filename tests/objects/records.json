@@ -17,6 +17,11 @@
     "L19",
     "N05"
   ],
+  "supplement": [
+    "R65",
+    "M05",
+    "L16"
+  ],
   "rows": [
     {"id":"A01","sha":"f86d9bc135b9af67749ab9e9994161f78b1bb0863a2b0a0b9221c6598574bce0","screen":{"kind":"无","identity":0,"size":0,"tone":0,"clear":0}},
     {"id":"A02","sha":"321ef7c9ec6f51b6405aef58335818d8eeb28ad34957ac330d388d17b5af6a9f","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":1,"size":2,"tone":1,"clear":1}},
@@ -40,7 +45,7 @@
     {"id":"L13","sha":"4a0a9718e016025d3617cd4005113442f1e405465327ec0696250d5891f2cc4a","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1}},
     {"id":"L14","sha":"6b0931078d497b8a12db78a4f1d91730d7260fef3bee849d4dfe42c3691cd801","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":2},"structure":{"kind":"坐具","identity":2,"size":2,"tone":1,"clear":1}},
     {"id":"L15","sha":"63e4d33c1afc60adee4fa6002f49d85be4abb06e1123c8e144fa71f7734959ec","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":2,"size":1,"tone":1,"clear":2}},
-    {"id":"L16","sha":"a4e80a6f4ea5b34d647a005774996a05c55fbeafa9af8709ee92db462e5ac31d","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":2}},
+    {"id":"L16","sha":"a4e80a6f4ea5b34d647a005774996a05c55fbeafa9af8709ee92db462e5ac31d","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":2},"detail":{"note":"画中可明确辨认一张桌案，黄色桌面被花瓶、笔筒、文具、书册、垂挂画幅及侍女的手部遮挡。","items":[{"kind":"桌案","name":"画面中下部绿色桌案","face":"黄色桌面","tone":"土黄色","box":[112,526,724,877],"parts":[[219,531,338,537,250,610,116,610,116,565,167,568,171,595,189,603,232,601,251,587,277,587,299,571,294,560,254,556,245,560,245,531],[526,537,717,539,676,591,662,592,650,597,628,596,622,602,625,609,614,610,614,598,642,571,638,555,554,554,544,561,516,561,499,581,484,590,483,610,429,610]],"holes":[],"pins":[[289,551],[147,594],[248,547],[601,545],[667,562],[464,597]]}]},"decision":"local"},
     {"id":"L17","sha":"38508dfa7f32e87df4cb52c182aabfe519744ba9860df7e7b8a3dff0b10c13b8","screen":{"kind":"无","identity":0,"size":0,"tone":0,"clear":0}},
     {"id":"L18","sha":"1bc291b4eab9945a6fa20d574dec942a99ef545807e1259cae0962026088d0aa","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":1,"clear":1}},
     {"id":"L19","sha":"6ad4b2f683930101e47712df010a9afc8b912635903a0edb86bafe8d48e9afa0","screen":{"kind":"床榻","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"床榻","identity":2,"size":2,"tone":2,"clear":1},"detail":{"note":"后方花纹桌案结构明确，桌面被仕女及左侧果盘、盘架遮挡。","items":[{"kind":"桌案","name":"画面左上方仕女身后的花纹桌案","face":"桌面","tone":"土黄色","box":[74,224,542,500],"parts":[[199,238,375,240,361,261,340,281,300,294,275,305,256,318,78,315,78,277,102,283,135,285,167,279,189,266,199,251],[440,295,498,321,424,319,420,307]],"holes":[],"pins":[[221,250],[307,251],[236,286],[105,300],[204,307],[459,313]]}]},"decision":"local"},
@@ -59,7 +64,7 @@
     {"id":"M02","sha":"04c95b5680ce7464c828bb437e6b63439542f431d18bca8deb784927f8cc4967","screen":{"kind":"床榻","identity":2,"size":3,"tone":2,"clear":1},"structure":{"kind":"床榻","identity":2,"size":3,"tone":1,"clear":2},"detail":{"note":"画中可辨一张木框床榻，人物与铺垫遮住座面及部分框架，选取右侧靠背内嵌的完整浅色实面。","items":[{"kind":"床榻","name":"画面中下部木框床榻","face":"右侧靠背嵌板","tone":"灰米色","box":[41,395,863,826],"parts":[[505,514,759,568,761,628,505,574]],"holes":[],"pins":[[524,538],[568,554],[624,574],[684,589],[738,605]]}]},"decision":"hold"},
     {"id":"M03","sha":"9b86d13210743415a9baf019e2cfcd7ab9274e180d51255a925a1d9d34c16595","screen":{"kind":"柜架","identity":1,"size":2,"tone":2,"clear":1}},
     {"id":"M04","sha":"10950e568948b7fe1be00c7a6727471808ceb3fd2270d8727a102c13faefe24c","screen":{"kind":"桌案","identity":2,"size":1,"tone":2,"clear":1}},
-    {"id":"M05","sha":"00182a9226ff7953f52c422c94532e869ebce178f5f2cf6eb39143c28bddf933","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1}},
+    {"id":"M05","sha":"00182a9226ff7953f52c422c94532e869ebce178f5f2cf6eb39143c28bddf933","screen":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":2,"size":2,"tone":2,"clear":1},"detail":{"note":"疑似家具的局部被人物和竹干遮挡，无法明确辨认支撑结构及实体板面，故不标注。","items":[]},"decision":"none"},
     {"id":"M06","sha":"572e30744faa074a92a354bdbf8c3b195721574015515b480116e3cd2e5c587c","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1}},
     {"id":"M07","sha":"ce4193085fadbb4b20f18ee09c7b9cbd2c9eac841e71dadeabf4d64ad830d1a5","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":2}},
     {"id":"M08","sha":"823ad96ebc5fa3d3fb121df8c35367687eb3143d9ea00f0efdabe7290f998cfc","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1}},
@@ -76,7 +81,7 @@
     {"id":"R62","sha":"8fd39f54211dd1efb0db70c47a78a448e3fa080c3942e3171fab3d46ef27b95e","screen":{"kind":"无","identity":0,"size":0,"tone":0,"clear":0}},
     {"id":"R63","sha":"f9ea0b180dd5c4e2da7cc48fcbaf9eb08a3d8604824d06ef546435fc65a8027d","screen":{"kind":"无","identity":0,"size":0,"tone":0,"clear":0}},
     {"id":"R64","sha":"51fadb9969ff25446fcd89b59a454491f5746266aeb62817151ba78329f92a70","screen":{"kind":"无","identity":0,"size":0,"tone":0,"clear":0}},
-    {"id":"R65","sha":"61b334b383480074f67734df91d3f6898005a996b5d8450585e7f13a861dfcd6","screen":{"kind":"桌案","identity":2,"size":3,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1}},
+    {"id":"R65","sha":"61b334b383480074f67734df91d3f6898005a996b5d8450585e7f13a861dfcd6","screen":{"kind":"桌案","identity":2,"size":3,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"detail":{"note":"右侧木桌结构明确，桌面左缘被人物手臂遮挡，面上另有数件彩色小物遮挡。","items":[{"kind":"桌案","name":"画面右侧木桌","face":"桌面","tone":"深褐色","box":[558,482,1000,840],"parts":[[562,490,1000,482,1000,614,724,618,610,547,623,533,617,520,599,516,588,507]],"holes":[[678,499,692,495,711,497,718,506,713,519,700,524,686,519,680,510],[651,522,664,516,680,518,689,528,688,541,676,549,663,549,655,539],[754,526,770,522,785,527,791,539,787,548,771,552,757,548,751,537],[813,527,828,524,839,529,850,528,858,538,853,547,840,552,825,547,816,541],[869,529,882,523,895,527,899,538,909,541,905,549,889,552,874,548,867,540],[718,566,730,562,744,568,752,581,748,590,734,594,722,586,715,576],[814,578,824,570,837,570,843,579,850,583,853,591,846,597,831,597,814,593,810,585],[858,580,871,578,875,572,885,570,894,575,896,583,903,586,904,594,891,598,874,597,861,592]],"pins":[[637,510],[741,536],[948,545],[795,589],[968,600]]}]},"decision":"full"},
     {"id":"R66","sha":"c84fc3976756579815f2d8e64684036c82c73ab98a4d7991721b9921872d00e2","screen":{"kind":"桌案","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"桌案","identity":2,"size":2,"tone":1,"clear":2}},
     {"id":"R67","sha":"3179b456c52d0da994ac13dbbf825f64237c40e613f5e9ef3c1a09a875258e77","screen":{"kind":"其他摆设","identity":0,"size":3,"tone":2,"clear":1},"detail":{"note":"画面下方为浴桶及其附属构件，未见结构明确且符合要求的独立室内家具。","items":[]},"decision":"none"},
     {"id":"R68","sha":"35ce984b3bfa53f655eee9d87258d574e70eb8b8f985ce11bab5ee0ac2fb3441","screen":{"kind":"床榻","identity":2,"size":2,"tone":2,"clear":1},"structure":{"kind":"坐具","identity":2,"size":1,"tone":2,"clear":1}},
