@@ -1,5 +1,5 @@
-// Real browser/server flow. The only test overrides are the first shuffle,
-// a canvas text observer, and a private copy sink instead of the OS clipboard.
+// Real browser/server flow. Start on a known card after the tutorial,
+// observe canvas text and capture copies without touching the OS clipboard.
 import { chromium } from "playwright-core";
 import { createServer } from "node:http";
 import { once } from "node:events";
@@ -11,6 +11,7 @@ import { season } from "../cloak/season.mjs";
 import { playtestServer } from "../cloak/trial/server.mjs";
 import { pigments } from "../src/core.ts";
 import { decodeReport } from "../src/trial/records.ts";
+import { openPalette } from "./festival-driver.mjs";
 
 const src = resolve(process.env.SEASON_SITE || "web/season/site");
 const out = resolve(process.env.FRIENDS_OUT || "web/season/friends");
@@ -92,7 +93,7 @@ async function game(base, width, height, blocked = false) {
   const p = await context.newPage();
   watch(p);
   await p.addInitScript(
-    ({ initial, blocked }) => {
+    ({ initial, blocked, key }) => {
       const random = Math.random;
       let j = 34;
       Math.random = () => (j > 0 ? (j-- === initial ? 0 : 0.9999) : random());
@@ -102,6 +103,7 @@ async function game(base, width, height, blocked = false) {
             throw Error("unavailable");
           },
         });
+      else localStorage.setItem(key + ".guide", "1");
       Object.defineProperty(navigator, "clipboard", {
         configurable: true,
         value: {
@@ -126,7 +128,7 @@ async function game(base, width, height, blocked = false) {
         return draw.call(this, t, x, y, ...a);
       };
     },
-    { initial, blocked },
+    { initial, blocked, key },
   );
   await p.goto(base + "?v=check", { timeout: 30000 });
   const seen = async (word) => {
@@ -146,7 +148,7 @@ async function game(base, width, height, blocked = false) {
     await seen(t);
     await p.touchscreen.tap(...(await at(t)));
   };
-  await seen("给妈妈瞧瞧");
+  await openPalette({ p, seen, tap }, blocked);
   await seen("月蓝外衫");
   const left = await at("朱砂"),
     right = await at("石青"),
@@ -298,6 +300,7 @@ async function staticChecks() {
   await tap("下一题");
   await seen("2 / 35");
   const id = (await data()).id;
+  await openPalette({ p, seen, tap });
   await tap("下一题");
   assert.equal((await data()).id, id);
   await tap("藤黄");

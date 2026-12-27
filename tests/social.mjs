@@ -6,7 +6,14 @@ import {
 } from "node:fs";
 import { resolve, join } from "node:path";
 import assert from "node:assert/strict";
-import { drive, fixedDay, near, logKey } from "./festival-driver.mjs";
+import {
+  drive,
+  fixedDay,
+  key,
+  near,
+  logKey,
+  openPalette,
+} from "./festival-driver.mjs";
 import { season, rootDir, cases } from "./season-deck.mjs";
 import { publicGame } from "../src/festival/day.ts";
 
@@ -26,6 +33,7 @@ async function open({
   query = "",
   first = "L01",
   offline = false,
+  returning = !offline,
   context,
 } = {}) {
   const options = {
@@ -64,7 +72,8 @@ async function open({
     });
   });
   await p.addInitScript(
-    ({ initial, mode, now, size }) => {
+    ({ initial, mode, now, size, key, returning }) => {
+      if (returning) localStorage.setItem(key + ".guide", "1");
       const random = Math.random;
       let j = size - 1;
       Math.random = () => (j > 0 ? (j-- === initial ? 0 : 0.9999) : random());
@@ -110,6 +119,8 @@ async function open({
       };
     },
     {
+      key,
+      returning,
       size: season.length,
       initial: season.findIndex((x) => x.id === first),
       mode,
@@ -131,7 +142,7 @@ async function open({
     (x, y) => p.touchscreen.tap(x, y),
     (key) => p.evaluate((k) => localStorage.getItem(k), key),
   );
-  await api.seen("给妈妈瞧瞧");
+  await openPalette(api, offline);
   return api;
 }
 async function exportCard(v, name) {
@@ -157,6 +168,7 @@ async function exportCard(v, name) {
 async function friend() {
   const v = await open({
     query: "?v=abc&challenge=M06&mark=989&other=private#nothing",
+    returning: false,
   });
   const { p, tap, paint, seen, shot, data, report } = v;
   assert(!p.url().includes("challenge"));
@@ -247,6 +259,7 @@ async function daily() {
   await shot("day");
   await v.bounds();
   await tap("来调今日色");
+  await openPalette(v);
   const piece = season.find((a) => a.id === today);
   await seen(piece.parts[0].name);
   await seen("12月30日");
@@ -268,6 +281,7 @@ async function daily() {
   await tap("今日已印");
   await seen("再调一回");
   await tap("再调一回");
+  await openPalette(v);
   await seen(piece.parts[0].name);
   await tap("藤黄");
   await v.dip();
@@ -285,6 +299,7 @@ async function daily() {
   await seen("来调今日色");
   assert.notEqual((await cal()).pick.id, today);
   await tap("来调今日色");
+  await openPalette(v);
   await seen("12月31日");
   await tap("石绿");
   await v.dip();
@@ -391,12 +406,15 @@ async function shareModes() {
 }
 async function offline() {
   const v = await open({ offline: true, first: "M06" });
+  await v.seen("月蓝外衫");
   await v.paint(near);
   await v.tap("给妈妈瞧瞧");
+  await v.seen("98.9%");
   await v.tap("接着调");
   await v.tap("蛤粉");
   await v.dip();
   await v.tap("给妈妈瞧瞧");
+  await v.seen("99.4%");
   await v.tap("晒给朋友");
   await exportCard(v, "poster");
   await v.tap("复制同题链接");
