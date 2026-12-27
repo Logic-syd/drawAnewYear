@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>给家里添点年味 · 丹青工坊</title>
+  <link rel="stylesheet" href="/style.css" />
+  <body>
+    <header>
+      <div class="brand"><b>丹青</b> 丹青工坊 <span>家具分析</span></div>
+      <h1>给家里添点年味</h1>
+      <p>先从画里找出桌椅、床榻、柜架和屏风，再看哪一片颜色够大。</p>
+    </header>
+    <main>
+      <section id="controls">
+        <div class="tools">
+          <label class="picker"
+            >选原图或 ZIP<input
+              id="files"
+              type="file"
+              accept=".jpg,.jpeg,.png,.webp,.zip"
+              multiple
+          /></label>
+          <label class="picker"
+            >选文件夹<input id="folder" type="file" webkitdirectory multiple
+          /></label>
+          <label class="limit"
+            >最多细看
+            <input
+              id="limit"
+              type="number"
+              min="1"
+              max="200"
+              value="10"
+              step="1"
+            />
+            幅</label
+          >
+          <button id="start" disabled>先筛画</button>
+          <button id="measure" hidden>分析家具</button>
+        </div>
+        <p class="fine" id="budget"></p>
+        <progress id="progress" value="0" max="1" hidden></progress>
+        <div id="status" role="status">
+          请选择一批图。无需圈选家具或手动取色。
+        </div>
+        <div class="tools" id="exports" hidden>
+          <button id="html">保存图册</button
+          ><button id="json">保存分析数据</button>
+        </div>
+      </section>
+      <div id="output"></div>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
