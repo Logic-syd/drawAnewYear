@@ -17,6 +17,7 @@ import { decodeReport, summarize } from "../src/trial/records.ts";
 import { Game, mean, pigments, lab } from "../src/core.ts";
 import { trialDeck } from "../src/strokeDeck.ts";
 import { recipeOverlap, limits } from "../studio/palette.ts";
+import { openPalette } from "./festival-driver.mjs";
 
 const n = season.length,
   sheets = Math.ceil(n / 10),
@@ -49,6 +50,10 @@ for (const r of cases) {
   assert(html.includes(img), img);
   assert.equal(digest(read(join(dir, img))), r.jpg);
 }
+const tutorial = read("cloak/T00.jpg");
+const tutorialPath = "silk/T00-" + digest(tutorial).slice(0, 12) + ".jpg";
+assert(html.includes(tutorialPath), tutorialPath);
+assert(read(join(dir, tutorialPath)).equals(tutorial));
 const browser = await chromium.launch({
   executablePath: process.env.CHROME || "/usr/bin/chromium",
   args: ["--no-sandbox"],
@@ -104,6 +109,8 @@ async function start({
   });
   await p.addInitScript(
     ({ key, oldKey, legacy, initial }) => {
+      // Old in-progress games predate the tutorial flag.
+      if (!initial) localStorage.setItem(key + ".guide", "1");
       if (legacy && !localStorage.getItem(oldKey))
         localStorage.setItem(oldKey, legacy);
       if (initial && !localStorage.getItem(key))
@@ -135,10 +142,16 @@ async function start({
       };
       proto.drawImage = function (img, ...a) {
         if (img instanceof HTMLImageElement && this.canvas.isConnected) {
+          const [x, y, w, h] = a.slice(-4),
+            m = this.getTransform(),
+            at = m.transformPoint({ x, y });
           window.pictures.push({
             src: img.src.slice(0, 80),
             size: [img.naturalWidth, img.naturalHeight],
             args: a,
+            frame: [at.x, at.y, w * m.a, h * m.d].map(
+              (v) => v / devicePixelRatio,
+            ),
           });
         }
         return draw.call(this, img, ...a);
@@ -230,12 +243,14 @@ async function start({
 }
 
 async function playAll() {
+  const view = await start();
   const { p, tap, seen, words, status, shot, loads, stroke, dip, checkWidth } =
-    await start();
+    view;
   const played = [];
   for (const [i] of cases.entries()) {
     const counter = i + 1 + " / " + n;
     await seen(counter);
+    await seen("给个提示");
     const id = (await status()).id;
     const art = deck[id],
       part = art.parts[0],
@@ -253,6 +268,38 @@ async function playAll() {
           solution.taps.map((t) => pigments[t]),
         ) <= limits.neighborOverlap,
       );
+    }
+    const [opening] = await p.evaluate(() => window.pictures);
+    assert(
+      opening.src.endsWith("/" + id + "-" + solution.jpg.slice(0, 12) + ".jpg"),
+    );
+    await seen("《" + art.title + "》");
+    await checkWidth();
+    assert(!(await words())["给妈妈瞧瞧"]);
+    assert(!(await words())["画中原色"]);
+    assert(!(await words())["朱砂"]);
+    if (!i) {
+      await shot("first-painting");
+      const [x, y, w, h] = opening.frame;
+      await p.touchscreen.tap(x + 0.05 * w, y + 0.05 * h);
+      await seen("点这里");
+      assert(!(await words())["给妈妈瞧瞧"]);
+      assert(!(await status()).best[id]);
+      await tap("收起提示");
+      await openPalette(view);
+    } else {
+      // Touch the actual garment in the rendered picture. This also catches
+      // a hit box using the full image instead of the on-screen crop.
+      const [x, y, w, h] = opening.frame;
+      const [sx, sy, sw, sh] =
+        opening.args.length === 8 ? opening.args : [0, 0, ...opening.size];
+      // On these two portraits tap the opposite sleeve, well outside the
+      // sample circle. Coordinates are measured on the original paintings.
+      const [u, v] = { L12: [605, 552], L07: [259, 525] }[id] ?? [
+        part.x,
+        part.y,
+      ];
+      await p.touchscreen.tap(x + ((u - sx) * w) / sw, y + ((v - sy) * h) / sh);
     }
     await seen("“" + art.question + "”");
     await seen("待染的" + part.name.slice(2));
@@ -425,6 +472,7 @@ async function otherChecks() {
   const first = fresh ? 1 : 2;
   await v.seen(counter(first));
   await v.checkWidth();
+  await openPalette(v);
   const save = await v.status();
   if (fresh) {
     assert.deepEqual(save.saved, []);
@@ -499,18 +547,13 @@ async function otherChecks() {
   await q.seen("已藏 " + (n - pending.length));
   const visited = [];
   for (let i = 0; i < 3; i++) {
-    await q.seen("给妈妈瞧瞧");
+    await openPalette(q);
     const state = await q.status(),
       id = state.id;
     assert(pending.includes(id) && !visited.includes(id));
     visited.push(id);
     const label = i === 2 ? "看成绩单" : "下一题";
     await q.tap(label);
-    if (i < 2)
-      await q.p.waitForFunction(
-        (t) => !!window.lines["给妈妈瞧瞧"] && !window.lines[t],
-        "“" + deck[id].question + "”",
-      );
   }
   await q.seen("继续染衣");
   await q.shot("repeat");
@@ -532,7 +575,7 @@ async function otherChecks() {
       mode: width === 430 ? "offline" : "site",
       motion: "no-preference",
     });
-    await view.seen("给妈妈瞧瞧");
+    await openPalette(view);
     await view.checkWidth();
     if (width === 430) assert.equal(view.loads.length, 0);
     const card = deck[(await view.status()).id];

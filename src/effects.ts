@@ -1,13 +1,14 @@
 import { brush, type Ctx, red } from "./brush.ts";
 
 export type Cue = "select" | "stroke" | "seal" | "goldSeal";
-type Effect = { kind: "select" } | { kind: "score"; perfect: boolean };
+type Effect =
+  { kind: "select" } | { kind: "sample" } | { kind: "score"; perfect: boolean };
 const selectTime = 320,
   sealTime = 410;
 const unit = (value: number) => Math.min(1, Math.max(0, value));
 const ease = (t: number) => 1 - (1 - unit(t)) ** 3;
 
-// One frame queue for both effects. Only the selected well animates before actual contact.
+// One frame queue. Sampling reveals the reference, never paint in the dish.
 // Never schedule a game action here: animation can be skipped at any time.
 export function effects(
   repaint: (kind?: Effect["kind"]) => void,
@@ -28,8 +29,7 @@ export function effects(
     pending = false;
     const fx = active;
     if (!fx) return;
-    const duration =
-      fx.kind === "select" ? selectTime : fx.perfect ? 1100 : 760;
+    const duration = fx.kind !== "score" ? selectTime : fx.perfect ? 1100 : 760;
     const previous = elapsed;
     elapsed = Math.max(previous, Date.now() - start);
     if (elapsed >= duration) active = undefined;
@@ -47,7 +47,10 @@ export function effects(
         typeof matchMedia === "function" &&
         matchMedia("(prefers-reduced-motion: reduce)").matches
       ) {
-        cue(fx.kind === "select" ? "select" : fx.perfect ? "goldSeal" : "seal");
+        if (fx.kind !== "sample")
+          cue(
+            fx.kind === "select" ? "select" : fx.perfect ? "goldSeal" : "seal",
+          );
         return;
       }
       active = fx;
@@ -58,6 +61,9 @@ export function effects(
     },
     stop() {
       active = undefined;
+    },
+    get sampleWidth() {
+      return active?.kind === "sample" ? ease(elapsed / selectTime) : 1;
     },
     selection(c: Ctx, x: number, y: number) {
       const t = active?.kind === "select" ? unit(elapsed / selectTime) : 1;

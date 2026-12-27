@@ -97,6 +97,7 @@ export async function buildWechat({ dir, source, season, opt, licenses }) {
   add("project.config.json", json(project));
   add("minigame/game.json", json(game));
   add("minigame/game.js", js);
+  add("minigame/T00.jpg", read("cloak/T00.jpg"));
   add("minigame/LICENSE.txt", licenses);
   const manifest = {
     count: season.length,

@@ -94,8 +94,9 @@ for (const dir of ["src", "src/trial", "src/festival"]) {
     add(dir + "/" + name);
 }
 const html = read(site + "index.html");
-for (const art of season) {
-  const source = "cloak/season/" + art.id + ".jpg";
+for (const art of [...season, { id: "T00" }]) {
+  const source =
+    art.id === "T00" ? "cloak/T00.jpg" : "cloak/season/" + art.id + ".jpg";
   const content = file(source);
   const hash = createHash("sha256").update(content).digest("hex").slice(0, 12);
   const path = "silk/" + art.id + "-" + hash + ".jpg";
