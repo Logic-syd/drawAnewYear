@@ -117,8 +117,7 @@ function anchored(mask, w, h, item, at) {
   return visible;
 }
 
-// Largest centred square wholly within measured pixels. This conservative
-// thickness measurement avoids adding together many thin bars of a chair.
+// Distance to the nearest unmeasured pixel, including outside the frame.
 function interiors(mask, w, h) {
   const d = new Uint16Array(mask.length);
   for (let i = 0; i < mask.length; i++)
@@ -139,7 +138,22 @@ function interiors(mask, w, h) {
               1 + Math.min(d[i + 1], d[i + w - 1], d[i + w], d[i + w + 1]),
             );
     }
-  return d;
+  // An odd square has one centre pixel. The four central pixels of a 2k
+  // square must each support a (2k-1) square. Their union is exactly 2k
+  // across, so this also works beside exclusions and on the image boundary.
+  const sides = new Uint16Array(mask.length);
+  for (let i = 0; i < d.length; i++) {
+    if (!d[i]) continue;
+    sides[i] = 2 * d[i] - 1;
+    if (i < w || i % w === 0) continue;
+    const even = 2 * Math.min(d[i], d[i - 1], d[i - w], d[i - w - 1]);
+    if (!even) continue;
+    sides[i] = Math.max(sides[i], even);
+    sides[i - 1] = Math.max(sides[i - 1], even);
+    sides[i - w] = Math.max(sides[i - w], even);
+    sides[i - w - 1] = Math.max(sides[i - w - 1], even);
+  }
+  return { distance: d, sides };
 }
 
 export function measure(image, item) {
@@ -162,17 +176,18 @@ export function measure(image, item) {
   };
   const reject = (reason) => ({ mask, metrics, decision: "hold", reason });
   if (!area) return reject("未找到有内点支持的底色");
-  const distance = interiors(mask, w, h);
+  const { distance, sides } = interiors(mask, w, h);
   const samples = [];
-  let max = 0;
+  let max = 0,
+    diameter = 0;
   const stride = Math.max(1, Math.floor(area / 1800));
   for (let i = 0, n = 0; i < mask.length; i++)
     if (mask[i]) {
       max = Math.max(max, distance[i]);
+      diameter = Math.max(diameter, sides[i]);
       if (n++ % stride === 0) samples.push(at(i));
     }
   const target = median(samples);
-  const diameter = 2 * max - 1;
   const scale = (w, h) => Math.min(1, 160 / w, 240 / h);
   metrics.diameter = diameter * scale(view.width, view.height);
   if (full < 0.01) return reject("实色不足全画的 1%");
@@ -190,7 +205,7 @@ export function measure(image, item) {
   let best = Infinity,
     index = -1;
   for (let i = 0; i < mask.length; i++)
-    if (distance[i] >= max * 0.65 && (2 * distance[i] - 1) * factor >= 8) {
+    if (distance[i] >= max * 0.65 && sides[i] * factor >= 8) {
       const score = difference(at(i), target) + sq(3 * (1 - distance[i] / max));
       if (score < best) {
         best = score;

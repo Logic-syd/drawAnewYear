@@ -123,6 +123,52 @@ test("保留有明暗的木面，挡住的另一件异色不补面积", () => {
   assert.equal(r.metrics.area, 100 * 80);
   assert.ok(r.sample.x < 120);
 });
+test("实色方块边长含偶数，贴边、转向、缩放和遮挡都按实际厚度判定", () => {
+  for (const [size, edge] of [
+    [100, 7],
+    [100, 8],
+    [100, 9],
+    [320, 16],
+  ]) {
+    for (const vertical of [false, true]) {
+      const thickness = (1000 * edge) / size;
+      const w = vertical ? thickness : 1000;
+      const h = vertical ? 1000 : thickness;
+      const r = measure(
+        image(undefined, size, size),
+        panel({
+          box: [0, 0, 1000, 1000],
+          parts: [[0, 0, w, 0, w, h, 0, h]],
+          pins: [
+            [w / 4, h / 4],
+            [w / 2, h / 2],
+          ],
+        }),
+      );
+      const pixels = edge * Math.min(1, 160 / size);
+      assert.equal(r.metrics.diameter, pixels);
+      assert.equal(r.decision, pixels >= 8 ? "full" : "hold");
+      if (pixels >= 8) {
+        const center = vertical ? r.sample.x : r.sample.y;
+        assert.ok(Math.abs(center + 0.5 - edge / 2) <= 0.5);
+      }
+    }
+  }
+  const square = panel({
+    box: [0, 0, 1000, 1000],
+    parts: [[0, 0, 200, 0, 200, 200, 0, 200]],
+    pins: [
+      [50, 50],
+      [150, 150],
+    ],
+  });
+  const source = image(undefined, 40, 40);
+  assert.equal(measure(source, square).decision, "full");
+  square.holes = [[0, 0, 25, 0, 25, 25, 0, 25]];
+  const clipped = measure(source, square);
+  assert.equal(clipped.metrics.diameter, 7);
+  assert.equal(clipped.decision, "hold");
+});
 test("完整家具之外不放大，窄条、极小面、灰黑、无内点不能通过", () => {
   const small = panel({
     box: [0, 0, 200, 200],
