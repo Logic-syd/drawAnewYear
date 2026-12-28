@@ -1,4 +1,4 @@
-import { Game, strokeWindow, type Recipe, type Store } from "./core.ts";
+import { Game, type Recipe, type Store } from "./core.ts";
 import { BrushRound } from "./brushRound.ts";
 import type { Order } from "./mama.ts";
 
@@ -34,7 +34,6 @@ export const lesson: Order = {
 export class Tutorial extends BrushRound {
   readonly paintingFirst = true;
   readonly guiding = true;
-  private lightOnly = false;
   constructor() {
     // All scoring, marks, cancellation and reset use the ordinary brush.
     super({ read: () => "", write() {} }, [lesson]);
@@ -42,11 +41,7 @@ export class Tutorial extends BrushRound {
   override add(i: number) {
     const step = guideStep(this);
     if (i !== step.pigment || i < 0) return;
-    this.lightOnly = step.light;
     super.add(i);
-  }
-  override extendStroke(i: number, distance: number) {
-    super.extendStroke(i, this.lightOnly ? 0 : distance);
   }
   override confirm() {
     if (guideStep(this).pigment === -1) super.confirm();
@@ -92,8 +87,7 @@ export class GuideProgress {
 }
 
 // A little vermilion, lighten with shell white, then bring the red back.
-// Use cumulative pigment amounts, not a fixed sequence of taps. The first
-// six long strokes can each add two units. Never overfill a teaching step.
+// Cumulative targets: two red strokes, four white, then seven more red.
 const stages = [
   [0, 2],
   [6, 4],
@@ -104,7 +98,6 @@ export function guideStep(game: Game) {
   if (phase === -1)
     return {
       pigment: -1,
-      light: true,
       pick: "",
       action: "调好啦，给妈妈瞧瞧！",
       quote: "这件红衫，和画里那件像不像？",
@@ -112,9 +105,6 @@ export function guideStep(game: Game) {
   const [pigment, amount] = stages[phase],
     left = amount - game.counts[pigment];
   const touches = game.strokesByPigment.reduce((n, x) => n + x, 0);
-  const light = left === 1 || touches >= strokeWindow.min - 1;
-  // Show the light-tap count before the first contact of each colour.
-  // A long stroke can cover two taps, so count down by paint, not touches.
   const start = phase === 2 ? stages[0][1] : 0;
   const taps = "轻点" + "零一两三四五六七"[left] + "下";
   const action = (game.counts[pigment] === start ? "在碟里" : "再") + taps;
@@ -124,5 +114,5 @@ export function guideStep(game: Game) {
     game.counts[6] ? "看，添了白，红色就浅了。" : "先别急，试试往红里加点白。",
     "比比两边，是不是还差点红？",
   ][phase];
-  return { pigment, light, pick, action, quote };
+  return { pigment, pick, action, quote };
 }

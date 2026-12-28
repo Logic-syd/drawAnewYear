@@ -182,7 +182,7 @@ async function friend() {
   await tap("给妈妈瞧瞧");
   await seen("打成平手！这回请妈当裁判");
   await tap("接着调");
-  await tap("蛤粉");
+  await tap("墨");
   await v.dip();
   await tap("给妈妈瞧瞧");
   await seen("99.4%");
@@ -253,7 +253,7 @@ async function daily() {
   await paint(near);
   await tap("给妈妈瞧瞧");
   await tap("接着调");
-  await tap("蛤粉");
+  await tap("墨");
   await tap("今日一色");
   await seen("来调今日色");
   await shot("day");
@@ -272,9 +272,10 @@ async function daily() {
   assert.equal(marker.color, (await data()).best[today].color);
   assert.equal((await report()).activity.stamp, 1);
   await tap("回原题");
-  await seen("轻点微调，划开多添");
-  await seen("6");
+  await seen("每笔一份，长短都一样");
+  await seen("11");
   await v.dip();
+  await seen("6");
   await tap("给妈妈瞧瞧");
   await seen("99.4%");
   assert.equal((await report()).cards.M06.recovered, 1);
@@ -342,7 +343,7 @@ async function daily() {
     ),
   );
   await p.close();
-  console.log("每日一色 · 当日重试、跨日连签、打断后继续轻点微调和看板通过");
+  console.log("每日一色 · 当日重试、跨日连签、打断后补一笔墨和看板通过");
 }
 async function shareModes() {
   for (const [mode, width, height] of [
@@ -411,7 +412,7 @@ async function offline() {
   await v.tap("给妈妈瞧瞧");
   await v.seen("98.9%");
   await v.tap("接着调");
-  await v.tap("蛤粉");
+  await v.tap("墨");
   await v.dip();
   await v.tap("给妈妈瞧瞧");
   await v.seen("99.4%");

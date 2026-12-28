@@ -37,16 +37,22 @@ test("画作介绍覆盖两版及教学，保留约年、推测和待考", () =>
 function follow(swipe) {
   const g = new Tutorial();
   const dish = new Mixing(g);
-  let n = 0;
-  while (guideStep(g).pigment !== -1) {
-    assert(n < strokeWindow.max);
+  const steps = [0, 0, 6, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0];
+  const expected = Array(8).fill(0);
+  for (const [n, pigment] of steps.entries()) {
     const step = guideStep(g);
+    assert.equal(step.pigment, pigment);
+    g.confirm();
+    assert(!g.done);
     dish.selected = step.pigment;
     dish.begin({ x: 180, y: 101 });
     if (swipe(n)) dish.move({ x: 303, y: 101 });
     dish.end();
-    n++;
+    expected[pigment]++;
+    assert.deepEqual(g.counts, expected);
+    assert.deepEqual(g.strokesByPigment, expected);
   }
+  assert.equal(guideStep(g).pigment, -1);
   g.confirm();
   assert.equal(g.result.rating, 99.2);
   assert.deepEqual(g.result.counts, [9, 0, 0, 0, 0, 0, 4, 0]);
@@ -54,20 +60,20 @@ function follow(swipe) {
     g.strokesByPigment.reduce((a, b) => a + b),
     0,
   );
-  assert(n >= strokeWindow.min);
-  return { n, result: g.result };
+  return g.result;
 }
 
-test("仇英红衫 · 六笔以内无捷径，轻点、长划和混用按实得分", () => {
+test("仇英红衫 · 六笔以内无捷径，点、划和混用均为朱砂两笔、蛤粉四笔、朱砂七笔", () => {
   let best = 0;
-  for (const { hex, contacts } of mixtures(12)) {
-    if (contacts < strokeWindow.min)
-      best = Math.max(best, score(lesson.parts[0].color, hex));
-  }
-  assert.equal(best, 98.9);
-  assert.equal(follow(() => false).n, 13);
-  assert.equal(follow(() => true).n, 7);
-  for (let mode = 0; mode < 64; mode++) follow((n) => mode & (1 << n));
+  for (const { hex } of mixtures(strokeWindow.min - 1))
+    best = Math.max(best, score(lesson.parts[0].color, hex));
+  assert.equal(best, 98.1);
+  const tapped = follow(() => false);
+  for (let mode = 1; mode < 64; mode++)
+    assert.deepEqual(
+      follow((n) => mode & (1 << (n % 6))),
+      tapped,
+    );
 });
 test("引导根据实际落笔更新，滑动取消后回到前一步", () => {
   const g = new Tutorial(),
@@ -76,10 +82,20 @@ test("引导根据实际落笔更新，滑动取消后回到前一步", () => {
   m.selected = first.pigment;
   m.begin({ x: 180, y: 101 });
   m.move({ x: 305, y: 101 });
-  assert.equal(guideStep(g).pigment, 6);
+  assert.equal(guideStep(g).pigment, 0);
   m.end(true);
   assert.deepEqual(guideStep(g), first);
   assert(!g.canSubmit);
+  m.begin({ x: 180, y: 101 });
+  m.end();
+  const second = guideStep(g);
+  m.begin({ x: 180, y: 101 });
+  m.move({ x: 305, y: 101 });
+  assert.equal(guideStep(g).pigment, 6);
+  m.end(true);
+  assert.deepEqual(guideStep(g), second);
+  assert.equal(g.counts[0], 1);
+  assert.equal(g.strokesByPigment[0], 1);
 });
 test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可继续", () => {
   let raw = "";
@@ -89,7 +105,7 @@ test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可�
   assert(guide.first);
   guide.finish();
   assert(!new GuideProgress(store).first);
-  const { result } = follow((i) => i % 2 === 0);
+  const result = follow((i) => i % 2 === 0);
   guide.finish(result);
   secondTab.finish();
   assert.deepEqual(secondTab.card, result);

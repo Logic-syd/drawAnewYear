@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { unzipSync, strFromU8 } from "fflate";
 import { pigments, score, mix } from "../../../src/core.ts";
 import { SeasonRound } from "../../../src/seasonRound.ts";
+import { replay as replayLegacy } from "../../../studio/strokeCheck.mjs";
 import { compareColors } from "../../../studio/screening/spacing.mjs";
 const read = (file) => readFileSync(new URL(file, import.meta.url));
 const json = (file) => JSON.parse(read(file));
@@ -168,6 +169,8 @@ for (const x of rows) {
     x.score,
   );
   assert.equal(score(x.card.parts[0].color, mix(x.shortest)), x.tapScore);
+  // The archived studio proof used longer strokes to combine two doses.
+  assert.equal(replayLegacy(x.card.parts[0], x.gestures).rating, x.tapScore);
   if (x.status === "备选") assert(main.some((o) => o.number === x.swap));
 }
 const dye = (x) => ({
@@ -212,12 +215,11 @@ function checkGame(source, swipes) {
   for (const _ of cards) {
     const row = keys.get(game.art.id);
     assert(!game.finished && !game.canAdvance && !game.hasSaved(row.card.id));
-    for (const [color, long] of swipes
-      ? row.gestures
-      : row.shortest.map((c) => [c, false])) {
+    for (const color of row.shortest) {
       game.add(color);
-      if (long) game.extendStroke(color, 140);
+      if (swipes) game.extendStroke(color, 320);
     }
+    assert.deepEqual(game.counts, game.strokesByPigment);
     game.confirm();
     assert.equal(game.result.rating, row.tapScore);
     game.collect();

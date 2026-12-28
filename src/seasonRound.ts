@@ -1,5 +1,4 @@
-// The gallery, ten-question edition and offline Studio all use the same
-// Game. Only the longer playtest needs a colour-aware queue and an archive.
+// The seasonal decks also need a colour-aware queue and an archive.
 import { Game, type Recipe, type Store } from "./core.ts";
 import { BrushRound } from "./brushRound.ts";
 import type { Order } from "./mama.ts";
@@ -12,7 +11,6 @@ export type PlaySession = Game & {
   archive?: Archive[];
   readonly nextId?: string;
   readonly canResume?: boolean;
-  readonly fineBrush?: boolean;
   readonly previousVerdict?: Recipe;
   resumeMix?(): boolean;
   readonly challenge?: Challenge;

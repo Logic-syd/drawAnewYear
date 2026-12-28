@@ -166,7 +166,8 @@ try {
   {
     await tap("朱砂");
     await fillDish(30);
-    await tap("赭石");
+    // Use a contrasting pigment so even one dose changes the rounded RGB.
+    await tap("石青");
     const readDish = () =>
       page.evaluate(
         ([x, y]) =>
@@ -187,9 +188,9 @@ try {
     assert(firstPass[1] < red[1] + 10);
     for (let j = 0; j < 4; j++) await stroke();
     await page.waitForTimeout(650);
-    const ochre = await readDish();
-    console.log("妆匣", red, ochre);
-    assert(ochre[1] > red[1] + 10);
+    const afterFive = await readDish();
+    console.log("妆匣", red, afterFive);
+    assert(afterFive[1] > red[1] + 10);
     await tap("落款");
     const sample = (await labels()).find((l) => l.s === "我的颜色");
     const scored = await page.evaluate(
@@ -202,7 +203,7 @@ try {
         ),
       sample,
     );
-    assert.deepEqual(scored, ochre);
+    assert.deepEqual(scored, afterFive);
   }
   await tap("换主题");
   await pickTheme(wardrobe, "骑装");

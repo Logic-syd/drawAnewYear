@@ -9,7 +9,15 @@ export const key = progressKey,
   logKey = notesKey,
   dayKey = calendarKey;
 export const ids = new Set(season.map((a) => a.id));
-export const near = [0, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6, 6, 6, 7, 7];
+// M06 scores 98.9% here. One more stroke of ink reaches 99.4%.
+export const near = [
+  0,
+  ...Array(5).fill(3),
+  ...Array(5).fill(7),
+  ...Array(11).fill(6),
+  ...Array(5).fill(4),
+];
+export const recoveredCounts = [1, 0, 0, 5, 5, 0, 11, 6];
 export const fixedDay = new Date(2026, 11, 30, 11, 42).getTime();
 
 export function checkPainting(lines, garment) {
