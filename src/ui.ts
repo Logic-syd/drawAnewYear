@@ -1249,23 +1249,46 @@ export function player(
     render(open ? null : g.fills);
     if (open) {
       const { w, h } = g.art;
-      const s = Math.min((width - 30) / w, (height - 84) / h);
+      const credit = cloak ? paintingCredit(g.art.id) : undefined;
+      const lines: string[] = [];
+      const available = width - 30;
+      if (credit) {
+        c.font = '14px "Noto Serif CJK SC",serif';
+        if (credit.collection && c.measureText(credit.full).width > available)
+          lines.push(credit.byline, credit.collection);
+        else lines.push(credit.full);
+      }
+      const pictureHeight = height - 54 - 22 * lines.length;
+      const s = Math.min(available / w, (pictureHeight - 30) / h);
       c.drawImage(
         cloak ? img : layer.canvas,
         (width - w * s) / 2,
-        (height - 54 - h * s) / 2,
+        (pictureHeight - h * s) / 2,
         w * s,
         h * s,
       );
       const imageLabel = "《" + g.art.title + "》原图　点按返回";
+      const titleY = pictureHeight + 20;
       text(
         imageLabel,
         width / 2,
-        height - 34,
+        titleY,
         Math.min(15, (width - 22) / imageLabel.length),
         milk,
         true,
         true,
+      );
+      lines.forEach((line, i) =>
+        text(
+          line,
+          width / 2,
+          titleY + 22 * (i + 1),
+          14,
+          "#ffe19b",
+          false,
+          true,
+          available,
+        ),
       );
       hit(0, 0, width, height, () => (open = false));
       return;
