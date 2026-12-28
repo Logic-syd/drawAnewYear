@@ -12,16 +12,27 @@ export const ids = new Set(season.map((a) => a.id));
 export const near = [0, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6, 6, 6, 7, 7];
 export const fixedDay = new Date(2026, 11, 30, 11, 42).getTime();
 
+export function checkPainting(lines, garment) {
+  assert(lines["点击调色"]);
+  if (garment) assert(lines[garment], garment);
+  for (const t of [
+    "朱砂",
+    "画中原色",
+    "目标色",
+    "给妈妈瞧瞧",
+    "给个提示",
+    "收起提示",
+  ])
+    assert(!lines[t], "看画时不应显示 " + t);
+  assert(!Object.keys(lines).some((t) => /圈出来|点画取色|点一下/.test(t)));
+}
+
 // Use only controls visible to a player, including the shortcut from a
 // fresh install to the first regular painting when storage is unavailable.
 export async function openPalette({ p, seen, tap }, skipLesson = false) {
   if (skipLesson) await tap("跳过教学");
-  await seen("给个提示");
-  const labels = await p.evaluate(() => Object.keys(window.lines));
-  for (const t of ["朱砂", "画中原色", "目标色", "给妈妈瞧瞧", "点击调色"])
-    assert(!labels.includes(t), "找色前不应显示 " + t);
-  await tap("给个提示");
   await seen("点击调色");
+  checkPainting(await p.evaluate(() => window.lines));
   await tap("点击调色");
   await seen("先选一种颜料");
   await seen("给妈妈瞧瞧");
