@@ -12,7 +12,7 @@ const qianlong: Credit = ["清乾隆 · 苏州版画 · 作者不详", met];
 const lateQing: Credit = ["清末 · 作者不详", met];
 const nineteenth: Credit = ["清 · 19世纪 · 作者不详", met];
 const album: Credit = ["19世纪晚期 · 作者不详", met];
-const zhou: Credit = ["清 · 约1890年 · Zhou Pei Qun", wellcome];
+const zhou: Credit = ["清 · 约1890年 · 款署周培春", wellcome];
 const woodblock: Credit = ["清乾隆 · 木版画 · 作者不详", cleveland];
 
 const entries: Record<string, Credit> = {
