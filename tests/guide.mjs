@@ -86,7 +86,9 @@ async function play(width, height, swipe) {
   assert(!before.best.T00);
   await snap("art");
   await tap("点击调色");
-  await seen("先蘸点朱砂");
+  const first = "先蘸朱砂，在碟里轻点两下";
+  const white = "换蛤粉，在碟里轻点四下";
+  await seen(first);
   await seen("目标色");
   await seen("先选一种颜料");
   assert.deepEqual(await data(), before);
@@ -95,6 +97,11 @@ async function play(width, height, swipe) {
   await dip();
   assert((await words())["先选一种颜料"]);
   await tap("朱砂");
+  await seen("在碟里轻点两下");
+  await seen("轻点少添，长划多添");
+  const selected = await words();
+  assert(selected["轻点少添，长划多添"].y < selected["在碟里轻点两下"].y);
+  assert(!selected["1"]);
   await snap("selected");
   const { x, y, k } = await layout();
   const drag = async () => {
@@ -105,16 +112,21 @@ async function play(width, height, swipe) {
   };
   const mark = swipe ? drag : dip;
   await mark();
+  await seen(swipe ? white : "再轻点一下");
+  assert(!(await words())["轻点少添，长划多添"]);
   await tap("给妈妈瞧瞧");
   assert.deepEqual(await data(), before);
   await tap("重调");
   await seen("先选一种颜料");
-  for (const [color, n] of [
-    ["朱砂", swipe ? 1 : 2],
-    ["蛤粉", swipe ? 2 : 4],
-    ["朱砂", swipe ? 4 : 7],
+  assert(!(await words())["1"]);
+  for (const [color, n, pick, action] of [
+    ["朱砂", swipe ? 1 : 2, first, "在碟里轻点两下"],
+    ["蛤粉", swipe ? 2 : 4, white, "在碟里轻点四下"],
+    ["朱砂", swipe ? 4 : 7, "再蘸朱砂，在碟里轻点七下", "在碟里轻点七下"],
   ]) {
+    await seen(pick);
     await tap(color);
+    await seen(action);
     for (let i = 0; i < n; i++) await mark();
     await snap(color + n);
   }
@@ -147,6 +159,7 @@ async function play(width, height, swipe) {
     "T00",
   );
   await tap("石青");
+  await seen("点这里，或来回涂");
   await dip();
   await tap("丹青谱");
   await seen("汉宫春晓 · 99.2%");
