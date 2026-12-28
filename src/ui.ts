@@ -512,8 +512,22 @@ export function player(
       const label = ready || i === step.pigment ? step.action : step.pick;
       box(14, 165, 322, 22, 11, "#f8e6bf");
       text(label, 175, 176, 15, red, true, true);
-      if (!ready && i === step.pigment)
+      if (!ready && i === step.pigment) {
         oval(241, 101, 107, 62, "", "#d29a33", 2.4);
+        // Cover the shared empty dish's swipe arrows only during the lesson.
+        if (!g.mixed) {
+          oval(241, 101, 92, 48, "#fffdf5");
+          at(241, 89, 1, () =>
+            path(
+              "M-6 12 L-13 3 Q-14 0 -11 0 L-5 4 L-5 -11 C-5 -15 0 -15 0 -11 L0 -3 Q3 -6 5 -2 Q9 -4 10 0 Q15 -1 14 5 L12 12 Q11 15 8 15 L-1 15 Q-4 15 -6 12Z",
+              "#eff5ec",
+              ink,
+              1.8,
+            ),
+          );
+          text("轻点少添，长划多添", 241, 119, 15, ink, true, true);
+        }
+      }
       return;
     }
     if (g.resumeMix) {

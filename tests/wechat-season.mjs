@@ -599,11 +599,25 @@ async function tutorial() {
   await v.bounds();
   await shot("guide-first");
   await tap("点击调色");
-  await v.paint([
-    ...Array(2).fill(0),
-    ...Array(4).fill(6),
-    ...Array(7).fill(0),
-  ]);
+  await seen("先蘸朱砂，在碟里轻点两下");
+  await tap("朱砂");
+  await seen("在碟里轻点两下");
+  await seen("轻点少添，长划多添");
+  const selected = await v.words();
+  assert(!selected["1"]);
+  await v.bounds();
+  await v.dip();
+  await seen("再轻点一下");
+  assert(!(await v.words())["轻点少添，长划多添"]);
+  await v.dip();
+  await seen("换蛤粉，在碟里轻点四下");
+  await tap("蛤粉");
+  await seen("在碟里轻点四下");
+  for (let i = 0; i < 4; i++) await v.dip();
+  await seen("再蘸朱砂，在碟里轻点七下");
+  await tap("朱砂");
+  await seen("在碟里轻点七下");
+  for (let i = 0; i < 7; i++) await v.dip();
   await tap("给妈妈瞧瞧");
   await seen("99.2%");
   // The WeChat menu always invites friends to the parked regular question.
