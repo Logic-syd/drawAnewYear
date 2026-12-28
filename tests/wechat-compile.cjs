@@ -34,8 +34,15 @@ async function compile() {
   ]);
   let main = bytes.reduce((n, [, size]) => n + size, 0);
   assert(main < 20 * 1024 * 1024);
+  // T00 is a main-package tutorial, separate from the scored questions.
+  const tutorial = "T00.jpg";
+  assert(files[tutorial], "主包缺少教学图");
+  assert(
+    read("minigame/" + tutorial).equals(Buffer.from(files[tutorial])),
+    tutorial,
+  );
   assert.equal(
-    bytes.filter(([p]) => p.endsWith(".jpg")).length,
+    bytes.filter(([p]) => p.endsWith(".jpg") && p !== tutorial).length,
     manifest.count,
   );
   const checked = new Set();
