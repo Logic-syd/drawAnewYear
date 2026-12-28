@@ -1,10 +1,4 @@
-import {
-  Game,
-  pigments,
-  strokeWindow,
-  type Recipe,
-  type Store,
-} from "./core.ts";
+import { Game, strokeWindow, type Recipe, type Store } from "./core.ts";
 import { BrushRound } from "./brushRound.ts";
 import type { Order } from "./mama.ts";
 
@@ -119,14 +113,12 @@ export function guideStep(game: Game) {
     left = amount - game.counts[pigment];
   const touches = game.strokesByPigment.reduce((n, x) => n + x, 0);
   const light = left === 1 || touches >= strokeWindow.min - 1;
-  const pick = ["先蘸点朱砂", "换蛤粉，添点白", "再蘸点朱砂"][phase];
-  const action = !touches
-    ? "蘸好啦！在白碟里涂一笔"
-    : light
-      ? left === 1
-        ? "在碟里轻轻点一笔"
-        : "在碟里轻点" + left + "下"
-      : "在碟里涂" + pigments[pigment] + "，长划添得多";
+  // Show the light-tap count before the first contact of each colour.
+  // A long stroke can cover two taps, so count down by paint, not touches.
+  const start = phase === 2 ? stages[0][1] : 0;
+  const taps = "轻点" + "零一两三四五六七"[left] + "下";
+  const action = (game.counts[pigment] === start ? "在碟里" : "再") + taps;
+  const pick = ["先蘸朱砂", "换蛤粉", "再蘸朱砂"][phase] + "，" + action;
   const quote = [
     touches ? "瞧，衣裳跟着变色了！" : "就是这抹红！咱们也调一碟。",
     game.counts[6] ? "看，添了白，红色就浅了。" : "先别急，试试往红里加点白。",
