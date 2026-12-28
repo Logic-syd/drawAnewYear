@@ -18,11 +18,11 @@ export async function openPalette({ p, seen, tap }, skipLesson = false) {
   if (skipLesson) await tap("跳过教学");
   await seen("给个提示");
   const labels = await p.evaluate(() => Object.keys(window.lines));
-  for (const t of ["朱砂", "画中原色", "目标色", "给妈妈瞧瞧", "点这里"])
+  for (const t of ["朱砂", "画中原色", "目标色", "给妈妈瞧瞧", "点击调色"])
     assert(!labels.includes(t), "找色前不应显示 " + t);
   await tap("给个提示");
-  await seen("点这里");
-  await tap("点这里");
+  await seen("点击调色");
+  await tap("点击调色");
   await seen("先选一种颜料");
   await seen("给妈妈瞧瞧");
 }

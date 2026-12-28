@@ -1,6 +1,7 @@
 import { brush, type Ctx, ink, milk, red } from "./brush.ts";
 import type { Order } from "./mama.ts";
 import { onGarment } from "./garmentZones.ts";
+import { paintingCredit } from "./paintingCredits.ts";
 
 type Hit = (
   x: number,
@@ -54,7 +55,8 @@ export function paintingFirst(
     y = 63 * k;
   const bottom = height - 12 * k,
     panel = bottom - 125 * k;
-  const top = y + 42 * k,
+  const credit = paintingCredit(art.id);
+  const top = y + (credit ? 65 : 42) * k,
     end = panel - 24 * k;
   const title = art.title;
   const mid = width / 2;
@@ -76,17 +78,29 @@ export function paintingFirst(
     left = mid - iw / 2,
     t = (top + end - ih) / 2;
   const space = (t - top) / k;
-  const detail = guided && space >= 43;
-  const titleY = y + (23 + (detail ? 0.3 : 0.5) * space) * k;
+  const separate = space >= 28 ? credit?.collection : undefined;
+  const detail = guided && separate;
+  const titleY = y + (22 + 0.5 * space) * k;
   const titleSize = Math.min(
     (detail ? 23 : 18) * k,
     (w - 54 * k) / (title.length + 2),
   );
   text("《" + title + "》", mid, titleY, titleSize, milk, true, true);
-  if (detail) {
-    text("明 · 仇英", mid, titleY + 29 * k, 14 * k, gold, true, true);
+  if (credit) {
+    const line = separate ? credit.byline : credit.full;
     text(
-      "台北故宫博物院藏 · 局部",
+      line,
+      mid,
+      titleY + (detail ? 29 : 23) * k,
+      Math.min(14 * k, (w - 30 * k) / line.length),
+      gold,
+      false,
+      true,
+    );
+  }
+  if (separate) {
+    text(
+      separate,
       mid,
       t + ih + ((space + 15) * k) / 2,
       14 * k,
@@ -94,6 +108,8 @@ export function paintingFirst(
       false,
       true,
     );
+  }
+  if (detail) {
     for (const dir of [-1, 1])
       at(mid + dir * 94 * k, titleY, k, () => {
         c.scale(dir, 1);
@@ -139,16 +155,16 @@ export function paintingFirst(
     oval(px, py, 14 * k, 14 * k, "", "#fffceb", 2.5 * k);
     oval(px, py, 20 * k, 20 * k, "", gold, 1.2 * k);
     const dir = px > mid ? -1 : 1;
-    const cx = px + dir * 62 * k;
+    const cx = px + dir * 68 * k;
     at(cx, py, k, () => {
-      box(-35, -16, 70, 32, 16, red, "#ffe6a5", 1.3);
+      box(-40, -16, 80, 32, 16, red, "#ffe6a5", 1.3);
       at(0, 0, 1, () => {
         c.scale(dir, 1);
-        path("M-30 -6 L-41 0 L-30 6", red);
+        path("M-35 -6 L-46 0 L-35 6", red);
       });
-      text("点这里", 0, 0, 15, milk, true, true);
+      text("点击调色", 0, 0, 15, milk, true, true);
     });
-    hit(cx - 37 * k, py - 22 * k, 74 * k, 44 * k, actions.found);
+    hit(cx - 42 * k, py - 22 * k, 84 * k, 44 * k, actions.found);
   }
   hit(left, t, iw, ih, (u, v) => {
     const ax = sx + (u - left) / scale,
@@ -163,12 +179,8 @@ export function paintingFirst(
       looking.missed = true;
     }
   });
-  const line = art.question;
-  const main = looking.missed
-    ? "再瞧瞧，点白圈里的" + p.name.slice(2)
-    : guided
-      ? "点一下画师对面的红衣裳"
-      : "点一下画里的" + p.name;
+  const line = looking.missed ? "别急，妈给你圈出来啦！" : art.question;
+  const main = hint ? p.name : p.name + " · 点画取色";
   box(x, panel, w, bottom - panel, 10 * k, paper, gold, 1.5 * k);
   box(
     x + 5 * k,
