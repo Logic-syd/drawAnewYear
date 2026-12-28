@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, mkdirSync } from "node:fs";
 import { chromium } from "playwright-core";
-import { drive } from "./festival-driver.mjs";
+import { checkPainting, drive } from "./festival-driver.mjs";
 import { rootDir, progressKey, season } from "./season-deck.mjs";
 const browser = await chromium.launch({
   executablePath: process.env.CHROME || "/usr/bin/chromium",
@@ -81,15 +81,15 @@ async function play(width, height, swipe) {
   await seen(
     width === 390 ? "明 · 仇英" : "明 · 仇英 · 台北故宫博物院藏 · 局部",
   );
-  assert(!Object.keys(await words()).some((line) => line.includes("点一下")));
+  checkPainting(await words(), "朱红外衫");
   const before = await data();
   assert(!before.best.T00);
-  assert(!(await words())["画中原色"]);
-  assert(!(await words())["目标色"]);
   await snap("art");
   await tap("点击调色");
   await seen("先蘸点朱砂");
   await seen("目标色");
+  await seen("先选一种颜料");
+  assert.deepEqual(await data(), before);
   await snap("pick");
   await tap("石青");
   await dip();
@@ -129,18 +129,17 @@ async function play(width, height, swipe) {
   await seen("已收入丹青谱");
   assert.deepEqual(await data(), before);
   await tap("开始第一题");
-  await seen("给个提示");
-  assert(!(await words())["点击调色"]);
-  assert(!(await words())["给妈妈瞧瞧"]);
+  await seen("点击调色");
+  const garment = (id) => season.find((art) => art.id === id).parts[0].name;
+  checkPainting(await words(), garment(before.id));
   assert.equal((await data()).id, before.id);
   await snap("second");
   const [, , , , l, t] = await p.evaluate(() => window.painting);
   await press(l + 1, t + 1);
-  await seen("点击调色");
-  await seen("“别急，妈给你圈出来啦！”");
-  await snap("hint");
-  await tap("点击调色");
+  await seen("先选一种颜料");
   await seen("给妈妈瞧瞧");
+  assert(!(await words())["1"]);
+  assert.deepEqual(await data(), before);
   assert(!(await words())["跳过教学"]);
 
   assert.equal(
@@ -160,12 +159,14 @@ async function play(width, height, swipe) {
   await tap("下一题");
   assert((await words())["给妈妈瞧瞧"]);
   await p.reload();
-  await seen("给个提示");
+  await seen("点击调色");
+  // Reload draws a new opener from the uncollected paintings.
+  checkPainting(await words(), garment((await data()).id));
   assert((await words())["1 / " + season.length]);
   await tap("丹青谱");
   await seen("汉宫春晓 · 99.2%");
   await p.close();
-  console.log(width, height, "新手引导、收藏、下一题、点偏提示和重启通过");
+  console.log(width, height, "新手引导、收藏、下一题、点画调色和重启通过");
 }
 try {
   await play(390, 844, false);
