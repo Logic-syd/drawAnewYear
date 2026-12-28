@@ -77,14 +77,18 @@ async function play(width, height, swipe) {
     });
   };
   await p.goto(base);
-  await seen("点这里");
+  await seen("点击调色");
+  await seen(
+    width === 390 ? "明 · 仇英" : "明 · 仇英 · 台北故宫博物院藏 · 局部",
+  );
+  assert(!Object.keys(await words()).some((line) => line.includes("点一下")));
   const before = await data();
   assert(!before.best.T00);
   assert(!(await words())["画中原色"]);
   assert(!(await words())["目标色"]);
   await snap("art");
-  await tap("点这里");
-  await seen("先点朱砂，蘸一笔红");
+  await tap("点击调色");
+  await seen("先蘸点朱砂");
   await seen("目标色");
   await snap("pick");
   await tap("石青");
@@ -117,6 +121,7 @@ async function play(width, height, swipe) {
   await tap("给妈妈瞧瞧");
   await seen("完全契合");
   await seen("99.2%");
+  await seen("明 · 仇英 · 台北故宫博物院藏 · 局部");
   if (swipe) await p.waitForTimeout(1200);
   await snap("scored");
   assert.equal((await data()).saved.length, 0);
@@ -125,15 +130,16 @@ async function play(width, height, swipe) {
   assert.deepEqual(await data(), before);
   await tap("开始第一题");
   await seen("给个提示");
-  assert(!(await words())["点这里"]);
+  assert(!(await words())["点击调色"]);
   assert(!(await words())["给妈妈瞧瞧"]);
   assert.equal((await data()).id, before.id);
   await snap("second");
   const [, , , , l, t] = await p.evaluate(() => window.painting);
   await press(l + 1, t + 1);
-  await seen("点这里");
+  await seen("点击调色");
+  await seen("“别急，妈给你圈出来啦！”");
   await snap("hint");
-  await tap("点这里");
+  await tap("点击调色");
   await seen("给妈妈瞧瞧");
   assert(!(await words())["跳过教学"]);
 
@@ -147,7 +153,7 @@ async function play(width, height, swipe) {
   await seen("汉宫春晓 · 99.2%");
   await snap("book");
   await tap("调色教学  ›");
-  await seen("点这里");
+  await seen("点击调色");
   await tap("跳过教学");
   await seen("给妈妈瞧瞧");
   assert((await words())["1"]);

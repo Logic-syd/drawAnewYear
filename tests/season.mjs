@@ -5,6 +5,7 @@ import { readFileSync as read, mkdirSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
+import { paintingCredit } from "../src/paintingCredits.ts";
 import {
   season,
   rootDir,
@@ -136,6 +137,7 @@ async function start({
             x: pos.x / devicePixelRatio,
             y: pos.y / devicePixelRatio,
             w: (this.measureText(t).width * m.a) / devicePixelRatio,
+            font: this.font,
           };
         }
         return paint.call(this, t, x, y, ...a);
@@ -274,6 +276,18 @@ async function playAll() {
       opening.src.endsWith("/" + id + "-" + solution.jpg.slice(0, 12) + ".jpg"),
     );
     await seen("《" + art.title + "》");
+    const { byline, collection, full: source } = paintingCredit(id);
+    const openingText = await words();
+    assert(
+      openingText[source] || (openingText[byline] && openingText[collection]),
+      id,
+    );
+    if (source.includes("Zhou Pei Qun")) {
+      const label = openingText[source] ?? openingText[byline];
+      assert(label.font.includes("14px"), label.font);
+    }
+    assert(openingText[part.name + " · 点画取色"]);
+    assert(!Object.keys(openingText).some((text) => text.includes("点一下")));
     await checkWidth();
     assert(!(await words())["给妈妈瞧瞧"]);
     assert(!(await words())["画中原色"]);
@@ -282,7 +296,7 @@ async function playAll() {
       await shot("first-painting");
       const [x, y, w, h] = opening.frame;
       await p.touchscreen.tap(x + 0.05 * w, y + 0.05 * h);
-      await seen("点这里");
+      await seen("点击调色");
       assert(!(await words())["给妈妈瞧瞧"]);
       assert(!(await status()).best[id]);
       await tap("收起提示");
@@ -346,7 +360,8 @@ async function playAll() {
     await seen("我的" + part.name.slice(2));
     await tap("给妈妈瞧瞧");
     await seen("完全契合");
-    await seen(art.credit);
+    await seen("《" + art.title + "》");
+    await seen(source);
     await seen(solution.score.toFixed(1) + "%");
     await seen(art.success);
     for (const line of art.note.split("\n")) await seen(line);
@@ -382,7 +397,7 @@ async function playAll() {
   }
   const last = played.at(-1);
   await tap(deck[last].parts[0].name);
-  await seen(deck[last].credit);
+  await seen(paintingCredit(last).full);
   await tap("看成绩单");
   await seen(sheets + " / " + sheets);
   await tap("上一页");

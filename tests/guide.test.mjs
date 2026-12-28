@@ -6,8 +6,30 @@ import { score, strokeWindow } from "../src/core.ts";
 import { mixtures } from "../studio/strokeCheck.mjs";
 import { onGarment } from "../src/garmentZones.ts";
 import { framing } from "../src/observation.ts";
+import { paintingCredit } from "../src/paintingCredits.ts";
 import { friends } from "../cloak/friends50.mjs";
 import { season } from "../cloak/season.mjs";
+
+test("画作介绍覆盖两版及教学，保留约年、推测和待考", () => {
+  for (const art of [lesson, ...friends, ...season]) {
+    const source = paintingCredit(art.id);
+    assert(source?.byline && source.full.includes(source.byline), art.id);
+    if (source.collection) assert(source.full.includes(source.collection));
+  }
+  assert.equal(
+    paintingCredit("T00").full,
+    "明 · 仇英 · 台北故宫博物院藏 · 局部",
+  );
+  assert.equal(
+    paintingCredit("N04").full,
+    "清 · 1890年 · 吴嘉猷 · 上海博物馆藏",
+  );
+  assert.match(paintingCredit("R70").full, /约1890年.*Zhou Pei Qun/);
+  assert.match(paintingCredit("R72").full, /或为郎世宁、金廷标合绘/);
+  assert.doesNotMatch(paintingCredit("R73").full, /清/);
+  assert.match(paintingCredit("L01").full, /待考/);
+  assert.equal(paintingCredit("mirror"), undefined);
+});
 
 function follow(swipe) {
   const g = new Tutorial();
