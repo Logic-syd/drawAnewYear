@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { unzipSync } from "fflate";
 import assert from "node:assert/strict";
+import { paintingCredit } from "../src/paintingCredits.ts";
 import { season } from "../cloak/season.mjs";
 import { pigments } from "../src/core.ts";
 import {
@@ -515,6 +516,7 @@ async function all() {
     await seen("完全契合");
     await seen(score.toFixed(1) + "%");
     await seen(a.success);
+    await seen(paintingCredit(id).full);
     await v.bounds();
     assert.equal((await data()).best[id].rating, score);
     assert.equal((await data()).saved.length, i);
@@ -586,7 +588,7 @@ async function tutorial() {
   assert.equal(before.id, "M06");
   await v.bounds();
   await shot("guide-first");
-  await tap("点这里");
+  await tap("点击调色");
   await v.paint([
     ...Array(2).fill(0),
     ...Array(4).fill(6),

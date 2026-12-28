@@ -32,7 +32,7 @@ export const lesson: Order = {
   measuredOpening: true,
   piece: "vine",
   separateFrom: [],
-  question: "画师忙着画像，咱们借一抹红！",
+  question: "画师对面那件红衫，妈穿着也喜庆吧？",
   success: "这手艺，妈可要穿出去显摆了！",
   miss: "再瞧一眼，妈要画里那抹红。",
 };
@@ -112,30 +112,25 @@ export function guideStep(game: Game) {
       pigment: -1,
       light: true,
       pick: "",
-      action: "调好啦，点「给妈妈瞧瞧」",
+      action: "调好啦，给妈妈瞧瞧！",
       quote: "这件红衫，和画里那件像不像？",
     };
   const [pigment, amount] = stages[phase],
     left = amount - game.counts[pigment];
   const touches = game.strokesByPigment.reduce((n, x) => n + x, 0);
   const light = left === 1 || touches >= strokeWindow.min - 1;
-  const pick = [
-    "先点朱砂，蘸一笔红",
-    "换蛤粉，给红色添点白",
-    "再蘸朱砂，把红色调回来",
-  ][phase];
+  const pick = ["先蘸点朱砂", "换蛤粉，添点白", "再蘸点朱砂"][phase];
   const action = !touches
     ? "蘸好啦！在白碟里涂一笔"
     : light
-      ? "在碟里轻点" +
-        (left === 1 ? "一下" : left + "下") +
-        "，添点" +
-        pigments[pigment]
+      ? left === 1
+        ? "在碟里轻轻点一笔"
+        : "在碟里轻点" + left + "下"
       : "在碟里涂" + pigments[pigment] + "，长划添得多";
   const quote = [
-    touches ? "瞧，衣裳跟着变色了！" : "找对啦！照着画中原色调一碟。",
+    touches ? "瞧，衣裳跟着变色了！" : "就是这抹红！咱们也调一碟。",
     game.counts[6] ? "看，添了白，红色就浅了。" : "先别急，试试往红里加点白。",
-    "比比两边，轻点一下，添一点红。",
+    "比比两边，是不是还差点红？",
   ][phase];
   return { pigment, light, pick, action, quote };
 }

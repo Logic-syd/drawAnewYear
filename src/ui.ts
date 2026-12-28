@@ -2,6 +2,7 @@ import { displayOrder, drawPiece, verdict } from "./cloak.ts";
 import { effects, type Cue } from "./effects.ts";
 import { GuideProgress, Tutorial, guideStep, lesson } from "./guide.ts";
 import { paintingFirst, type Looking } from "./observation.ts";
+import { paintingCredit } from "./paintingCredits.ts";
 import { Mixing } from "./mixing.ts";
 import {
   colors,
@@ -729,21 +730,24 @@ export function player(
         ? verdict(rating, attempt, scene as Order, g.index)
         : undefined;
       const line = reply?.line ?? feedback(rating, g.part.color, color);
+      const credit = cloak ? paintingCredit(scene.id) : undefined;
+      const title = credit ? "《" + scene.title + "》" : scene.credit;
       text(
-        scene.credit,
+        title,
         175,
-        53,
-        Math.min(15, 332 / scene.credit.length),
+        credit ? 47 : 53,
+        Math.min(15, 332 / title.length),
         soft,
         true,
         true,
       );
+      if (credit) text(credit.full, 175, 68, 13, soft, false, true, 332);
       const lines = scene.note.split("\n");
       lines.forEach((s, i) =>
         text(
           s,
           175,
-          79 + i * 22,
+          (credit ? 90 : 79) + i * 22,
           Math.min(14, 330 / s.length),
           ink,
           false,
