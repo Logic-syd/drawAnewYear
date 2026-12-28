@@ -1,7 +1,7 @@
 import { displayOrder, drawPiece, verdict } from "./cloak.ts";
 import { effects, type Cue } from "./effects.ts";
 import { GuideProgress, Tutorial, guideStep, lesson } from "./guide.ts";
-import { paintingFirst, type Looking } from "./observation.ts";
+import { paintingFirst } from "./observation.ts";
 import { paintingCredit } from "./paintingCredits.ts";
 import { Mixing } from "./mixing.ts";
 import {
@@ -55,15 +55,12 @@ export function player(
   const makeMixer = () => new Mixing(g, () => onCue?.("stroke"));
   let mixing = makeMixer();
   // Only the two seasonal editions use the painting-first flow.
-  const firstLook = (): Looking | undefined =>
-    g.paintingFirst && !g.done && !g.finished
-      ? { hint: !!g.guiding, missed: false }
-      : undefined;
+  const firstLook = () => !!g.paintingFirst && !g.done && !g.finished;
   let looking = firstLook();
   let held:
     | {
         mixing: Mixing;
-        looking?: Looking;
+        looking: boolean;
         img: CanvasImageSource;
         attempt: number;
         resumeStats?: () => void;
@@ -1234,15 +1231,14 @@ export function player(
         g.art as Order,
         width,
         height,
-        looking,
         !!g.guiding,
         caption,
         hit,
         {
           banner,
           album: g.guiding ? skipGuide : () => (book = 0),
-          found: () => {
-            looking = undefined;
+          mix: () => {
+            looking = false;
             motion.play({ kind: "sample" });
           },
           back: g.held ? leave : undefined,
@@ -1420,7 +1416,7 @@ export function player(
         draw();
       }
       const wasOpen =
-        !!looking ||
+        looking ||
         choosing ||
         open ||
         book >= 0 ||

@@ -1,6 +1,5 @@
 import { brush, type Ctx, ink, milk, red } from "./brush.ts";
 import type { Order } from "./mama.ts";
-import { onGarment } from "./garmentZones.ts";
 import { paintingCredit } from "./paintingCredits.ts";
 
 type Hit = (
@@ -12,7 +11,6 @@ type Hit = (
 ) => void;
 const gold = "#e8bd72",
   paper = "#fff7e6";
-export type Looking = { hint: boolean; missed: boolean };
 
 // Expand the thumbnail's crop to show as much of the surrounding scene as
 // the screen allows, without shrinking the requested figure.
@@ -32,14 +30,13 @@ export function paintingFirst(
   art: Order,
   width: number,
   height: number,
-  looking: Looking,
   guided: boolean,
   caption: string,
   hit: Hit,
   actions: {
     banner: (x: number, y: number, k: number, original: number) => void;
     album: () => void;
-    found: () => void;
+    mix: () => void;
     back?: () => void;
     next?: () => void;
   },
@@ -148,40 +145,7 @@ export function paintingFirst(
     for (const u of [left - 9 * k, left + iw + 4 * k])
       box(u, yy - 4 * k, 5 * k, 8 * k, 1 * k, gold, "#503311", 1);
   }
-  const px = left + (p.x + 0.5 - sx) * scale,
-    py = t + (p.y + 0.5 - sy) * scale;
-  const hint = looking.hint;
-  if (hint) {
-    oval(px, py, 14 * k, 14 * k, "", "#4b1f1077", 5 * k);
-    oval(px, py, 14 * k, 14 * k, "", "#fffceb", 2.5 * k);
-    oval(px, py, 20 * k, 20 * k, "", gold, 1.2 * k);
-    const dir = px > mid ? -1 : 1;
-    const cx = px + dir * 68 * k;
-    at(cx, py, k, () => {
-      box(-40, -16, 80, 32, 16, red, "#ffe6a5", 1.3);
-      at(0, 0, 1, () => {
-        c.scale(dir, 1);
-        path("M-35 -6 L-46 0 L-35 6", red);
-      });
-      text("点击调色", 0, 0, 15, milk, true, true);
-    });
-    hit(cx - 42 * k, py - 22 * k, 84 * k, 44 * k, actions.found);
-  }
-  hit(left, t, iw, ih, (u, v) => {
-    const ax = sx + (u - left) / scale,
-      ay = sy + (v - t) / scale;
-    if (
-      Math.hypot(u - px, v - py) <= Math.max(22, 23 * k) ||
-      onGarment(art.id, ax / art.w, ay / art.h)
-    )
-      actions.found();
-    else {
-      looking.hint = true;
-      looking.missed = true;
-    }
-  });
-  const line = looking.missed ? "别急，妈给你圈出来啦！" : art.question;
-  const main = hint ? p.name : p.name + " · 点画取色";
+  const line = art.question;
   box(x, panel, w, bottom - panel, 10 * k, paper, gold, 1.5 * k);
   box(
     x + 5 * k,
@@ -202,7 +166,10 @@ export function paintingFirst(
     true,
     true,
   );
-  text(main, mid, panel + 54 * k, 20 * k, red, true, true);
+  const row = panel + 54 * k;
+  text(p.name, mid - 51 * k, row, 20 * k, red, true, true);
+  oval(mid, row, 2 * k, 2 * k, red);
+  text("点击调色", mid + 51 * k, row, 20 * k, red, true, true);
   box(x + 16 * k, panel + 74 * k, w - 32 * k, 1 * k, 0, "#d8bd8e");
   const tool = (center: number, label: string, fn: () => void) => {
     text(label, center, panel + 97 * k, 15 * k, ink, true, true);
@@ -211,20 +178,18 @@ export function paintingFirst(
   if (actions.back) tool(x + 58 * k, "回原题", actions.back);
   else if (actions.next) tool(x + 58 * k, "下一题", actions.next);
   else tool(x + 58 * k, guided ? "跳过教学" : "丹青谱", actions.album);
-  text(caption, mid, panel + 97 * k, 14 * k, "#886135", true);
-  if (hint)
-    tool(
-      x + w - 58 * k,
-      actions.back || actions.next ? "丹青谱" : "收起提示",
-      actions.back || actions.next
-        ? actions.album
-        : () => {
-            looking.hint = false;
-            looking.missed = false;
-          },
-    );
-  else
-    tool(x + w - 58 * k, "给个提示", () => {
-      looking.hint = true;
-    });
+  const right = x + w - 58 * k;
+  const hasReturn = actions.back || actions.next;
+  text(
+    caption,
+    hasReturn ? mid : right,
+    panel + 97 * k,
+    14 * k,
+    "#886135",
+    true,
+  );
+  if (hasReturn) tool(right, "丹青谱", actions.album);
+  // Hit testing takes the first match. Leave the existing controls above
+  // this fallback so one tap anywhere else opens the same preset colour.
+  hit(0, 0, width, height, actions.mix);
 }

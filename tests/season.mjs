@@ -18,7 +18,7 @@ import { decodeReport, summarize } from "../src/trial/records.ts";
 import { Game, mean, pigments, lab } from "../src/core.ts";
 import { trialDeck } from "../src/strokeDeck.ts";
 import { recipeOverlap, limits } from "../studio/palette.ts";
-import { openPalette } from "./festival-driver.mjs";
+import { checkPainting, openPalette } from "./festival-driver.mjs";
 
 const n = season.length,
   sheets = Math.ceil(n / 10),
@@ -252,7 +252,7 @@ async function playAll() {
   for (const [i] of cases.entries()) {
     const counter = i + 1 + " / " + n;
     await seen(counter);
-    await seen("给个提示");
+    await seen("点击调色");
     const id = (await status()).id;
     const art = deck[id],
       part = art.parts[0],
@@ -287,38 +287,27 @@ async function playAll() {
       const label = openingText[source] ?? openingText[byline];
       assert(label.font.includes("14px"), label.font);
     }
-    assert(openingText[part.name + " · 点画取色"]);
-    assert(!Object.keys(openingText).some((text) => text.includes("点一下")));
+    checkPainting(openingText, part.name);
     await checkWidth();
-    assert(!(await words())["给妈妈瞧瞧"]);
-    assert(!(await words())["画中原色"]);
-    assert(!(await words())["朱砂"]);
     if (!i) {
       await shot("first-painting");
       const [x, y, w, h] = opening.frame;
       await p.touchscreen.tap(x + 0.05 * w, y + 0.05 * h);
-      await seen("点击调色");
-      assert(!(await words())["给妈妈瞧瞧"]);
-      assert(!(await status()).best[id]);
-      await tap("收起提示");
-      await openPalette(view);
+    } else if (i === 1) {
+      await tap("点击调色");
     } else {
-      // Touch the actual garment in the rendered picture. This also catches
-      // a hit box using the full image instead of the on-screen crop.
+      // Touch the garment in the rendered crop.
       const [x, y, w, h] = opening.frame;
       const [sx, sy, sw, sh] =
         opening.args.length === 8 ? opening.args : [0, 0, ...opening.size];
-      // On these two portraits tap the opposite sleeve, well outside the
-      // sample circle. Coordinates are measured on the original paintings.
-      const [u, v] = { L12: [605, 552], L07: [259, 525] }[id] ?? [
-        part.x,
-        part.y,
-      ];
+      const { x: u, y: v } = part;
       await p.touchscreen.tap(x + ((u - sx) * w) / sw, y + ((v - sy) * h) / sh);
     }
     await seen("“" + art.question + "”");
     await seen("待染的" + part.name.slice(2));
     await seen("先选一种颜料");
+    assert(!(await words())["1"]);
+    assert(!(await status()).best[id]);
     await checkWidth();
     const [img] = await p.evaluate(() => window.pictures);
     assert(

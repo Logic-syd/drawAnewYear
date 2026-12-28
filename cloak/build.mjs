@@ -106,7 +106,7 @@ async function page(folder, art) {
     : "";
   write(
     folder + "/index.html",
-    `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#971f20"><meta name="description" content="从${count}幅古画里找颜色，给妈妈染件新衣。选好颜料，在碟里涂一涂，看你能调得多像。"><title>画个中国年 · 妈妈的新衣｜${heading}</title><style>body{margin:0;background:#971f20}canvas{display:block;touch-action:none}</style>${loading}<canvas aria-label="${batch ? "先点画里的衣服取色，再选颜料，在白碟里涂一涂，给妈妈染新衣" : "给妈妈染新衣，先选一种颜料，再点调色盘或来回涂抹"}"></canvas><script>` +
+    `<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#971f20"><meta name="description" content="从${count}幅古画里找颜色，给妈妈染件新衣。选好颜料，在碟里涂一涂，看你能调得多像。"><title>画个中国年 · 妈妈的新衣｜${heading}</title><style>body{margin:0;background:#971f20}canvas{display:block;touch-action:none}</style>${loading}<canvas aria-label="${batch ? "轻触画面进入调色，选好颜料后在白碟里涂一涂，给妈妈染新衣" : "给妈妈染新衣，先选一种颜料，再点调色盘或来回涂抹"}"></canvas><script>` +
       web.outputFiles[0].text +
       "</script><!--" +
       licenses +

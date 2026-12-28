@@ -4,7 +4,6 @@ import { GuideProgress, guideStep, lesson, Tutorial } from "../src/guide.ts";
 import { Mixing } from "../src/mixing.ts";
 import { score, strokeWindow } from "../src/core.ts";
 import { mixtures } from "../studio/strokeCheck.mjs";
-import { onGarment } from "../src/garmentZones.ts";
 import { framing } from "../src/observation.ts";
 import { paintingCredit } from "../src/paintingCredits.ts";
 import { friends } from "../cloak/friends50.mjs";
@@ -105,10 +104,9 @@ test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可�
   assert(!local.finish(result));
   assert.deepEqual(local.card, result);
 });
-test("看画 · 两版所有题目的衣物命中范围与大小屏取景", () => {
+test("看画 · 两版所有题目的原色位置在大小屏取景内", () => {
   for (const a of [...season, ...friends, lesson]) {
     const p = a.parts[0];
-    assert(onGarment(a.id, p.x / a.w, p.y / a.h), a.id);
     for (const [w, h] of [
       [270, 324],
       [328, 578],
@@ -122,11 +120,4 @@ test("看画 · 两版所有题目的衣物命中范围与大小屏取景", () =
       assert(p.x >= sx && p.x < sx + sw && p.y >= sy && p.y < sy + sh, a.id);
     }
   }
-  assert(onGarment("M05", 0.36, 0.53));
-  assert(onGarment("M05", 0.4, 0.69));
-  assert(!onGarment("M05", 0.49, 0.37));
-  assert(onGarment("T00", 83 / 258, 128 / 295));
-  assert(!onGarment("T00", 73 / 258, 92 / 295));
-  assert(!onGarment("T00", 209 / 258, 173 / 295));
-  assert(!onGarment("unseen", 0.5, 0.5));
 });
