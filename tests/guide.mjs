@@ -130,8 +130,8 @@ async function play(width, height, swipe) {
   assert.deepEqual(await data(), before);
   await tap("开始第一题");
   await seen("点击调色");
-  const garment = season.find((art) => art.id === before.id).parts[0].name;
-  checkPainting(await words(), garment);
+  const garment = (id) => season.find((art) => art.id === id).parts[0].name;
+  checkPainting(await words(), garment(before.id));
   assert.equal((await data()).id, before.id);
   await snap("second");
   const [, , , , l, t] = await p.evaluate(() => window.painting);
@@ -160,7 +160,8 @@ async function play(width, height, swipe) {
   assert((await words())["给妈妈瞧瞧"]);
   await p.reload();
   await seen("点击调色");
-  checkPainting(await words(), garment);
+  // Reload draws a new opener from the uncollected paintings.
+  checkPainting(await words(), garment((await data()).id));
   assert((await words())["1 / " + season.length]);
   await tap("丹青谱");
   await seen("汉宫春晓 · 99.2%");
