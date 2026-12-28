@@ -244,6 +244,31 @@ async function start({
   };
 }
 
+function checkCredit(lines, id) {
+  const { byline, collection, full } = paintingCredit(id);
+  assert(
+    lines[full] || lines[byline]?.y < lines[collection]?.y,
+    id + " " + full,
+  );
+}
+
+async function checkOriginal(view, art, img) {
+  await view.tap("看原画  ⤢");
+  const back = "《" + art.title + "》原图　点按返回";
+  await view.seen(back);
+  const lines = await view.words();
+  checkCredit(lines, art.id);
+  await view.checkWidth();
+  const [full] = await view.p.evaluate(() => window.pictures);
+  assert.equal(full.args.length, 4);
+  assert.equal(full.src, img.src);
+  assert(full.frame[1] + full.frame[3] < lines[back].y);
+  if (art.id === "X05")
+    await view.shot("X05-original-" + view.p.viewportSize().width);
+  await view.tap(back);
+  await view.seen("看原画  ⤢");
+}
+
 async function playAll() {
   const view = await start();
   const { p, tap, seen, words, status, shot, loads, stroke, dip, checkWidth } =
@@ -276,12 +301,9 @@ async function playAll() {
       opening.src.endsWith("/" + id + "-" + solution.jpg.slice(0, 12) + ".jpg"),
     );
     await seen("《" + art.title + "》");
-    const { byline, collection, full: source } = paintingCredit(id);
+    const { byline, full: source } = paintingCredit(id);
     const openingText = await words();
-    assert(
-      openingText[source] || (openingText[byline] && openingText[collection]),
-      id,
-    );
+    checkCredit(openingText, id);
     if (["R70", "R75", "R89"].includes(id)) {
       assert(byline.includes("款署周培春"));
       const label = openingText[source] ?? openingText[byline];
@@ -338,14 +360,7 @@ async function playAll() {
     }
     if (!fresh || ["N06", "R70", "R90", "L07"].includes(id))
       await shot(id + "-first");
-    await tap("看原画  ⤢");
-    const back = "《" + art.title + "》原图　点按返回";
-    await seen(back);
-    await checkWidth();
-    const [full] = await p.evaluate(() => window.pictures);
-    assert.equal(full.args.length, 4);
-    assert.equal(full.src, img.src);
-    await tap(back);
+    await checkOriginal(view, art, img);
     await stroke(solution.taps);
     await seen("我的" + part.name.slice(2));
     await tap("给妈妈瞧瞧");
@@ -479,6 +494,8 @@ async function otherChecks() {
   await v.checkWidth();
   await openPalette(v);
   const save = await v.status();
+  const [img] = await v.p.evaluate(() => window.pictures);
+  await checkOriginal(v, deck[save.id], img);
   if (fresh) {
     assert.deepEqual(save.saved, []);
     assert.deepEqual(save.best, {});

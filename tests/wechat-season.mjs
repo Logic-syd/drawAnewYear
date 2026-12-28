@@ -496,10 +496,20 @@ async function all() {
     if (i === 0) {
       await tap("下一题");
       await seen("1 / 35");
-      await tap("看原画  ⤢");
-      await tap("《" + a.title + "》原图　点按返回");
-      await shot("ordinary");
     }
+    await tap("看原画  ⤢");
+    const back = "《" + a.title + "》原图　点按返回";
+    await seen(back);
+    const { byline, collection, full } = paintingCredit(id);
+    const lines = await v.words();
+    assert(
+      lines[full] || lines[byline]?.y < lines[collection]?.y,
+      id + " " + full,
+    );
+    await v.bounds();
+    await tap(back);
+    await seen("看原画  ⤢");
+    if (i === 0) await shot("ordinary");
     const point = await v.layout();
     await p.evaluate(
       ({ labels, x, y }) => {
@@ -516,7 +526,7 @@ async function all() {
     await seen("完全契合");
     await seen(score.toFixed(1) + "%");
     await seen(a.success);
-    await seen(paintingCredit(id).full);
+    await seen(full);
     await v.bounds();
     assert.equal((await data()).best[id].rating, score);
     assert.equal((await data()).saved.length, i);
