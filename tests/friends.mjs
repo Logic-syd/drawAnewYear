@@ -11,7 +11,7 @@ import { season } from "../cloak/season.mjs";
 import { playtestServer } from "../cloak/trial/server.mjs";
 import { pigments } from "../src/core.ts";
 import { decodeReport } from "../src/trial/records.ts";
-import { openPalette } from "./festival-driver.mjs";
+import { near, openPalette, recoveredCounts } from "./festival-driver.mjs";
 
 const src = resolve(process.env.SEASON_SITE || "web/season/site");
 const out = resolve(process.env.FRIENDS_OUT || "web/season/friends");
@@ -156,7 +156,7 @@ async function game(base, width, height, blocked = false) {
   const x = left[0] + 197.25 * s,
     y = left[1] - 161 * s;
   const dip = () => p.touchscreen.tap(x, y);
-  const pixel = () =>
+  const pixel = (dx = 0) =>
     p.evaluate(
       ({ x, y }) =>
         Array.from(
@@ -166,11 +166,11 @@ async function game(base, width, height, blocked = false) {
             .getImageData(x * devicePixelRatio, y * devicePixelRatio, 1, 1)
             .data,
         ),
-      { x, y },
+      { x: x + s * dx, y },
     );
   // The wet tip fades over eight actual canvas redraws. A fixed delay
   // flakes on loaded CI workers long before the last redraw is complete.
-  const settled = async (target) => {
+  const settled = async (target, dx = 0) => {
     try {
       await p.waitForFunction(
         ({ x, y, target }) => {
@@ -185,11 +185,11 @@ async function game(base, width, height, blocked = false) {
             ).data;
           return target.every((n, i) => px[i] === n);
         },
-        { x, y, target },
+        { x: x + s * dx, y, target },
         { polling: 70, timeout: 6000 },
       );
     } finally {
-      assert.deepEqual(await pixel(), target);
+      assert.deepEqual(await pixel(dx), target);
     }
   };
   const data = () =>
@@ -233,7 +233,7 @@ async function game(base, width, height, blocked = false) {
     s,
   };
 }
-const nearRecipe = [0, 3, 3, 3, 4, 4, 4, 6, 6, 6, 6, 6, 6, 7, 7];
+const swatch = [150, 167, 193, 255];
 async function staticChecks() {
   const {
     p,
@@ -253,37 +253,34 @@ async function staticChecks() {
   await tap("藤黄");
   await tap("朱砂");
   assert.equal((await report()).cards.M06.started, 0);
-  const steps = nearRecipe;
-  for (const [j, i] of steps.entries()) {
-    if (j && i !== steps[j - 1]) await tap(pigments[i]);
+  for (const [j, i] of near.entries()) {
+    if (j && i !== near[j - 1]) await tap(pigments[i]);
     await dip();
   }
-  const swatch = [147, 163, 189, 255];
   await settled(swatch);
   await tap("给妈妈瞧瞧");
   await seen("98.9%");
-  await seen("我的颜色 · 偏暗");
+  await seen("我的颜色 · 偏亮");
   await capture(p, "01-close");
   await tap("接着调");
-  await seen("轻点微调，划开多添");
+  await seen("每笔一份，长短都一样");
   assert.deepEqual(await pixel(), swatch);
-  await seen("6");
-  await seen("3");
-  await seen("2");
+  await seen("11");
+  await seen("5");
   await seen("1");
-  await tap("蛤粉");
+  await tap("墨");
   assert.deepEqual(await pixel(), swatch);
   assert.equal((await report()).cards.M06.continued, 0);
   await capture(p, "02-resume");
   await dip();
-  await seen("7");
-  await settled([150, 166, 191, 255]);
+  await seen("6");
+  await settled([149, 164, 188, 255]);
   await tap("给妈妈瞧瞧");
   await seen("99.4%");
   await capture(p, "03-high");
   await tap("收入丹青谱");
   await seen("已收入丹青谱");
-  assert.equal((await data()).saved[0].counts[6], 6.25);
+  assert.deepEqual((await data()).saved[0].counts, recoveredCounts);
   assert.equal(await at("接着调"), undefined);
   await book();
   assert(!(await p.locator("#noteAllow").isVisible()));
@@ -295,7 +292,8 @@ async function staticChecks() {
   assert.equal(q.cards.M06.resubmitted, 1);
   assert.equal(q.cards.M06.recovered, 1);
   assert.equal(q.cards.M06.saved, 1);
-  assert(!first.includes("98.9") && !first.includes("6.25"));
+  assert(!first.includes("98.9") && !first.includes("99.4"));
+  assert(!first.includes(recoveredCounts.join(",")));
   await close();
   await tap("下一题");
   await seen("2 / 35");
@@ -321,7 +319,7 @@ async function staticChecks() {
   assert.equal(rr.id, q.id);
   await p.reload();
   await seen("3 / 35");
-  assert.equal((await data()).saved[0].counts[6], 6.25);
+  assert.deepEqual((await data()).saved[0].counts, recoveredCounts);
   assert.equal((await report()).firstDepth, 2);
   await p.close();
   assert(
@@ -335,7 +333,7 @@ async function staticChecks() {
   return { first, second };
 }
 async function touchChecks() {
-  const { p, x, y, s, tap, dip, seen, pixel, report, data, book, at } =
+  const { p, x, y, s, tap, dip, seen, pixel, settled, report, data, book, at } =
     await game(root, 360, 640);
   const touch = await p.context().newCDPSession(p);
   const send = (type, dx) =>
@@ -348,17 +346,20 @@ async function touchChecks() {
     for (const dx of [-33, 0, 33, 63]) await send("touchMove", dx);
     await send(cancel ? "touchCancel" : "touchEnd");
   };
-  for (const [j, i] of nearRecipe.entries()) {
-    if (i !== nearRecipe[j - 1]) await tap(pigments[i]);
+  for (const [j, i] of near.entries()) {
+    if (i !== near[j - 1]) await tap(pigments[i]);
     await dip();
   }
   await tap("给妈妈瞧瞧");
   await seen("98.9%");
   await tap("接着调");
   await tap("蛤粉");
+  // Sample outside the centre dabs, along the path of the swipe.
+  const blank = await pixel(-45);
   await swipe(true);
-  await seen("6");
-  assert.deepEqual(await pixel(), [147, 163, 189, 255]);
+  await seen("11");
+  assert.deepEqual(await pixel(), swatch);
+  assert.deepEqual(await pixel(-45), blank);
   await tap("给妈妈瞧瞧");
   await seen("98.9%");
   const same = (await report()).cards.M06;
@@ -367,9 +368,12 @@ async function touchChecks() {
   assert.equal(same.continued, 0);
   await tap("接着调");
   await swipe(false);
-  await seen("7");
+  await seen("12");
+  const blended = [156, 173, 197, 255];
+  assert.notDeepEqual(blank, blended);
+  await settled(blended, -45);
   await tap("给妈妈瞧瞧");
-  await seen("95.4%");
+  await seen("95.6%");
   assert.equal((await data()).best.M06.rating, 98.9);
   const after = (await report()).cards.M06;
   assert.equal(after.submitted, 2);
@@ -377,13 +381,14 @@ async function touchChecks() {
   assert.equal(after.resubmitted, 1);
   assert.equal(after.recovered, 0);
   await tap("接着调");
-  await seen("7");
+  await seen("12");
   await tap("藤黄");
-  for (let i = 16; i < 99; i++) await dip();
-  await seen("83");
+  const remaining = 99 - (near.length + 1);
+  for (let i = 0; i < remaining; i++) await dip();
+  await seen(String(remaining));
   assert.equal(await at("颜料溢出了"), undefined);
   await swipe(true);
-  await seen("83");
+  await seen(String(remaining));
   await dip();
   await seen("颜料溢出了");
   await capture(p, "09-overflow");
@@ -418,7 +423,7 @@ async function touchChecks() {
   );
   await p.close();
   console.log(
-    "touch drag 98.9 → 95.4, interrupted touches, unchanged resubmit, 100-contact spill, clipboard fallback passed",
+    "touch drag 98.9 → 95.6, interrupted touches, unchanged resubmit, 100-contact spill, clipboard fallback passed",
   );
 }
 async function manage({ first, second }) {

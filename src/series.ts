@@ -2,6 +2,7 @@ import { edition, localKeyFor } from "./edition.ts";
 import { wardrobe, type Order } from "./mama.ts";
 import { trialDeck } from "./strokeDeck.ts";
 import { Game, type Store, type Recipe } from "./core.ts";
+import { SingleDoseGame } from "./brushRound.ts";
 import { SeasonRound, type PlaySession } from "./seasonRound.ts";
 
 declare const STROKE_TRIAL: boolean;
@@ -77,5 +78,5 @@ export function startGame(store: Store, previous: () => string): PlaySession {
   if (seasonal && edition) return new SeasonRound(store, MAMA_BATCH);
   return seasonal
     ? openBatch(MAMA_BATCH, store, previous)
-    : new Game(store, series);
+    : new SingleDoseGame(store, series);
 }
