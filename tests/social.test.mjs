@@ -2,6 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync as file } from "node:fs";
 import { season } from "../cloak/season.mjs";
+import { mix } from "../src/core.ts";
+import { Mixing } from "../src/mixing.ts";
 import { SeasonRound } from "../src/seasonRound.ts";
 import {
   Daybook,
@@ -99,9 +101,17 @@ test("离题 · 原来的画、笔数、用量、上次成绩和接着调都能�
     g = new SeasonRound(store, season);
   const original = g.art,
     other = g.nextId;
-  g.add(2);
-  g.add(2);
-  g.add(5);
+  const m = new Mixing(g);
+  const steps = [2, 2, 5, 2, 5, 5];
+  for (const [n, i] of steps.entries()) {
+    m.selected = i;
+    m.begin({ x: 161, y: 101 });
+    if (n % 2) m.move({ x: 321, y: 101 });
+    m.end();
+  }
+  assert.deepEqual(g.counts, [0, 0, 3, 0, 0, 3, 0, 0]);
+  assert.deepEqual(g.strokesByPigment, g.counts);
+  assert.equal(g.mixed, mix(steps));
   const before = JSON.stringify([g.counts, g.strokesByPigment, g.mixed]);
   assert(!g.enterChallenge(guest("fake")));
   assert(g.enterChallenge(guest(other)));
@@ -136,6 +146,13 @@ test("离题 · 原来的画、笔数、用量、上次成绩和接着调都能�
   g.leaveChallenge();
   assert.equal(g.previousVerdict, last);
   assert.equal(JSON.stringify([g.counts, g.strokesByPigment, g.mixed]), before);
+  m.selected = 6;
+  m.begin({ x: 161, y: 101 });
+  m.move({ x: 215, y: 101 });
+  m.end();
+  assert.deepEqual(g.counts, [0, 0, 3, 0, 0, 3, 1, 0]);
+  assert.deepEqual(g.strokesByPigment, g.counts);
+  assert.equal(g.mixed, mix([...steps, 6]));
   assert.deepEqual(
     g.works.slice(0, 3).map((a) => a.id),
     [original.id, other, another],

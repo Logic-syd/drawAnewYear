@@ -200,15 +200,24 @@ async function start({
     const { x, y } = await layout();
     await p.touchscreen.tap(x, y);
   };
-  const stroke = async (steps) => {
+  const swipe = async () => {
+    const { x, y, s } = await layout();
+    await p.mouse.move(x - 40 * s, y);
+    await p.mouse.down();
+    for (const d of [60, -60, 60, -60])
+      await p.mouse.move(x + d * s, y, { steps: 2 });
+    await p.mouse.up();
+  };
+  const stroke = async (steps, swipes = []) => {
     const { x, y } = await layout();
     let index = -1;
-    for (const i of steps) {
+    for (const [j, i] of steps.entries()) {
       if (i !== index) {
         await tap(pigments[i]);
         index = i;
       }
-      await p.touchscreen.tap(x, y);
+      if (swipes.includes(j + 1)) await swipe();
+      else await p.touchscreen.tap(x, y);
     }
   };
   const checkWidth = async () => {
@@ -238,6 +247,7 @@ async function start({
     shot,
     loads,
     dip,
+    swipe,
     stroke,
     layout,
     checkWidth,
@@ -342,6 +352,7 @@ async function playAll() {
       await tap("下一题");
       await seen(counter);
       await tap("朱砂");
+      await seen("每笔一份，长短都一样");
       await tap("石绿");
       await tap("藤黄");
       await seen("待染的" + part.name.slice(2));
@@ -361,7 +372,8 @@ async function playAll() {
     if (!fresh || ["N06", "R70", "R90", "L07"].includes(id))
       await shot(id + "-first");
     await checkOriginal(view, art, img);
-    await stroke(solution.taps);
+    // Cross the old six-stroke boundary with long passes on the first card.
+    await stroke(solution.taps, i === 0 ? [6, 7] : []);
     await seen("我的" + part.name.slice(2));
     await tap("给妈妈瞧瞧");
     await seen("完全契合");
@@ -373,7 +385,12 @@ async function playAll() {
     await checkWidth();
     if (!fresh || ["N06", "R70", "R90", "L07"].includes(id))
       await shot(id + "-result");
-    assert.equal((await status()).best[id].rating, solution.score);
+    const best = (await status()).best[id];
+    assert.equal(best.rating, solution.score);
+    const counts = pigments.map(() => 0);
+    for (const pigment of solution.taps) counts[pigment]++;
+    assert.deepEqual(best.counts, counts);
+    assert.deepEqual(best.contacts, counts);
     assert.equal((await status()).saved.length, i);
     await tap("收入丹青谱");
     await seen("已收入丹青谱");
@@ -523,11 +540,7 @@ async function otherChecks() {
   await v.seen("2");
   await v.tap("石青");
   await v.seen("2");
-  await v.p.mouse.move(x - 40 * s, y);
-  await v.p.mouse.down();
-  for (const d of [60, -60, 60, -60])
-    await v.p.mouse.move(x + d * s, y, { steps: 2 });
-  await v.p.mouse.up();
+  await v.swipe();
   await v.seen("1");
   await v.seen("2");
   await v.tap("重调");
@@ -542,7 +555,7 @@ async function otherChecks() {
   await v.tap("接着调");
   await v.seen("1");
   await v.seen("我的" + deck[save.id].parts[0].name.slice(2));
-  assert((await v.words())["轻点少添，长划多添"]);
+  await v.seen("每笔一份，长短都一样");
   await v.tap("重调");
   await v.seen("先选一种颜料");
   await v.tap("下一题");

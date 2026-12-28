@@ -1,15 +1,8 @@
-import {
-  Game,
-  pigments,
-  score,
-  strokeWindow,
-  type Recipe,
-  type Store,
-} from "./core.ts";
+import { Game, pigments, score, type Recipe, type Store } from "./core.ts";
 import type { Order } from "./mama.ts";
 
-// A dose is not a finger contact. Store actual contact counts alongside a
-// best result so a later visit to the scorecard can recover both precisely.
+// A full dish dilutes earlier doses and older saves may use fractional doses.
+// Keep actual stroke counts alongside the best result for accurate restoration.
 // Do not guess counts for old entries that have only pigment weights.
 function validBrush(marks: unknown, r: Recipe): marks is number[] {
   if (
@@ -52,14 +45,17 @@ function remember(store: Store, stamps: Marks): Store {
   };
 }
 
-const ramp = (n: number) => Math.max(0, Math.min(n, 1));
-const span = 96; // logical pixels, about half the width of the dish
+// Game.add sends zero travel at first contact. The shared reference engine
+// also accepts travel for historical studio replays. In play, subsequent
+// movement only draws the path in Mixing.
+export class SingleDoseGame extends Game {
+  override extendStroke(i: number, distance: number) {
+    if (distance === 0) super.extendStroke(i, 0);
+  }
+}
 
-// Keep the fixed reference engine and its six-stroke admission test intact.
-// Only the 35-picture playtest adapts the brush to a returned dish.
-export class BrushRound extends Game {
+export class BrushRound extends SingleDoseGame {
   private marks: Marks;
-  private previous?: { pigment: number; counts: number[] };
   private recent?: { result: Recipe; contacts: number[] };
   private restored?: string;
   previousVerdict?: Recipe;
@@ -68,12 +64,6 @@ export class BrushRound extends Game {
     super(remember(store, marks), batch);
     this.marks = marks;
   }
-  get fineBrush() {
-    return (
-      !!this.previousVerdict &&
-      this.strokesByPigment.reduce((a, b) => a + b, 0) >= strokeWindow.min - 1
-    );
-  }
   override get mixed() {
     return this.restored ?? super.mixed;
   }
@@ -81,7 +71,6 @@ export class BrushRound extends Game {
     super.empty();
     this.previousVerdict = undefined;
     this.restored = undefined;
-    this.previous = undefined;
     this.recent = undefined;
   }
   override add(i: number) {
@@ -94,40 +83,8 @@ export class BrushRound extends Game {
       i >= pigments.length
     )
       return;
-    this.previous = { pigment: i, counts: this.counts };
     this.restored = undefined;
     super.add(i);
-  }
-  override cancelStroke() {
-    super.cancelStroke();
-    this.previous = undefined;
-  }
-  override extendStroke(i: number, distance: number) {
-    if (
-      !this.previous ||
-      this.previous.pigment !== i ||
-      !Number.isFinite(distance)
-    )
-      return;
-    const n = this.strokesByPigment.reduce((a, b) => a + b, 0);
-    if (n < strokeWindow.min) {
-      // An opening stroke still deposits exactly one or two units.
-      super.extendStroke(i, distance >= span ? strokeWindow.longTravel : 0);
-      return;
-    }
-    // Let Game invalidate its colour cache. Recompute from the original
-    // touch-down (never the previous pointermove), including at capacity.
-    super.extendStroke(i, 0);
-    const fine = !!this.previousVerdict;
-    if (!fine && distance <= 12) return;
-    const base = this.previous.counts;
-    const total = base.reduce((a, b) => a + b, 0);
-    const light = fine ? 0.25 : 1;
-    const strong = fine ? 1 : Math.max(2, total / 6);
-    const amount =
-      light + (strong - light) * ramp((distance - 12) / (span - 12));
-    const keep = total + amount > 30 ? (30 - amount) / total : 1;
-    this.counts = base.map((v, k) => v * keep + (k === i ? amount : 0));
   }
   override confirm() {
     const color = this.mixed;

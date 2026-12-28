@@ -21,6 +21,7 @@ import { themes } from "./themes.ts";
 import { artwork } from "./art.ts";
 import { brush, type Ctx, ink, milk, red } from "./brush.ts";
 
+const strokeHint = "每笔一份，长短都一样";
 const rule = "#bc8942",
   soft = "#825c38",
   paper = "#fff8e9";
@@ -525,7 +526,7 @@ export function player(
               1.8,
             ),
           );
-          text("轻点少添，长划多添", 241, 119, 15, ink, true, true);
+          text(strokeHint, 241, 119, 15, ink, true, true);
         }
       }
       return;
@@ -543,10 +544,7 @@ export function player(
         oval(76, 173, 6, 6, colors[i], "#966e4080", 1);
         text(pigments[i], 102, 173, 14, ink, true, true);
       }
-      if (previous || i >= 0) {
-        const mark = g.fineBrush ? "轻点微调，划开多添" : "轻点少添，长划多添";
-        text(mark, 242, 173, 13, ink, true, true);
-      }
+      if (previous || i >= 0) text(strokeHint, 242, 173, 13, ink, true, true);
       return;
     }
     if (i < 0 || !cloak) return;

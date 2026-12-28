@@ -25,6 +25,7 @@ import {
   dayKey,
   near,
   openPalette,
+  recoveredCounts,
 } from "./festival-driver.mjs";
 import { decodeReport } from "../src/trial/records.ts";
 const dir = resolve(process.env.WX_PROJECT || "web/season/wechat");
@@ -439,6 +440,16 @@ async function run({
   else await openPalette(v);
   return v;
 }
+async function swipe(v) {
+  await v.p.evaluate(
+    ({ x, y, k }) => {
+      window.touch("Start", x - 60 * k, y);
+      for (const d of [60, -60, 60]) window.touch("Move", x + d * k, y);
+      window.touch("End", x + 60 * k, y);
+    },
+    await v.layout(),
+  );
+}
 const shotData = async (p, path, name, width, height) => {
   const data = await p.evaluate((path) => window.state.files[path], path);
   const bytes = Buffer.from(data.split(",")[1], "base64");
@@ -602,13 +613,13 @@ async function tutorial() {
   await seen("先蘸朱砂，在碟里轻点两下");
   await tap("朱砂");
   await seen("在碟里轻点两下");
-  await seen("轻点少添，长划多添");
+  await seen("每笔一份，长短都一样");
   const selected = await v.words();
   assert(!selected["1"]);
   await v.bounds();
-  await v.dip();
+  await swipe(v);
   await seen("再轻点一下");
-  assert(!(await v.words())["轻点少添，长划多添"]);
+  assert(!(await v.words())["每笔一份，长短都一样"]);
   await v.dip();
   await seen("换蛤粉，在碟里轻点四下");
   await tap("蛤粉");
@@ -690,10 +701,13 @@ async function invitations() {
   await tap("给妈妈瞧瞧");
   await seen("打成平手！这回请妈当裁判");
   await tap("接着调");
-  await tap("蛤粉");
-  await v.dip();
+  await seen("每笔一份，长短都一样");
+  await tap("墨");
+  await swipe(v);
+  await seen("6");
   await tap("给妈妈瞧瞧");
   await seen("99.4%");
+  assert.deepEqual((await data()).best.M06.counts, recoveredCounts);
   await seen("比好友高 0.5 分，妈可看见了！");
   await v.bounds();
   await shot("friend-score");
@@ -808,6 +822,7 @@ async function detour() {
   assert.equal(live.query, "challenge=M06");
   await shotData(p, live.imageUrl, "before", 720, 576);
   await tap("石青");
+  await seen("每笔一份，长短都一样");
   await tap("藤黄");
   const { x, y } = await v.layout();
   await v.dip();
@@ -879,7 +894,7 @@ async function detour() {
   await paint(near);
   await tap("给妈妈瞧瞧");
   await tap("接着调");
-  await tap("蛤粉");
+  await tap("墨");
   await tap("今日一色");
   await seen("来调今日色");
   await shot("daily-small");
@@ -896,7 +911,9 @@ async function detour() {
   await tap("给妈妈瞧瞧");
   await seen("今日已盖印 · 连续 1 天");
   await tap("回原题");
+  await seen("每笔一份，长短都一样");
   await v.dip();
+  await seen("6");
   await tap("给妈妈瞧瞧");
   await seen("99.4%");
   assert.equal((await report()).cards.M06.recovered, 1);
@@ -941,7 +958,7 @@ async function detour() {
   assert((await report()).returned);
   await p.close();
   console.log(
-    "小游戏 · 多指、切后台、热邀请、取消、两笔黄色保持、日印、跨日、尺寸变化、原题微调通过",
+    "小游戏 · 多指、切后台、热邀请、取消、两笔黄色保持、日印、跨日、尺寸变化、原题补一笔墨通过",
   );
 }
 

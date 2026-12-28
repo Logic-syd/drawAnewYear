@@ -17,9 +17,7 @@ const batch = season.map((art) => {
     target,
     point: lab(target),
     n: 0,
-    light: 0,
-    drag: 0,
-    either: 0,
+    reached: 0,
   };
 });
 
@@ -30,33 +28,28 @@ function audit(item, steps, original, rating) {
   game.confirm();
   assert.equal(game.result.rating, rating);
   assert(game.resumeMix());
+  const counts = game.counts.slice();
+  assert.deepEqual(game.strokesByPigment, counts);
   let reached = false;
-  for (const d of [1, 4]) {
-    // Scale all existing quantities up fourfold for the quarter-dose
-    // reference. The reference mixer accepts integer contacts only.
-    const base = d === 4 ? steps.flatMap((i) => [i, i, i, i]) : steps;
-    let hit = false;
-    for (let i = 0; i < pigments.length; i++) {
+  for (let i = 0; i < pigments.length; i++) {
+    const expected = mix([...steps, i]);
+    const after = counts.with(i, counts[i] + 1);
+    for (const travel of [0, 54, 120]) {
       dish.selected = i;
       dish.begin({ x: 161, y: 101 });
-      if (d === 1) dish.move({ x: 281, y: 101 });
-      const expected = mix([...base, i]);
+      if (travel) dish.move({ x: 161 + travel, y: 101 });
       assert.equal(game.mixed, expected);
-      if (score(target, game.mixed) >= 99) hit = true;
+      assert.deepEqual(game.counts, after);
+      assert.deepEqual(game.strokesByPigment, after);
       dish.end(true);
       assert.equal(game.mixed, original);
-      assert.equal(
-        game.strokesByPigment.reduce((a, b) => a + b),
-        steps.length,
-      );
+      assert.deepEqual(game.counts, counts);
+      assert.deepEqual(game.strokesByPigment, counts);
     }
-    if (hit) {
-      reached = true;
-      item[d === 4 ? "light" : "drag"]++;
-    }
+    if (score(target, expected) >= 99) reached = true;
   }
   item.n++;
-  if (reached) item.either++;
+  if (reached) item.reached++;
 }
 
 let checked = 0;
@@ -76,30 +69,20 @@ for (const { hex, steps } of mixtures(17)) {
     if (rating >= 98 && rating < 99) audit(item, steps, hex, rating);
   }
 }
-const rows = batch.map(({ id, n, light, drag, either }) => ({
-  id,
-  n,
-  light,
-  drag,
-  either,
-}));
+const rows = batch.map(({ id, n, reached }) => ({ id, n, reached }));
 console.table(rows);
+assert.equal(checked, 1078572);
 assert.equal(rows.length, 35);
 assert(rows.every((r) => r.n > 0));
-const totals = ["n", "light", "drag", "either"].map((key) =>
-  rows.reduce((s, x) => s + x[key], 0),
-);
-assert.deepEqual(totals, [13448, 3728, 2669, 5003]);
+const total = rows.reduce((s, x) => s + x.n, 0);
+const reached = rows.reduce((s, x) => s + x.reached, 0);
+assert.deepEqual([total, reached], [13448, 2669]);
 console.log(
   "7～17 笔组合",
   checked,
   "差一点",
-  totals[0],
-  "再试一次轻点可达标",
-  totals[1],
-  "长划可达标",
-  totals[2],
-  "至少一种能达标",
-  totals[3],
+  total,
+  "点、短划或长划再添一笔可达标",
+  reached,
 );
-console.log("混色和取消操作均通过", totals[0] * pigments.length * 2, "组");
+console.log("混色和取消操作均通过", total * pigments.length * 3, "组");
