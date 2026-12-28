@@ -24,7 +24,11 @@ test("画作介绍覆盖两版及教学，保留约年、推测和待考", () =>
     paintingCredit("N04").full,
     "清 · 1890年 · 吴嘉猷 · 上海博物馆藏",
   );
-  assert.match(paintingCredit("R70").full, /约1890年.*Zhou Pei Qun/);
+  for (const id of ["R70", "R75", "R89"])
+    assert.equal(
+      paintingCredit(id).full,
+      "清 · 约1890年 · 款署周培春 · 惠康收藏馆藏",
+    );
   assert.match(paintingCredit("R72").full, /或为郎世宁、金廷标合绘/);
   assert.doesNotMatch(paintingCredit("R73").full, /清/);
   assert.match(paintingCredit("L01").full, /待考/);

@@ -282,7 +282,8 @@ async function playAll() {
       openingText[source] || (openingText[byline] && openingText[collection]),
       id,
     );
-    if (source.includes("Zhou Pei Qun")) {
+    if (["R70", "R75", "R89"].includes(id)) {
+      assert(byline.includes("款署周培春"));
       const label = openingText[source] ?? openingText[byline];
       assert(label.font.includes("14px"), label.font);
     }
