@@ -137,6 +137,7 @@ async function start({
             x: pos.x / devicePixelRatio,
             y: pos.y / devicePixelRatio,
             w: (this.measureText(t).width * m.a) / devicePixelRatio,
+            font: this.font,
           };
         }
         return paint.call(this, t, x, y, ...a);
@@ -281,6 +282,10 @@ async function playAll() {
       openingText[source] || (openingText[byline] && openingText[collection]),
       id,
     );
+    if (source.includes("Zhou Pei Qun")) {
+      const label = openingText[source] ?? openingText[byline];
+      assert(label.font.includes("14px"), label.font);
+    }
     assert(openingText[part.name + " · 点画取色"]);
     assert(!Object.keys(openingText).some((text) => text.includes("点一下")));
     await checkWidth();

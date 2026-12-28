@@ -741,16 +741,7 @@ export function player(
         true,
         true,
       );
-      if (credit)
-        text(
-          credit.full,
-          175,
-          68,
-          Math.min(13, 332 / credit.full.length),
-          soft,
-          false,
-          true,
-        );
+      if (credit) text(credit.full, 175, 68, 13, soft, false, true, 332);
       const lines = scene.note.split("\n");
       lines.forEach((s, i) =>
         text(

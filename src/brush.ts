@@ -102,12 +102,15 @@ export function brush(c: Ctx) {
     color = ink,
     bold = false,
     serif = false,
+    maxWidth?: number,
   ) {
-    c.font =
-      (bold ? "bold " : "") +
-      size +
-      "px " +
-      (serif ? '"Noto Serif CJK SC",serif' : "sans-serif");
+    const weight = bold ? "bold " : "";
+    const face = serif ? 'px "Noto Serif CJK SC",serif' : "px sans-serif";
+    c.font = weight + size + face;
+    if (maxWidth) {
+      const width = c.measureText(t).width;
+      if (width > maxWidth) c.font = weight + (size * maxWidth) / width + face;
+    }
     c.textAlign = "center";
     c.textBaseline = "middle";
     c.fillStyle = color;

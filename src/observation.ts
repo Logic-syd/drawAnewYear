@@ -92,10 +92,11 @@ export function paintingFirst(
       line,
       mid,
       titleY + (detail ? 29 : 23) * k,
-      Math.min(14 * k, (w - 30 * k) / line.length),
+      14 * k,
       gold,
       false,
       true,
+      w - 30 * k,
     );
   }
   if (separate) {
