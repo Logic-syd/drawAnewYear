@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, mkdirSync } from "node:fs";
 import { chromium } from "playwright-core";
+import { lesson } from "../src/guide.ts";
 import { captureLabels, checkPainting, drive } from "./festival-driver.mjs";
 import { rootDir, progressKey, season } from "./season-deck.mjs";
 const browser = await chromium.launch({
@@ -11,10 +12,30 @@ const browser = await chromium.launch({
 const out = rootDir + "/guide";
 mkdirSync(out, { recursive: true });
 const errors = [];
+async function checkLessonArt(p) {
+  const { pixels, frame, swatches } = await p.evaluate((part) => {
+    const [sx, sy, sw, sh, x, y, w, h] = window.painting;
+    const ctx = document.querySelector("canvas").getContext("2d");
+    const swatches = [[part.x, part.y], part.sample].map(([u, v]) => {
+      const px = x + ((u + 0.5 - sx) * w) / sw;
+      const py = y + ((v + 0.5 - sy) * h) / sh;
+      return [
+        ...ctx.getImageData(px * devicePixelRatio, py * devicePixelRatio, 1, 1)
+          .data,
+      ];
+    });
+    return { pixels: window.paintingSize, frame: window.painting, swatches };
+  }, lesson.parts[0]);
+  assert.deepEqual(pixels, [lesson.w, lesson.h]);
+  const [, , sw, sh, , , w, h] = frame;
+  assert(sw >= 2 * w && sh >= 2 * h, "教学首屏取景至少要有两倍像素");
+  for (const [r, g, b] of swatches)
+    assert(r > g * 1.5 && r > b * 1.5, "提示圈和取色点都应在红衫上");
+}
 async function play(width, height, swipe) {
   const p = await browser.newPage({
     viewport: { width, height },
-    deviceScaleFactor: 1.5,
+    deviceScaleFactor: width === 390 ? 3 : 2,
     hasTouch: true,
     isMobile: true,
     reducedMotion: swipe ? "no-preference" : "reduce",
@@ -51,6 +72,7 @@ async function play(width, height, swipe) {
     width === 390 ? "明 · 仇英" : "明 · 仇英 · 台北故宫博物院藏 · 局部",
   );
   checkPainting(await words(), "朱红外衫");
+  await checkLessonArt(p);
   const before = await data();
   assert(!before.best.T00);
   await snap("art");
