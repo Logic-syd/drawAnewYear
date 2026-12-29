@@ -139,8 +139,10 @@ export async function captureLabels(p) {
         this.canvas.isConnected &&
         image instanceof HTMLImageElement &&
         a.length === 8
-      )
+      ) {
         window.painting = a;
+        window.paintingSize = [image.naturalWidth, image.naturalHeight];
+      }
       return draw.call(this, image, ...a);
     };
   });
