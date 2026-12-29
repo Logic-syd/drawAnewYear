@@ -32,6 +32,8 @@ const seals = ["妈妈已阅", "妙手丹青"].map((words) =>
 const trial = process.argv.includes("--strokes");
 const wechatOnly = process.argv.includes("--wechat");
 const fifty = process.argv.includes("--friends50");
+const preview = process.argv.includes("--mixing");
+if (preview && !fifty) throw Error("调色实验需要 50 题离线版");
 if (fifty && (wechatOnly || process.argv.includes("--season")))
   throw Error("请选择一个测试版本");
 const selection = fifty ? await import("./friends50.mjs") : null;
@@ -43,7 +45,11 @@ const season = selection
     ? (await import("./season.mjs")).season
     : null;
 const buildEdition = selection
-  ? { PLAYTEST_EDITION: JSON.stringify(selection.edition) }
+  ? {
+      PLAYTEST_EDITION: JSON.stringify(
+        selection.edition + (preview ? ".mix02" : ""),
+      ),
+    }
   : {};
 const opt = {
   bundle: true,
@@ -80,28 +86,43 @@ const images = wechatOnly
 const licenses = ["spectral.js", "@fontsource/ma-shan-zheng", "svgpath"]
   .map((pkg) => read("node_modules/" + pkg + "/LICENSE", "utf8"))
   .join("\n");
-const dir = fifty
-  ? "web/friends50"
-  : batch
-    ? "web/season"
-    : trial
-      ? "web/cloak-strokes"
-      : "web/cloak";
+const dir = preview
+  ? "web/mixing/play"
+  : fifty
+    ? "web/friends50"
+    : batch
+      ? "web/season"
+      : trial
+        ? "web/cloak-strokes"
+        : "web/cloak";
 mkdirSync(dir, { recursive: true });
 async function page(folder, art) {
   const web = await build({
     ...opt,
-    entryPoints: [batch ? "src/festival/entry.ts" : "src/web.ts"],
+    entryPoints: [
+      preview
+        ? "src/paintPreview.ts"
+        : batch
+          ? "src/festival/entry.ts"
+          : "src/web.ts",
+    ],
+    plugins: preview
+      ? [(await import("../mixing/profile.mjs")).previewCurve]
+      : [],
     define: {
       ...opt.define,
       PAINTINGS: JSON.stringify(art),
     },
     write: false,
   });
-  const heading = season ? season.length + " 题试玩" : "十题试玩";
+  const heading = preview
+    ? "调色 0.2 · 离线试玩"
+    : season
+      ? season.length + " 题试玩"
+      : "十题试玩";
   const count = season ? String(season.length) : "十";
   const loading = batch
-    ? read("cloak/trial/panel.html", "utf8") +
+    ? (preview ? "" : read("cloak/trial/panel.html", "utf8")) +
       '<button id="opening" style="position:fixed;inset:0;width:100%;height:100%;margin:0;border:0;background:#971f20;color:#ffe19b;font:20px serif">正在展卷…</button>'
     : "";
   write(
@@ -119,7 +140,9 @@ if (batch && !fifty) {
   await buildWechat({ dir, source, season, opt, licenses });
 }
 if (!wechatOnly) await page(dir, images);
-if (batch && !wechatOnly) {
+if (preview) {
+  console.log("调色 0.2 · 独立 50 题试玩", dir + "/index.html");
+} else if (batch && !wechatOnly) {
   const site = dir + "/site";
   mkdirSync(site + "/silk", { recursive: true });
   const paths = {};

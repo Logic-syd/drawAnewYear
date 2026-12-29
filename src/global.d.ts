@@ -1,6 +1,8 @@
 declare module "spectral.js" {
   export class Color {
     constructor(hex: string);
+    readonly OKLab: readonly number[];
+    readonly luminance: number;
   }
   export function mix(...pairs: [Color, number][]): Color;
 }

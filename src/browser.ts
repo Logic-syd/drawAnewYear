@@ -5,7 +5,7 @@ import type { webFestival } from "./festival/web.ts";
 // The shared pointer/asset adapter also serves editions without a diary
 // or share cards. Only the seasonal entry imports those runtime modules.
 export function playBrowser(extensions?: {
-  festival: typeof webFestival;
+  festival: typeof webFestival | (() => undefined);
   notes: typeof diary;
 }) {
   const canvas = document.querySelector("canvas")!;
