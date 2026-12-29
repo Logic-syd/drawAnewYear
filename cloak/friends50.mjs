@@ -1,5 +1,6 @@
 // Only the public card travels to the browser. The workshop's recipes,
 // validation and alternate paintings never enter the web bundle.
+import { displayCard } from "./presentation.mjs";
 import assert from "node:assert/strict";
 import { readFileSync as read, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -13,10 +14,13 @@ const source = JSON.parse(
 const sums = JSON.parse(
   read(new URL("./friends50/images.json", import.meta.url), "utf8"),
 );
-export const friends = source
+const cards = source
   .filter((row) => row.status === "主选")
   .map((row) => row.card);
-const ids = new Set(friends.map((a) => a.id));
+const ids = new Set(cards.map((a) => a.id));
+export const friends = cards.map((card) =>
+  displayCard(card, painting(card.id + ".jpg")),
+);
 assert.equal(friends.length, 50);
 assert.equal(ids.size, 50);
 assert.deepEqual([...ids].sort(), Object.keys(sums).sort());
