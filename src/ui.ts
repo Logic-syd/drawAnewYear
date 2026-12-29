@@ -1,7 +1,7 @@
 import { displayOrder, drawPiece, verdict } from "./cloak.ts";
 import { effects, type Cue } from "./effects.ts";
 import { GuideProgress, Tutorial, guideStep, lesson } from "./guide.ts";
-import { paintingFirst } from "./observation.ts";
+import { paintingFirst, paintingLens } from "./observation.ts";
 import { paintingCredit } from "./paintingCredits.ts";
 import { Mixing } from "./mixing.ts";
 import {
@@ -172,6 +172,8 @@ export function player(
     height = 0,
     ratio = 1,
     open = false;
+  let inspecting:
+    { x: number; y: number; point?: { x: number; y: number } } | undefined;
   const { path, at, box, oval, text } = brush(c);
   // Only repaint the moving section. Finish with one clean frame so the
   // shadows and fine borders match a static view on every pixel density.
@@ -1196,6 +1198,7 @@ export function player(
     hit(x + 69 * k, y + 132 * k, 182 * k, 46 * k, () => mixing.clear());
   }
   function draw() {
+    if (!open || festival?.isOpen) inspecting = undefined;
     c.setTransform(ratio, 0, 0, ratio, 0, 0);
     c.lineJoin = "round";
     c.lineCap = "round";
@@ -1302,6 +1305,36 @@ export function player(
           available,
         ),
       );
+      if (credit && s < 0.9 && pictureHeight >= 200) {
+        text(
+          "滑动画面，放大细看",
+          width / 2,
+          height - 13,
+          12,
+          milk,
+          false,
+          true,
+        );
+        hit(
+          (width - w * s) / 2,
+          (pictureHeight - h * s) / 2,
+          w * s,
+          h * s,
+          (x, y) => {
+            inspecting = { x, y };
+          },
+        );
+        if (inspecting?.point)
+          paintingLens(
+            c,
+            img,
+            g.art,
+            width,
+            pictureHeight,
+            s,
+            inspecting.point,
+          );
+      }
       hit(0, 0, width, height, () => (open = false));
       return;
     }
@@ -1432,6 +1465,7 @@ export function player(
   }
   return {
     resize(w: number, h: number, dpr: number) {
+      inspecting = undefined;
       width = w;
       height = h;
       ratio = dpr;
@@ -1486,12 +1520,28 @@ export function player(
       }
     },
     move(x: number, y: number) {
+      if (inspecting) {
+        if (
+          !inspecting.point &&
+          Math.hypot(x - inspecting.x, y - inspecting.y) < 6
+        )
+          return false;
+        inspecting.point = { x, y };
+        draw();
+        return true;
+      }
       if (!mixing.move(local(x, y))) return false;
       motion.stop();
       draw();
       return true;
     },
     up(cancel = false) {
+      if (inspecting) {
+        if (!cancel && !inspecting.point) open = false;
+        inspecting = undefined;
+        draw();
+        return true;
+      }
       if (cancel) motion.stop();
       const repaint = cancel || mixing.active || !!mixing.tip;
       const settle = mixing.active && !cancel && !g.overflow;

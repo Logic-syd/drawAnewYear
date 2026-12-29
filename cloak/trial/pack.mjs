@@ -52,6 +52,8 @@ for (const name of [
   "tsconfig.json",
   "package-lock.json",
   "cloak/season.mjs",
+  "cloak/presentation.mjs",
+  "cloak/painting-notes.mjs",
   "cloak/season/cards.json",
   "cloak/SEASON.md",
   "cloak/build.mjs",

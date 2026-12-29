@@ -8,6 +8,7 @@ import { trialDeck } from "../src/strokeDeck.ts";
 import { season } from "../cloak/season.mjs";
 import { mixtures } from "../studio/strokeCheck.mjs";
 import { recipeOverlap, limits } from "../studio/palette.ts";
+const studio = JSON.parse(read("cloak/season/cards.json", "utf8"));
 const answers = JSON.parse(read("tests/season-recipes.json", "utf8"));
 const solution = Object.fromEntries(answers.map((r) => [r.id, r]));
 const old = JSON.parse(read("tests/stroke-candidates.json", "utf8"));
@@ -51,11 +52,21 @@ test("三十五件 · 画作、衣饰、原色与原图坐标完整，实测每�
     assert(!("recipe" in art));
     assert(!("taps" in art));
     assert(!("mixed" in art));
-    assert.deepEqual([p.x, p.y], r.sample);
-    assert.deepEqual(art.focus, r.focus);
+    const analysis = studio.find((c) => c.id === art.id);
+    assert.deepEqual([analysis.parts[0].x, analysis.parts[0].y], r.sample);
+    assert.deepEqual(analysis.focus, r.focus);
+    assert.deepEqual([p.x, p.y], p.sample);
+    assert(
+      Math.abs(((p.x + 0.5) * analysis.w) / art.w - r.sample[0] - 0.5) <=
+        0.50001,
+    );
+    assert(
+      Math.abs(((p.y + 0.5) * analysis.h) / art.h - r.sample[1] - 0.5) <=
+        0.50001,
+    );
     assert.equal(p.color, r.color);
     assert.equal(art.title, r.title);
-    const [x, y, w, h] = r.focus;
+    const [x, y, w, h] = art.focus;
     assert(x >= 0 && y >= 0 && x + w <= art.w && y + h <= art.h);
     const margin = Math.min(
       p.x + 0.5 - x,
