@@ -1,0 +1,94 @@
+{
+  "paths": {
+    "four": {
+      "paths": 56,
+      "jumps": 24,
+      "second": 24,
+      "later": 0,
+      "meanStepChange": 0.012143,
+      "medianFirst": 0.045237,
+      "p90First": 0.124275,
+      "maxFirst": 0.211425
+    },
+    "other": {
+      "paths": 504,
+      "jumps": 273,
+      "second": 188,
+      "later": 30,
+      "meanStepChange": 0.011971,
+      "medianFirst": 0.024581,
+      "p90First": 0.164497,
+      "maxFirst": 0.542064
+    },
+    "mixed": {
+      "paths": 2184,
+      "jumps": 1414,
+      "second": 938,
+      "later": 167,
+      "meanStepChange": 0.008252,
+      "medianFirst": 0.012782,
+      "p90First": 0.096164,
+      "maxFirst": 0.271176
+    }
+  },
+  "combinations": 3108104,
+  "summary": {
+    "original": {
+      "cards": 10,
+      "simple95": 10,
+      "median95": 3,
+      "median99": 6,
+      "inksAtShortest": 3,
+      "fewestInks": 3,
+      "early": 7,
+      "missing": 0,
+      "shortest": 3,
+      "longest": 7
+    },
+    "retarget": {
+      "cards": 10,
+      "simple95": 10,
+      "median95": 4,
+      "median99": 12,
+      "inksAtShortest": 4,
+      "fewestInks": 3,
+      "early": 0,
+      "missing": 0,
+      "shortest": 11,
+      "longest": 15
+    },
+    "wechat": {
+      "cards": 35,
+      "simple95": 35,
+      "median95": 4,
+      "median99": 11,
+      "inksAtShortest": 5,
+      "fewestInks": 4,
+      "early": 0,
+      "missing": 0,
+      "shortest": 9,
+      "longest": 15
+    },
+    "friends": {
+      "cards": 50,
+      "simple95": 49,
+      "median95": 4,
+      "median99": 11,
+      "inksAtShortest": 5,
+      "fewestInks": 3,
+      "early": 0,
+      "missing": 0,
+      "shortest": 9,
+      "longest": 16,
+      "near": 19042,
+      "one": 4193,
+      "stuck": 6547,
+      "dark": 3214,
+      "whiteWorse": 2383
+    }
+  },
+  "tutorial": {
+    "color": "#DC4331",
+    "score": 99.2
+  }
+}

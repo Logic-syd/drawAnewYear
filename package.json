@@ -33,6 +33,7 @@
     "test:season": "node tests/season.mjs",
     "season:serve": "npm run season && node cloak/trial/server.mjs",
     "test:friends": "node tests/friends.mjs",
+    "mixing:baseline": "node mixing/run.mjs",
     "audit:friends": "node tests/brush-audit.mjs",
     "pack:friends": "npm run season && node cloak/trial/pack.mjs",
     "test:effects": "node tests/effects.mjs",
