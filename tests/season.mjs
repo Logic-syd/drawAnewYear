@@ -144,6 +144,7 @@ async function start({
       };
       proto.drawImage = function (img, ...a) {
         if (img instanceof HTMLImageElement && this.canvas.isConnected) {
+          window.firstPainting ??= new WeakRef(img);
           const [x, y, w, h] = a.slice(-4),
             m = this.getTransform(),
             at = m.transformPoint({ x, y });
@@ -350,6 +351,17 @@ async function playAll() {
       );
     }
     const [opening] = await p.evaluate(() => window.pictures);
+    if (i === 2) {
+      // The first JPEG can be several megapixels. The input handlers and
+      // theme previews should not pin it for the rest of the session.
+      const session = await p.context().newCDPSession(p);
+      await session.send("HeapProfiler.collectGarbage");
+      await session.detach();
+      assert(
+        await p.evaluate(() => !window.firstPainting.deref()),
+        "换题后应释放首图",
+      );
+    }
     assert(
       opening.src.endsWith("/" + id + "-" + solution.jpg.slice(0, 12) + ".jpg"),
     );
