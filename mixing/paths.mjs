@@ -50,13 +50,13 @@ export function trace(mix, { base, add }) {
   return { colors, steps };
 }
 
-export function motion(mix, group) {
+export function motion(mix, paths) {
   const first = [];
   let jumps = 0,
     later = 0,
     second = 0;
   let bends = 0;
-  for (const path of probes(group)) {
+  for (const path of paths) {
     const { steps } = trace(mix, path);
     first.push(steps[0]);
     for (let i = 1; i < steps.length; i++) {
@@ -88,4 +88,52 @@ export function motion(mix, group) {
 
 export const groups = ["four", "other", "mixed"];
 export const measure = (mix) =>
-  Object.fromEntries(groups.map((group) => [group, motion(mix, group)]));
+  Object.fromEntries(
+    groups.map((group) => [group, motion(mix, probes(group))]),
+  );
+
+// Extra stress cases, kept out of the frozen 0.1 sample. In particular,
+// check for delayed jumps when adding a fourth pigment to three others.
+function* layered(weights, selected = []) {
+  const at = selected.length;
+  for (const i of indices) {
+    if (selected.includes(i)) continue;
+    if (at === weights.length) {
+      yield {
+        base: selected.flatMap((id, k) => repeat(id, weights[k])),
+        add: i,
+      };
+    } else {
+      if (at && weights[at] === weights[at - 1] && i < selected.at(-1))
+        continue;
+      yield* layered(weights, [...selected, i]);
+    }
+  }
+}
+
+export function stress(mix) {
+  const series = [
+    [[7], [9], [10], [13], [14], [17], [18], [20], [22], [23]],
+    [
+      [4, 1],
+      [7, 2],
+      [9, 6],
+      [10, 10],
+      [14, 2],
+    ],
+    [
+      [1, 1, 1],
+      [3, 2, 1],
+      [6, 3, 2],
+      [5, 4, 3],
+      [8, 5, 4],
+      [12, 7, 5],
+    ],
+  ];
+  return series.map((ratios) =>
+    motion(
+      mix,
+      ratios.flatMap((weights) => [...layered(weights)]),
+    ),
+  );
+}

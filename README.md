@@ -35,6 +35,10 @@ npm run test:50
 
 `npm run season` 仍构建 35 题兼容版本和小游戏。运行 `npm test`、`npm run test:season` 和 `npm run test:friends` 复查题库、手机操作和小记。运行 `npm run test:wechat`、`npm run test:social` 和 `npm run test:posters` 复查小游戏接口、分享、日印与年签。运行 `npm run audit:friends` 复测单笔补色。[制作与验证记录](cloak/SEASON.md)
 
+## 调色引擎实验
+
+用 `npm run mixing:preview` 生成独立的 [调色 0.2 试玩](mixing/README.md)，打开 `web/mixing/play/index.html`。想对照原版 0.1，运行 `npm run test:mixing` 重放两种曲线、复核配方并模拟触屏。常规好友版、微信版和工坊沿用原有混色，实验版分开存档。
+
 ## 妈妈的新衣 · 十题试玩版
 
 用 Node.js 24 在根目录运行 `npm ci` 和 `npm run cloak`，直接打开 `web/cloak/index.html` 即可玩。微信开发者工具导入 `web/cloak`。十件衣饰取色自十幅画。点「重调」清空调色碟，每件提交过一次就可跳过。达到 99% 后可手动收藏，只有收入丹青谱的题才会退出随机抽题。详见[玩法、测试与取样记录](cloak/README.md)。
