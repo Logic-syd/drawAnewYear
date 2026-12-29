@@ -144,6 +144,7 @@ async function start({
       };
       proto.drawImage = function (img, ...a) {
         if (img instanceof HTMLImageElement && this.canvas.isConnected) {
+          window.firstPainting ??= new WeakRef(img);
           const [x, y, w, h] = a.slice(-4),
             m = this.getTransform(),
             at = m.transformPoint({ x, y });
@@ -262,7 +263,7 @@ function checkCredit(lines, id) {
   );
 }
 
-async function checkOriginal(view, art, img) {
+async function checkOriginal(view, art, img, inProgress = false) {
   await view.tap("看原画  ⤢");
   const back = "《" + art.title + "》原图　点按返回";
   await view.seen(back);
@@ -273,6 +274,49 @@ async function checkOriginal(view, art, img) {
   assert.equal(full.args.length, 4);
   assert.equal(full.src, img.src);
   assert(full.frame[1] + full.frame[3] < lines[back].y);
+  if (inProgress || ["R89", "M07", "Y10"].includes(art.id)) {
+    const { p } = view;
+    await view.seen("滑动画面，放大细看");
+    const [x, y, w, h] = full.frame;
+    const before = await view.status();
+    await p.mouse.move(x + w * 0.5, y + h * 0.5);
+    await p.mouse.down();
+    for (const [u, v] of [
+      [0, 0],
+      [1, 1],
+      [0.91, 0.36],
+    ]) {
+      await p.mouse.move(x + w * u, y + h * v);
+      const [, lens] = await p.evaluate(() => window.pictures);
+      assert.equal(lens.src, full.src);
+      const [sx, sy, sw, sh] = lens.args;
+      assert(
+        sx >= 0 &&
+          sy >= 0 &&
+          sx + sw <= art.w + 1e-6 &&
+          sy + sh <= art.h + 1e-6,
+      );
+      assert(lens.frame[2] / sw > w / art.w);
+      assert(
+        sx <= u * art.w &&
+          sx + sw >= u * art.w - 1 &&
+          sy <= v * art.h &&
+          sy + sh >= v * art.h - 1,
+      );
+    }
+    if (art.id === "R89") await view.shot("R89-inscription");
+    await p.mouse.up();
+    await view.seen(back);
+    assert.equal(await p.evaluate(() => window.pictures.length), 1);
+    assert.deepEqual(await view.status(), before);
+    // A small finger wobble is still a tap and returns to the same dish.
+    await p.mouse.move(x + w * 0.5, y + h * 0.5);
+    await p.mouse.down();
+    await p.mouse.move(x + w * 0.5 + 2, y + h * 0.5);
+    await p.mouse.up();
+    await view.seen("看原画  ⤢");
+    return;
+  }
   if (art.id === "X05")
     await view.shot("X05-original-" + view.p.viewportSize().width);
   await view.tap(back);
@@ -307,6 +351,17 @@ async function playAll() {
       );
     }
     const [opening] = await p.evaluate(() => window.pictures);
+    if (i === 2) {
+      // The first JPEG can be several megapixels. The input handlers and
+      // theme previews should not pin it for the rest of the session.
+      const session = await p.context().newCDPSession(p);
+      await session.send("HeapProfiler.collectGarbage");
+      await session.detach();
+      assert(
+        await p.evaluate(() => !window.firstPainting.deref()),
+        "换题后应释放首图",
+      );
+    }
     assert(
       opening.src.endsWith("/" + id + "-" + solution.jpg.slice(0, 12) + ".jpg"),
     );
@@ -361,6 +416,8 @@ async function playAll() {
       await dip();
       await seen("2");
       await tap("石青");
+      await seen("2");
+      await checkOriginal(view, art, img, true);
       await seen("2");
       await tap("下一题");
       await seen(counter);

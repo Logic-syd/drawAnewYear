@@ -24,6 +24,89 @@ export function framing(art: Order, w: number, h: number) {
   return { sx, sy, sw, sh, scale };
 }
 
+// Only the existing full-painting view uses this lens. Read from the decoded
+// scan, not the downscaled canvas. Leave room between the lens and the finger.
+export function paintingLens(
+  c: Ctx,
+  img: CanvasImageSource,
+  art: { w: number; h: number },
+  width: number,
+  height: number,
+  scale: number,
+  point: { x: number; y: number },
+) {
+  const { oval } = brush(c);
+  const clamp = (n: number, min: number, max: number) =>
+    Math.max(min, Math.min(max, n));
+  const left = (width - art.w * scale) / 2;
+  const top = (height - art.h * scale) / 2;
+  const x = clamp(point.x, left, width - left);
+  const y = clamp(point.y, top, height - top);
+  const radius = Math.min(115, width * 0.26, height * 0.18);
+  const cx = clamp(x, radius + 8, width - radius - 8);
+  const offset = radius + 52;
+  const cy = clamp(
+    y < offset + radius + 8 ? y + offset : y - offset,
+    radius + 8,
+    height - radius - 8,
+  );
+  const zoom = Math.min(1, scale * 3.2);
+  const half = radius / zoom;
+  // Keep the touched spot inside the circular area even at the four corners.
+  const source = (n: number, length: number) => {
+    const pad = Math.min(length / 2, 0.65 * half);
+    const mid = clamp(n, pad, length - pad);
+    const start = Math.max(0, mid - half);
+    return {
+      start,
+      size: Math.min(length, mid + half) - start,
+      delta: (start - mid) * zoom,
+    };
+  };
+  const u = source((x - left) / scale, art.w);
+  const v = source((y - top) / scale, art.h);
+  oval(x, y, 8, 8, "", ink, 3);
+  oval(x, y, 8, 8, "", milk, 1.6);
+  c.save();
+  c.shadowColor = "#38111780";
+  c.shadowBlur = 12;
+  oval(cx, cy, radius + 4, radius + 4, ink, gold, 1.5);
+  c.restore();
+  c.save();
+  oval(cx, cy, radius, radius, paper, milk, 2);
+  c.clip();
+  c.drawImage(
+    img,
+    u.start,
+    v.start,
+    u.size,
+    v.size,
+    cx + u.delta,
+    cy + v.delta,
+    u.size * zoom,
+    v.size * zoom,
+  );
+  c.restore();
+}
+
+// The importer and tests use the same opening crop as the player, including the credit line.
+export function paintingLayout(art: Order, width: number, height: number) {
+  const k = Math.min(width / 390, height / 565, 1.35);
+  const w = Math.min(
+    width - 26 * k,
+    Math.max(360 * k, Math.min(745 * k, height * 1.25)),
+  );
+  const x = (width - w) / 2,
+    y = 63 * k;
+  const bottom = height - 12 * k,
+    panel = bottom - 125 * k;
+  const credit = paintingCredit(art.id);
+  const top = y + (credit ? 65 : 42) * k,
+    end = panel - 24 * k;
+  const crop = framing(art, w - 36 * k, end - top);
+  return { k, w, x, y, bottom, panel, credit, top, end, crop };
+}
+
 export function paintingFirst(
   c: Ctx,
   img: CanvasImageSource,
@@ -43,18 +126,11 @@ export function paintingFirst(
 ) {
   const { box, oval, text, at, path } = brush(c),
     p = art.parts[0];
-  const k = Math.min(width / 390, height / 565, 1.35);
-  const w = Math.min(
-    width - 26 * k,
-    Math.max(360 * k, Math.min(745 * k, height * 1.25)),
+  const { k, w, x, y, bottom, panel, credit, top, end, crop } = paintingLayout(
+    art,
+    width,
+    height,
   );
-  const x = (width - w) / 2,
-    y = 63 * k;
-  const bottom = height - 12 * k,
-    panel = bottom - 125 * k;
-  const credit = paintingCredit(art.id);
-  const top = y + (credit ? 65 : 42) * k,
-    end = panel - 24 * k;
   const title = art.title;
   const mid = width / 2;
   actions.banner(mid, 10 * k, k, 0.78);
@@ -69,7 +145,7 @@ export function paintingFirst(
     "#ba9559",
     0.8 * k,
   );
-  const { sx, sy, sw, sh, scale } = framing(art, w - 36 * k, end - top);
+  const { sx, sy, sw, sh, scale } = crop;
   const iw = sw * scale,
     ih = sh * scale,
     left = mid - iw / 2,

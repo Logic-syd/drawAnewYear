@@ -20,29 +20,21 @@ export function playBrowser(extensions?: {
     () => localStorage.getItem(previousKey) ?? "",
   );
   const festival = series ? extensions?.festival(game, series, key) : undefined;
-  const opening = document.getElementById("opening");
   // GitHub Pages serves versioned images. Keep just the next one warm. A
   // failed prefetch does not become a failed question and can be retried.
   let pending: HTMLImageElement | undefined;
   function preload() {
     const next = game.nextId;
-    pending = undefined;
-    if (!next || PAINTINGS[next].startsWith("data:")) return;
+    if (!next || PAINTINGS[next].startsWith("data:")) {
+      pending = undefined;
+      return;
+    }
+    // A guide or an album visit can finish loading without changing nextId.
+    if (pending?.getAttribute("src") === PAINTINGS[next]) return;
     pending = new Image();
     pending.src = PAINTINGS[next];
   }
-  const image = new Image();
-  image.onerror = () => {
-    if (opening) {
-      opening.textContent = "画卷没打开，点这里重试";
-      opening.onclick = () => {
-        opening.textContent = "正在展卷…";
-        image.src = PAINTINGS[game.art.id];
-      };
-    }
-  };
-  image.onload = () => {
-    opening?.remove();
+  firstPainting(PAINTINGS[game.art.id], (image) => {
     preload();
     const app = player(
       canvas.getContext("2d")!,
@@ -59,6 +51,7 @@ export function playBrowser(extensions?: {
             ? cached
             : new Image();
         const show = () => {
+          next.onload = next.onerror = null;
           ready(next);
           preload();
         };
@@ -121,6 +114,26 @@ export function playBrowser(extensions?: {
       if (document.hidden) interrupt();
     });
     window.addEventListener("blur", interrupt);
+  });
+}
+
+// Keep the first JPEG and retry handler out of the long-lived input closures.
+function firstPainting(src: string, ready: (img: HTMLImageElement) => void) {
+  const opening = document.getElementById("opening");
+  const image = new Image();
+  image.onerror = () => {
+    if (opening) {
+      opening.textContent = "画卷没打开，点这里重试";
+      opening.onclick = () => {
+        opening.textContent = "正在展卷…";
+        image.src = src;
+      };
+    }
   };
-  image.src = PAINTINGS[game.art.id];
+  image.onload = () => {
+    opening?.remove();
+    image.onload = image.onerror = null;
+    ready(image);
+  };
+  image.src = src;
 }

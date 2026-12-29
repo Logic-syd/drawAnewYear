@@ -6,13 +6,45 @@ import {
   readFileSync as read,
   writeFileSync as write,
   mkdirSync,
+  readdirSync,
+  unlinkSync,
+  rmdirSync,
 } from "node:fs";
 import { dirname } from "node:path";
 import { zipSync, unzipSync } from "fflate";
 
 const MiB = 1024 * 1024;
 const guideLimit = 1.75 * MiB;
+const stub = "// Artwork package. Loaded on demand by the main game.\n";
 const json = (data) => JSON.stringify(data, null, 2) + "\n";
+
+// Different JPEG sizes move paintings between packages. Remove only redundant
+// copies of known paintings in our generated folders, after the new copies exist.
+// Leave editor settings, user files and unrecognised folders alone.
+function pruneMovedArt(root, lookup) {
+  for (const dir of readdirSync(root, { withFileTypes: true })) {
+    if (!dir.isDirectory() || !/^silk\d{2}$/.test(dir.name)) continue;
+    const folder = root + "/" + dir.name + "/";
+    const entries = readdirSync(folder, { withFileTypes: true });
+    if (
+      !entries.some((e) => e.isFile() && e.name === "game.js") ||
+      read(folder + "game.js", "utf8") !== stub
+    )
+      continue;
+    for (const entry of entries) {
+      const id = /^([A-Z]\d\d)\.jpg$/.exec(entry.name)?.[1];
+      if (entry.isFile() && id && lookup[id] && lookup[id] !== dir.name)
+        unlinkSync(folder + entry.name);
+    }
+    if (
+      !Object.values(lookup).includes(dir.name) &&
+      readdirSync(folder).length === 1
+    ) {
+      unlinkSync(folder + "game.js");
+      rmdirSync(folder);
+    }
+  }
+}
 function groups(items) {
   const total = items.reduce((sum, i) => sum + i.bytes.length, 0);
   const sorted = items.slice().sort((a, b) => b.bytes.length - a.bytes.length);
@@ -107,7 +139,6 @@ export async function buildWechat({ dir, source, season, opt, licenses }) {
   };
   for (const bin of bins) {
     const root = "minigame/" + bin.name + "/";
-    const stub = "// Artwork package. Loaded on demand by the main game.\n";
     add(root + "game.js", stub);
     for (const a of bin.images) add(root + a.id + ".jpg", a.bytes);
     const bytes = bin.bytes + Buffer.byteLength(stub);
@@ -135,6 +166,7 @@ export async function buildWechat({ dir, source, season, opt, licenses }) {
     mkdirSync(dirname(out), { recursive: true });
     write(out, bytes);
   }
+  pruneMovedArt(dir + "/wechat/minigame", lookup);
   write(dir + "/mama-35-wechat.zip", data);
   write(dir + "/wechat-packages.json", json(manifest));
   console.log(

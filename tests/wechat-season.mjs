@@ -5,6 +5,7 @@ import {
   readFileSync as file,
   mkdirSync,
   mkdtempSync,
+  readdirSync,
   rmSync,
   writeFileSync as write,
 } from "node:fs";
@@ -59,6 +60,19 @@ for (const name of Object.keys(zip)) {
   );
   assert(file(join(dir, name)).equals(read(name)), name);
 }
+// A new allocation can leave an earlier copy of a painting in another
+// subpackage even though the clean ZIP is correct.
+assert.deepEqual(
+  readdirSync(join(dir, "minigame"), { recursive: true })
+    .map((name) => "minigame/" + name.replaceAll("\\", "/"))
+    .filter((name) =>
+      /^minigame\/silk\d+\/(?:[A-Z]\d\d\.jpg|game\.js)$/.test(name),
+    )
+    .sort(),
+  Object.keys(zip)
+    .filter((name) => name.startsWith("minigame/silk"))
+    .sort(),
+);
 for (const { name, root } of game.subpackages) {
   assert.equal(root, name + "/");
   const pkg = manifest.groups.find((b) => b.name === name);
@@ -518,6 +532,19 @@ async function all() {
       id + " " + full,
     );
     await v.bounds();
+    if (i === 0) {
+      await seen("滑动画面，放大细看");
+      const before = await v.data();
+      await p.evaluate(() => {
+        window.touch("Start", 175, 335);
+        window.touch("Move", 155, 310);
+      });
+      await seen(back);
+      await shot("painting-detail");
+      await p.evaluate(() => window.touch("Cancel"));
+      await seen(back);
+      assert.deepEqual(await v.data(), before);
+    }
     await tap(back);
     await seen("看原画  ⤢");
     if (i === 0) await shot("ordinary");

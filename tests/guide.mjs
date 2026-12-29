@@ -51,6 +51,17 @@ async function play(width, height, swipe) {
     });
   });
   await captureLabels(p);
+  // Count image allocations rather than requests. A cached URL can hide
+  // duplicate preloads when opening the guide over the first question.
+  await p.addInitScript(() => {
+    window.imageCount = 0;
+    window.Image = new Proxy(Image, {
+      construct(target, args) {
+        window.imageCount++;
+        return Reflect.construct(target, args);
+      },
+    });
+  });
   const press = (x, y) => p.touchscreen.tap(x, y);
   const read = (k) => p.evaluate((k) => localStorage.getItem(k), k);
   const { tap, seen, words, data, layout, bounds, dip } = drive(
@@ -73,6 +84,11 @@ async function play(width, height, swipe) {
   );
   checkPainting(await words(), "朱红外衫");
   await checkLessonArt(p);
+  assert.equal(
+    await p.evaluate(() => window.imageCount),
+    3,
+    "首题、下一题和教学各一张",
+  );
   const before = await data();
   assert(!before.best.T00);
   await snap("art");
@@ -125,6 +141,7 @@ async function play(width, height, swipe) {
   await seen("完全契合");
   await seen("99.2%");
   await seen("明 · 仇英 · 台北故宫博物院藏 · 局部");
+  for (const line of lesson.note.split("\n")) await seen(line);
   if (swipe) await p.waitForTimeout(1200);
   await snap("scored");
   assert.equal((await data()).saved.length, 0);
