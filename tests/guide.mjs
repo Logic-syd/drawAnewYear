@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, mkdirSync } from "node:fs";
 import { chromium } from "playwright-core";
-import { checkPainting, drive } from "./festival-driver.mjs";
+import { captureLabels, checkPainting, drive } from "./festival-driver.mjs";
 import { rootDir, progressKey, season } from "./season-deck.mjs";
 const browser = await chromium.launch({
   executablePath: process.env.CHROME || "/usr/bin/chromium",
@@ -29,38 +29,7 @@ async function play(width, height, swipe) {
       contentType: part.endsWith(".jpg") ? "image/jpeg" : "text/html",
     });
   });
-  await p.addInitScript(() => {
-    const proto = CanvasRenderingContext2D.prototype,
-      reset = proto.setTransform,
-      paint = proto.fillText,
-      draw = proto.drawImage;
-    window.lines = {};
-    proto.setTransform = function (...a) {
-      if (this.canvas.isConnected) window.lines = {};
-      return reset.apply(this, a);
-    };
-    proto.fillText = function (t, x, y, ...a) {
-      if (this.canvas.isConnected) {
-        const m = this.getTransform(),
-          pt = m.transformPoint({ x, y });
-        window.lines[t] = {
-          x: pt.x / devicePixelRatio,
-          y: pt.y / devicePixelRatio,
-          w: Math.abs((this.measureText(t).width * m.a) / devicePixelRatio),
-        };
-      }
-      return paint.call(this, t, x, y, ...a);
-    };
-    proto.drawImage = function (image, ...a) {
-      if (
-        this.canvas.isConnected &&
-        image instanceof HTMLImageElement &&
-        a.length === 8
-      )
-        window.painting = a;
-      return draw.call(this, image, ...a);
-    };
-  });
+  await captureLabels(p);
   const press = (x, y) => p.touchscreen.tap(x, y);
   const read = (k) => p.evaluate((k) => localStorage.getItem(k), k);
   const { tap, seen, words, data, layout, bounds, dip } = drive(

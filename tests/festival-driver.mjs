@@ -110,3 +110,38 @@ export function drive(p, out, press, read) {
     cal: async () => JSON.parse(await read(dayKey)),
   };
 }
+
+export async function captureLabels(p) {
+  await p.addInitScript(() => {
+    const proto = CanvasRenderingContext2D.prototype,
+      reset = proto.setTransform,
+      paint = proto.fillText,
+      draw = proto.drawImage;
+    window.lines = {};
+    proto.setTransform = function (...a) {
+      if (this.canvas.isConnected) window.lines = {};
+      return reset.apply(this, a);
+    };
+    proto.fillText = function (t, x, y, ...a) {
+      if (this.canvas.isConnected) {
+        const m = this.getTransform(),
+          pt = m.transformPoint({ x, y });
+        window.lines[t] = {
+          x: pt.x / devicePixelRatio,
+          y: pt.y / devicePixelRatio,
+          w: Math.abs((this.measureText(t).width * m.a) / devicePixelRatio),
+        };
+      }
+      return paint.call(this, t, x, y, ...a);
+    };
+    proto.drawImage = function (image, ...a) {
+      if (
+        this.canvas.isConnected &&
+        image instanceof HTMLImageElement &&
+        a.length === 8
+      )
+        window.painting = a;
+      return draw.call(this, image, ...a);
+    };
+  });
+}
