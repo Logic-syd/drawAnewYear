@@ -97,7 +97,8 @@ export function player(
     loading = false,
     failed = false;
   let choosing = !cloak;
-  const previews = new Map<string, CanvasImageSource>([[g.art.id, img]]);
+  const previews = new Map<string, CanvasImageSource>();
+  if (!cloak) previews.set(g.art.id, img);
   function choose(index: number, advance = false) {
     choosing = false;
     if (g.theme === index && !advance) return;
