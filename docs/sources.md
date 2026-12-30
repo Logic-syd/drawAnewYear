@@ -64,9 +64,9 @@
 
 教学用图 `cloak/T00.jpg` 为明代仇英[《汉宫春晓图》卷](https://digitalarchive.npm.gov.tw/Collection/Detail/3672?dep=P)中画像一段，台北故宫博物院藏，故畫001038。教学单独收藏，未计入网页 50 题和微信 35 题。
 
-取色依据为「年味家具_02_明代节庆与雅集.zip」中的「04_仇英·汉宫春晓图.jpg」。[供图同版](https://commons.wikimedia.org/wiki/File:Qiu_Ying_Spring_morning_in_the_Han_palace.jpg)全卷 9814 × 500 像素，以左上角为原点，女子红袖 (1763, 154) 取色为 `#DE412E`。保留该目标色和教学配方，显示图的扫描与压缩色差不参与评分。
+调色和显示现在使用同一份高清扫描。以 `cloak/T00.jpg` 左上角为原点，取红袖 (181, 393) 周围 25 × 25 像素（横坐标 169～193，纵坐标 381～405）的各通道中位数，得到 `#C2332D`。提示圈与取色区同心。旧教学曾取自[另一版扫描](https://commons.wikimedia.org/wiki/File:Qiu_Ying_Spring_morning_in_the_Han_palace.jpg)的 (1763, 154)，`#DE412E` 仅用于校验已经收藏的旧教学色卡。
 
-显示用图取自[高清公版扫描](https://commons.wikimedia.org/wiki/File:Spring_Morning_in_the_Han_Palace.jpg)（52680 × 2683，PD-scan / PD-old-100）的[1600 像素高分片](https://github.com/climb0516/qianli-jiangshan/tree/83ccff1d94b2b92a6c075deb64cac4aacde2d4cd/tiles/hangong/h1600)。在 `005.jpg` 和 `006.jpg` 中分别从 (268, 83) 和 (1, 83) 读取 757 × 944 和 69 × 944 像素，跳过相邻分片的重复列。两段按原像素顺序组成 826 × 944 的题图，使用 JPEG 4:4:4、质量 90。红袖位置约为 (266, 410)，提示圈落在衣身 (222, 456)。首屏和调色小图共用取景框 (90, 141, 720, 710)，首屏按屏幕比例向外展开。
+显示用图取自[高清公版扫描](https://commons.wikimedia.org/wiki/File:Spring_Morning_in_the_Han_Palace.jpg)（52680 × 2683，PD-scan / PD-old-100）的[1600 像素高分片](https://github.com/climb0516/qianli-jiangshan/tree/83ccff1d94b2b92a6c075deb64cac4aacde2d4cd/tiles/hangong/h1600)。在 `005.jpg` 和 `006.jpg` 中分别从 (268, 83) 和 (1, 83) 读取 757 × 944 和 69 × 944 像素，跳过相邻分片的重复列。两段按原像素顺序组成 826 × 944 的题图，使用 JPEG 4:4:4、质量 90。首屏和调色小图共用取景框 (90, 141, 720, 710)，首屏按屏幕比例向外展开。
 
 ## 妈妈的新衣 · 看画与结算
 

@@ -536,7 +536,12 @@ export function player(
     }
     if (g.resumeMix) {
       const previous = g.previousVerdict;
-      if (previous) {
+      const next = g.mixed && !mixing.active && g.previewTap?.(i);
+      if (next) {
+        text("试添" + pigments[i], 42, 173, 13, soft, true, true);
+        path("M76 173 L91 173 M86 168 L91 173 L86 178", "", soft, 1.5);
+        box(100, 164, 46, 18, 5, next, "#966e4080");
+      } else if (previous) {
         const hint = eligible(previous.rating)
           ? "已达标"
           : colorHint(g.part.color, previous.color);
@@ -682,6 +687,27 @@ export function player(
   }
   function paintDish() {
     mixing.paint(c);
+    // Keep the Studio reference intact. Overlap the right side of the
+    // dry brush with the scored colour, clear of the dish's wet tip.
+    const mixed = g.resumeMix && g.mixed;
+    if (mixed) {
+      at(
+        54,
+        85,
+        1,
+        () => {
+          path(
+            "M0 -29 L32 -28 L47 -29 L38 -25 L51 -25 L48 -18 L51 -14 L49 -3 L52 1 L48 6 L50 14 L46 15 L47 21 L35 21 L44 23 L22 24 L28 26 L0 26 Z",
+            mixed,
+          );
+          oval(53, -15, 2, 1.7, mixed);
+        },
+        -0.085,
+      );
+      box(4, 126, 100, 26, 0, paper);
+      text("原色", 28, 139, 14, "#1e4946", true, true);
+      text("我的", 81, 139, 14, "#1e4946", true, true);
+    }
     // A short brush reveal only on the reference. The shared mixer, which
     // is also used to verify solutions in Studio, stays untouched.
     const right = 110 * motion.sampleWidth;
@@ -779,8 +805,17 @@ export function player(
         14,
         soft,
       );
-      box(23, 272, 132, 34, 8, g.part.color, "#684d2633");
-      box(195, 272, 132, 34, 8, color, "#684d2633");
+      if (g.resumeMix) {
+        c.save();
+        box(9, 272, 332, 34, 8, g.part.color, "#684d2633");
+        c.clip();
+        c.fillStyle = color;
+        c.fillRect(175, 272, 166, 34);
+        c.restore();
+      } else {
+        box(23, 272, 132, 34, 8, g.part.color, "#684d2633");
+        box(195, 272, 132, 34, 8, color, "#684d2633");
+      }
       if (eligible(rating)) {
         const inAlbum = g.collected || (!!festival && g.hasSaved(scene.id));
         box(91, 316, 168, 37, 18, inAlbum ? "#e4ece4" : "#20594f");
@@ -1080,7 +1115,15 @@ export function player(
         text("初 试 丹 青", 175, 116, 17, "#f8d695", true, true);
         at(175, 133, 0.96, () => drawPiece(c, lesson.piece!, color));
         text("你的第一件朱红外衫", 175, 392, 20, ink, true, true);
-        text("朱砂 · 蛤粉", 175, 424, 15, soft, true, true);
+        text(
+          guide.card.counts[4] ? "朱砂 · 蛤粉 · 胭脂" : "朱砂 · 蛤粉",
+          175,
+          424,
+          15,
+          soft,
+          true,
+          true,
+        );
       } else if (!entries.length) {
         text("等你来收下第一抹中国色", 175, 204, 19, ink, true, true);
         text("契合度达到 99% 后，点「收入丹青谱」", 175, 241, 15, soft);

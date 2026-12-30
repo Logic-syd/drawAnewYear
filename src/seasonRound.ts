@@ -13,6 +13,7 @@ export type PlaySession = Game & {
   readonly canResume?: boolean;
   readonly previousVerdict?: Recipe;
   resumeMix?(): boolean;
+  previewTap?(i: number): string | null;
   readonly challenge?: Challenge;
   readonly held?: boolean;
   enterChallenge?(challenge: Challenge): boolean;
