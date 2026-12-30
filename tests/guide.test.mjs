@@ -37,8 +37,9 @@ test("画作介绍覆盖两版及教学，保留约年、推测和待考", () =>
 function follow(swipe) {
   const g = new Tutorial();
   const dish = new Mixing(g);
-  const steps = [0, 0, 6, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0];
+  const steps = [0, 0, 0, 0, 6, 4, 4, 4];
   const expected = Array(8).fill(0);
+  const path = [];
   for (const [n, pigment] of steps.entries()) {
     const step = guideStep(g);
     assert.equal(step.pigment, pigment);
@@ -48,14 +49,17 @@ function follow(swipe) {
     dish.begin({ x: 180, y: 101 });
     if (swipe(n)) dish.move({ x: 303, y: 101 });
     dish.end();
+    path.push(score(g.part.color, g.mixed));
     expected[pigment]++;
     assert.deepEqual(g.counts, expected);
     assert.deepEqual(g.strokesByPigment, expected);
   }
+  assert(Math.min(...path) >= 95);
+  assert.deepEqual(path.slice(-3), [96.2, 98, 99.6]);
   assert.equal(guideStep(g).pigment, -1);
   g.confirm();
-  assert.equal(g.result.rating, 99.2);
-  assert.deepEqual(g.result.counts, [9, 0, 0, 0, 0, 0, 4, 0]);
+  assert.equal(g.result.rating, 99.6);
+  assert.deepEqual(g.result.counts, [4, 0, 0, 0, 3, 0, 1, 0]);
   assert.equal(
     g.strokesByPigment.reduce((a, b) => a + b),
     0,
@@ -63,15 +67,15 @@ function follow(swipe) {
   return g.result;
 }
 
-test("仇英红衫 · 六笔以内无捷径，点、划和混用均为朱砂两笔、蛤粉四笔、朱砂七笔", () => {
+test("仇英红衫 · 六笔以内无捷径，点、划和混用均为朱砂四笔、蛤粉一笔、胭脂三笔", () => {
   let best = 0;
   for (const { hex } of mixtures(strokeWindow.min - 1))
     best = Math.max(best, score(lesson.parts[0].color, hex));
-  assert.equal(best, 98.1);
+  assert.equal(best, 98.8);
   const tapped = follow(() => false);
-  for (let mode = 1; mode < 64; mode++)
+  for (let mode = 1; mode < 256; mode++)
     assert.deepEqual(
-      follow((n) => mode & (1 << (n % 6))),
+      follow((n) => mode & (1 << n)),
       tapped,
     );
 });
@@ -88,14 +92,16 @@ test("引导根据实际落笔更新，滑动取消后回到前一步", () => {
   assert(!g.canSubmit);
   m.begin({ x: 180, y: 101 });
   m.end();
-  const second = guideStep(g);
+  g.add(0);
+  g.add(0);
+  const third = guideStep(g);
   m.begin({ x: 180, y: 101 });
   m.move({ x: 305, y: 101 });
   assert.equal(guideStep(g).pigment, 6);
   m.end(true);
-  assert.deepEqual(guideStep(g), second);
-  assert.equal(g.counts[0], 1);
-  assert.equal(g.strokesByPigment[0], 1);
+  assert.deepEqual(guideStep(g), third);
+  assert.equal(g.counts[0], 3);
+  assert.equal(g.strokesByPigment[0], 3);
 });
 test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可继续", () => {
   let raw = "";
@@ -111,6 +117,14 @@ test("教学收藏可重开，跳过不抹掉色卡，损坏和无存储均可�
   assert.deepEqual(secondTab.card, result);
   new GuideProgress(store).finish();
   assert.deepEqual(new GuideProgress(store).card, result);
+  const old = {
+    ...result,
+    counts: [9, 0, 0, 0, 0, 0, 4, 0],
+    color: "#DC4331",
+    rating: 99.2,
+  };
+  raw = JSON.stringify({ saved: [old] });
+  assert.deepEqual(new GuideProgress(store).card, old);
   raw = JSON.stringify({ saved: [{ ...result, rating: 100 }] });
   assert(!new GuideProgress(store).card);
   const fail = () => {

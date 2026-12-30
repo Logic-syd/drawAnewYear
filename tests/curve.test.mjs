@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { colors, lab, mix as original } from "../src/core.ts";
+import { colors, lab, mix as original, score } from "../src/core.ts";
 import { previewEngine } from "../mixing/profile.mjs";
 import { decks, enumerate, teaching } from "../mixing/decks.mjs";
 import { measure, stress, trace } from "../mixing/paths.mjs";
@@ -63,7 +63,14 @@ test("调色 0.2 · 连续六笔蛤粉提亮、墨压暗，教学照常收藏", 
     }
   }
   const game = new Tutorial();
-  for (const i of teaching) game.add(i);
+  const path = [];
+  for (const i of teaching) {
+    game.add(i);
+    path.push(score(game.part.color, game.mixed));
+  }
+  assert(Math.min(...path) >= 93);
+  assert.deepEqual(path.slice(-3), [95.8, 97.6, 99.6]);
+  enumerate(6, (steps) => assert(score(game.part.color, mix(steps)) < 99));
   game.confirm();
   assert.equal(game.result.color, mix(teaching));
   assert(game.result.rating >= 99);
@@ -87,10 +94,15 @@ test("调色 0.2 · 一次落笔只加一份，取消、满碟稀释、百笔溢
     const i = n % 8;
     const before = g.mixed,
       counts = g.counts.slice();
+    const predicted = g.previewTap(i);
+    assert.deepEqual(g.counts, counts);
+    assert.equal(g.mixed, before);
     dab(i, true);
     assert.equal(g.mixed, before);
     assert.deepEqual(g.counts, counts);
     dab(i);
+    if (n < 99) assert.equal(g.mixed, predicted);
+    else assert.equal(predicted, null);
     steps.push(i);
     assert.equal(
       g.strokesByPigment.reduce((a, b) => a + b),

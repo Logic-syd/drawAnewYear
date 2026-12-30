@@ -637,27 +637,27 @@ async function tutorial() {
   await v.bounds();
   await shot("guide-first");
   await tap("点击调色");
-  await seen("先蘸朱砂，在碟里轻点两下");
+  await seen("先蘸朱砂，在碟里轻点四下");
   await tap("朱砂");
-  await seen("在碟里轻点两下");
+  await seen("在碟里轻点四下");
   await seen("每笔一份，长短都一样");
   const selected = await v.words();
   assert(!selected["1"]);
   await v.bounds();
   await swipe(v);
-  await seen("再轻点一下");
+  await seen("再轻点三下");
   assert(!(await v.words())["每笔一份，长短都一样"]);
-  await v.dip();
-  await seen("换蛤粉，在碟里轻点四下");
+  for (let i = 0; i < 3; i++) await v.dip();
+  await seen("换蛤粉，在碟里轻点一下");
   await tap("蛤粉");
-  await seen("在碟里轻点四下");
-  for (let i = 0; i < 4; i++) await v.dip();
-  await seen("再蘸朱砂，在碟里轻点七下");
-  await tap("朱砂");
-  await seen("在碟里轻点七下");
-  for (let i = 0; i < 7; i++) await v.dip();
+  await seen("在碟里轻点一下");
+  await v.dip();
+  await seen("换胭脂，在碟里轻点三下");
+  await tap("胭脂");
+  await seen("在碟里轻点三下");
+  for (let i = 0; i < 3; i++) await v.dip();
   await tap("给妈妈瞧瞧");
-  await seen("99.2%");
+  await seen("99.6%");
   // The WeChat menu always invites friends to the parked regular question.
   // Check the JPEG drawn into the cover, not just its title and link.
   const { message, sources } = await p.evaluate(() => {
@@ -690,7 +690,7 @@ async function tutorial() {
   const saved = JSON.parse(resumed[key + ".guide"]).saved;
   assert.deepEqual(
     saved.map(({ id, rating }) => [id, rating]),
-    [["T00", 99.2]],
+    [["T00", 99.6]],
   );
   await p.close();
   const again = await run({ initial: resumed, returning: false });
