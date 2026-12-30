@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync as read } from "node:fs";
 import { chromium } from "playwright-core";
 import { edition, friends } from "../cloak/friends50.mjs";
+import { lesson } from "../src/guide.ts";
 import { teaching } from "../mixing/decks.mjs";
 import { pigments } from "../src/core.ts";
 import { captureLabels, checkPainting, drive } from "./festival-driver.mjs";
@@ -67,11 +68,48 @@ try {
   for (const sign of [1, -1, 1])
     await p.mouse.move(x + sign * 70 * k, y, { steps: 3 });
   await p.mouse.up();
-  await seen("再轻点一下");
+  await seen("再轻点三下");
   await tap("重调");
+  // Sample the rendered canvas, not just the saved formula. The brush
+  // compares both colours even while the wet tip is still animating.
+  const { x: cx, y: cy, k: scale } = await layout();
+  async function pixels(points, expected) {
+    const actual = await p.evaluate(
+      ({ cx, cy, scale, points }) => {
+        const c = document.querySelector("canvas").getContext("2d");
+        return points.map(([u, v]) => {
+          const rgba = c.getImageData(
+            (cx + (u - 241) * scale) * devicePixelRatio,
+            (cy + (v - 101) * scale) * devicePixelRatio,
+            1,
+            1,
+          ).data;
+          return (
+            "#" +
+            Array.from(rgba.slice(0, 3), (v) => v.toString(16).padStart(2, "0"))
+              .join("")
+              .toUpperCase()
+          );
+        });
+      },
+      { cx, cy, scale, points },
+    );
+    assert.deepEqual(actual, expected);
+  }
+  const sample = [
+    [29, 85],
+    [79, 85],
+  ];
+  const result = [
+    [167, 289],
+    [183, 289],
+  ];
+  const reds = [lesson.parts[0].color, audit.tutorial.color];
   await paint(teaching);
+  await pixels(sample, reds);
   await tap("给妈妈瞧瞧");
   await seen(audit.tutorial.score.toFixed(1) + "%");
+  await pixels(result, reds);
   await tap("收入丹青谱");
   await seen("已收入丹青谱");
   assert.equal(
@@ -104,9 +142,15 @@ try {
       assert((await state()).best[id].rating < 99);
       await tap("接着调");
     }
-    await paint(steps.slice(-1));
+    const target = card.parts[0].color;
+    await tap(pigments[steps.at(-1)]);
+    await seen("试添" + pigments[steps.at(-1)]);
+    await pixels([[123, 173]], [hex]);
+    await p.touchscreen.tap(cx, cy);
+    await pixels(sample, [target, hex]);
     await tap("给妈妈瞧瞧");
     await seen(score.toFixed(1) + "%");
+    await pixels(result, [target, hex]);
     await tap("收入丹青谱");
     await seen("已收入丹青谱");
     const { saved, best } = await state();

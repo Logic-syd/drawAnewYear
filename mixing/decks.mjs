@@ -23,7 +23,7 @@ export const decks = {
   wechat: season,
   friends,
 };
-export const teaching = [0, 0, 6, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0];
+export const teaching = [0, 0, 0, 0, 6, 4, 4, 4];
 
 // The visitor borrows the array. Copy it only when saving a witness.
 export function enumerate(limit, visit) {

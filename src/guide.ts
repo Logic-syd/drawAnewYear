@@ -16,12 +16,12 @@ export const lesson: Order = {
   parts: [
     {
       name: "朱红外衫",
-      // Colour from the original study. Coordinates follow the display scan.
-      color: "#DE412E",
-      x: 222,
-      y: 456,
-      sample: [266, 410],
-      r: 38,
+      // Median RGB of the 25×25 red sleeve patch in cloak/T00.jpg.
+      color: "#C2332D",
+      x: 181,
+      y: 393,
+      sample: [181, 393],
+      r: 28,
     },
   ],
   measuredOpening: true,
@@ -64,9 +64,17 @@ export class GuideProgress {
       const data = this.storage.read();
       this.first = !data;
       if (data && data !== "1") {
-        this.card ??= new Game({ read: () => data, write() {} }, [
-          lesson,
-        ]).saved[0];
+        // Old keepsakes used the earlier scan. Validate against that
+        // target only on read, never for a new attempt.
+        const store = { read: () => data, write() {} };
+        this.card ??=
+          new Game(store, [lesson]).saved[0] ??
+          new Game(store, [
+            {
+              ...lesson,
+              parts: [{ ...lesson.parts[0], color: "#DE412E" }],
+            },
+          ]).saved[0];
       }
     } catch {
       /* No persistent storage available. */
@@ -87,12 +95,12 @@ export class GuideProgress {
   }
 }
 
-// A little vermilion, lighten with shell white, then bring the red back.
-// Cumulative targets: two red strokes, four white, then seven more red.
+// Build a red base before adding white. Each successive touch of rouge
+// closes the remaining gap in both the regular and experimental mixers.
 const stages = [
-  [0, 2],
-  [6, 4],
-  [0, 9],
+  [0, 4, "先蘸朱砂"],
+  [6, 1, "换蛤粉"],
+  [4, 3, "换胭脂"],
 ] as const;
 export function guideStep(game: Game) {
   const phase = stages.findIndex(([i, n]) => game.counts[i] < n);
@@ -101,19 +109,19 @@ export function guideStep(game: Game) {
       pigment: -1,
       pick: "",
       action: "调好啦，给妈妈瞧瞧！",
-      quote: "这件红衫，和画里那件像不像？",
+      quote: "两抹红快连成一片了！",
     };
-  const [pigment, amount] = stages[phase],
+  const [pigment, amount, instruction] = stages[phase],
     left = amount - game.counts[pigment];
-  const touches = game.strokesByPigment.reduce((n, x) => n + x, 0);
-  const start = phase === 2 ? stages[0][1] : 0;
-  const taps = "轻点" + "零一两三四五六七"[left] + "下";
-  const action = (game.counts[pigment] === start ? "在碟里" : "再") + taps;
-  const pick = ["先蘸朱砂", "换蛤粉", "再蘸朱砂"][phase] + "，" + action;
+  const taps = "轻点" + "零一两三四"[left] + "下";
+  const action = (left === amount ? "在碟里" : "再") + taps;
+  const pick = instruction + "，" + action;
   const quote = [
-    touches ? "瞧，衣裳跟着变色了！" : "就是这抹红！咱们也调一碟。",
-    game.counts[6] ? "看，添了白，红色就浅了。" : "先别急，试试往红里加点白。",
-    "比比两边，是不是还差点红？",
+    game.counts[0]
+      ? "多攒点朱砂，待会儿加白才不会太浅。"
+      : "先用朱砂打底，调出红衫的颜色。",
+    "瞧左边，咱们的红还暗了点。",
+    left === 1 ? "就差一点了，再添一笔胭脂。" : "有点偏橙，添点胭脂往回收。",
   ][phase];
   return { pigment, pick, action, quote };
 }

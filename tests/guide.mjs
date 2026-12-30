@@ -93,8 +93,8 @@ async function play(width, height, swipe) {
   assert(!before.best.T00);
   await snap("art");
   await tap("点击调色");
-  const first = "先蘸朱砂，在碟里轻点两下";
-  const white = "换蛤粉，在碟里轻点四下";
+  const first = "先蘸朱砂，在碟里轻点四下";
+  const white = "换蛤粉，在碟里轻点一下";
   await seen(first);
   await seen("目标色");
   await seen("先选一种颜料");
@@ -104,10 +104,10 @@ async function play(width, height, swipe) {
   await dip();
   assert((await words())["先选一种颜料"]);
   await tap("朱砂");
-  await seen("在碟里轻点两下");
+  await seen("在碟里轻点四下");
   await seen("每笔一份，长短都一样");
   const selected = await words();
-  assert(selected["每笔一份，长短都一样"].y < selected["在碟里轻点两下"].y);
+  assert(selected["每笔一份，长短都一样"].y < selected["在碟里轻点四下"].y);
   assert(!selected["1"]);
   await snap("selected");
   const { x, y, k } = await layout();
@@ -119,7 +119,7 @@ async function play(width, height, swipe) {
   };
   const mark = swipe ? drag : dip;
   await mark();
-  await seen("再轻点一下");
+  await seen("再轻点三下");
   assert(!(await words())["每笔一份，长短都一样"]);
   await tap("给妈妈瞧瞧");
   assert.deepEqual(await data(), before);
@@ -127,9 +127,9 @@ async function play(width, height, swipe) {
   await seen("先选一种颜料");
   assert(!(await words())["1"]);
   for (const [color, n, pick, action] of [
-    ["朱砂", 2, first, "在碟里轻点两下"],
-    ["蛤粉", 4, white, "在碟里轻点四下"],
-    ["朱砂", 7, "再蘸朱砂，在碟里轻点七下", "在碟里轻点七下"],
+    ["朱砂", 4, first, "在碟里轻点四下"],
+    ["蛤粉", 1, white, "在碟里轻点一下"],
+    ["胭脂", 3, "换胭脂，在碟里轻点三下", "在碟里轻点三下"],
   ]) {
     await seen(pick);
     await tap(color);
@@ -139,7 +139,7 @@ async function play(width, height, swipe) {
   }
   await tap("给妈妈瞧瞧");
   await seen("完全契合");
-  await seen("99.2%");
+  await seen("99.6%");
   await seen("明 · 仇英 · 台北故宫博物院藏 · 局部");
   for (const line of lesson.note.split("\n")) await seen(line);
   if (swipe) await p.waitForTimeout(1200);
@@ -170,7 +170,7 @@ async function play(width, height, swipe) {
   await seen("点这里，或来回涂");
   await dip();
   await tap("丹青谱");
-  await seen("汉宫春晓 · 99.2%");
+  await seen("汉宫春晓 · 99.6%");
   await snap("book");
   await tap("调色教学  ›");
   await seen("点击调色");
@@ -185,7 +185,7 @@ async function play(width, height, swipe) {
   checkPainting(await words(), garment((await data()).id));
   assert((await words())["1 / " + season.length]);
   await tap("丹青谱");
-  await seen("汉宫春晓 · 99.2%");
+  await seen("汉宫春晓 · 99.6%");
   await p.close();
   console.log(width, height, "新手引导、收藏、下一题、点画调色和重启通过");
 }

@@ -67,6 +67,9 @@ test("接着调 · 黛蓝补服再添一笔石绿，点、短划、长划均从 
     assert.deepEqual(g.counts, r.counts);
     assert.deepEqual(g.strokesByPigment, [0, 0, 6, 1, 4, 0, 2, 0]);
     assert(g.canAdvance);
+    const preview = g.previewTap(2);
+    assert.equal(g.previewTap(6), mix([...recipe, 6]));
+    assert.equal(g.mixed, r.color);
     stroke(m, 2, travel, 1, true);
     assert.equal(g.mixed, r.color);
     assert.deepEqual(g.counts, r.counts);
@@ -74,6 +77,7 @@ test("接着调 · 黛蓝补服再添一笔石绿，点、短划、长划均从 
     stroke(m, 2, travel);
     assert.deepEqual(g.counts, r.counts.with(2, 7));
     assert.deepEqual(g.strokesByPigment, g.counts);
+    assert.equal(g.mixed, preview);
     assert.equal(g.mixed, mix([...recipe, 2]));
     g.confirm();
     assert.equal(g.result.rating, 99.1);
