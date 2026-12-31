@@ -1,3 +1,4 @@
+import { silkSheen, silkTones } from "./silk.ts";
 import { brush, type Ctx } from "./brush.ts";
 import { hairpiece, flowerPin, ribbonKnot } from "./jewels.ts";
 import { apron, skirtEdge, brocadeHem } from "./skirts.ts";
@@ -91,13 +92,7 @@ function garment(c: Ctx, color: string) {
   const { oval, at, path } = brush(c);
   const edge = "#a06b2c",
     thread = "#f2cb77";
-  function silk(d: string, x: number, w: number, stops: [number, string][]) {
-    path(d);
-    const g = c.createLinearGradient(x, 0, x + w, 0);
-    for (const [t, col] of stops) g.addColorStop(t, col);
-    c.fillStyle = g;
-    c.fill();
-  }
+  const tone = silkTones(color);
   function flower(x: number, y: number, k: number) {
     at(
       x,
@@ -146,24 +141,29 @@ function garment(c: Ctx, color: string) {
     c.shadowColor = "transparent";
     c.save();
     c.clip();
-    silk(cut, 0, 98, [
-      [0, "#39131144"],
-      [0.09, "#fef4d008"],
-      [0.21, "#ffffff2e"],
-      [0.38, "#fffadc00"],
-      [0.51, "#35112932"],
-      [0.61, "#fff2e219"],
-      [0.78, "#3b151637"],
-      [0.94, "#67231a21"],
-      [1, "#fff3d735"],
-    ]);
+    silkSheen(
+      c,
+      tone,
+      [0, 0, 98, 0],
+      [
+        [0, -12],
+        [0.09, 1],
+        [0.21, 9],
+        [0.38, 0],
+        [0.51, -9],
+        [0.61, 6],
+        [0.78, -9],
+        [0.94, -4],
+        [1, 10],
+      ],
+    );
     path(
       "M30 54 Q24 124 39 212 Q14 136 30 54 M48 62 Q49 148 80 206 Q43 172 48 62",
-      "#361b212a",
+      tone(-10),
     );
     path(
       "M33 59 Q29 135 52 209 L43 211 Q27 138 33 59 M52 64 Q63 143 96 190 L87 193 Q57 130 52 64",
-      "#fff9ec28",
+      tone(10),
     );
     path(
       "M8 87 Q8 137 17 207 M46 127 Q50 179 69 202 M63 142 L76 186",
