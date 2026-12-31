@@ -1,7 +1,7 @@
 import { displayOrder, drawPiece, verdict } from "./cloak.ts";
 import { effects, type Cue } from "./effects.ts";
 import { GuideProgress, Tutorial, guideStep, lesson } from "./guide.ts";
-import { paintingFirst, paintingLens } from "./observation.ts";
+import { originalLayout, paintingFirst, paintingLens } from "./observation.ts";
 import { paintingCredit } from "./paintingCredits.ts";
 import { Mixing } from "./mixing.ts";
 import {
@@ -174,7 +174,8 @@ export function player(
     ratio = 1,
     open = false;
   let inspecting:
-    { x: number; y: number; point?: { x: number; y: number } } | undefined;
+    | { x: number; y: number; point?: { x: number; y: number }; side?: 1 | -1 }
+    | undefined;
   const { path, at, box, oval, text } = brush(c);
   // Only repaint the moving section. Finish with one clean frame so the
   // shadows and fine borders match a static view on every pixel density.
@@ -1307,7 +1308,6 @@ export function player(
     }
     render(open ? null : g.fills);
     if (open) {
-      const { w, h } = g.art;
       const credit = cloak ? paintingCredit(g.art.id) : undefined;
       const lines: string[] = [];
       const available = width - 30;
@@ -1317,17 +1317,10 @@ export function player(
           lines.push(credit.byline, credit.collection);
         else lines.push(credit.full);
       }
-      const pictureHeight = height - 54 - 22 * lines.length;
-      const s = Math.min(available / w, (pictureHeight - 30) / h);
-      c.drawImage(
-        cloak ? img : layer.canvas,
-        (width - w * s) / 2,
-        (pictureHeight - h * s) / 2,
-        w * s,
-        h * s,
-      );
+      const view = originalLayout(g.art, width, height, lines.length);
+      const { left, top, w, h, titleY } = view;
+      c.drawImage(cloak ? img : layer.canvas, left, top, w, h);
       const imageLabel = "《" + g.art.title + "》原图　点按返回";
-      const titleY = pictureHeight + 20;
       text(
         imageLabel,
         width / 2,
@@ -1349,34 +1342,26 @@ export function player(
           available,
         ),
       );
-      if (credit && s < 0.9 && pictureHeight >= 200) {
+      if (credit && view.canZoom) {
         text(
           "滑动画面，放大细看",
           width / 2,
-          height - 13,
+          titleY + 22 * lines.length + 20,
           12,
           milk,
           false,
           true,
         );
-        hit(
-          (width - w * s) / 2,
-          (pictureHeight - h * s) / 2,
-          w * s,
-          h * s,
-          (x, y) => {
-            inspecting = { x, y };
-          },
-        );
+        hit(left, top, w, h, (x, y) => {
+          inspecting = { x, y };
+        });
         if (inspecting?.point)
-          paintingLens(
+          inspecting.side = paintingLens(
             c,
             img,
-            g.art,
-            width,
-            pictureHeight,
-            s,
+            view,
             inspecting.point,
+            inspecting.side,
           );
       }
       hit(0, 0, width, height, () => (open = false));
