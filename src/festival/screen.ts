@@ -7,6 +7,7 @@ import type { TrialActions } from "../trial/log.ts";
 import {
   Daybook,
   type CalendarState,
+  type Stamp,
   type Challenge,
   type Invitation,
   dateWord,
@@ -32,6 +33,9 @@ type Hooks = {
   photo: (id: string, done: (image?: CanvasImageSource) => void) => void;
 };
 type ShareResult = Pick<Recipe, "id" | "rating" | "color">;
+function stampResult({ id, color, score }: Stamp): ShareResult {
+  return { id, color, rating: score / 10 };
+}
 type SharePage = {
   kind: "share";
   card: Card;
@@ -422,6 +426,11 @@ export class Festival {
         ? cal.art
         : this.deck.find((a) => a.id === page.request.id);
       const saved = this.game.saved.find((r) => r.id === art?.id);
+      // A later round can enter the album without beating the day's best.
+      const today =
+        daily && cal.stamp && cal.stamp.id === art?.id
+          ? stampResult(cal.stamp)
+          : undefined;
       const name = art?.parts[0]?.name;
       const dye = art?.parts[0].color ?? "#fff9ed";
       const line = daily
@@ -437,8 +446,7 @@ export class Festival {
           drawPiece(
             c,
             art.piece ?? art.id,
-            saved?.color ??
-              (cal.stamp?.id === art.id && daily ? cal.stamp!.color : dye),
+            today?.color ?? saved?.color ?? dye,
           ),
         );
         const title = "《" + art.title + "》";
@@ -518,7 +526,7 @@ export class Festival {
           text(stampWords[s.day % 7], x, 374, 19, fg, true, true);
           tap(x - 21, 348, 42, 76, () =>
             this.showCard(
-              { id: s.id, color: s.color, rating: s.score / 10 },
+              stampResult(s),
               undefined,
               undefined,
               dateWord(s.day),
@@ -565,7 +573,7 @@ export class Festival {
           if (!art) {
             this.close();
             this.hooks?.book();
-          } else if (saved) this.showCard(saved);
+          } else if (saved) this.showCard(today ?? saved);
           else this.start({ kind: "daily", day: cal.day, id: art.id });
         },
         true,

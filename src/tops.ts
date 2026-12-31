@@ -1,18 +1,19 @@
+import { silkSheen, silkTones } from "./silk.ts";
 import { brush, type Ctx } from "./brush.ts";
 
 const bronze = "#945629",
   gilt = "#f7cb75",
   flax = "#fff2cc";
 
-// Each piece has a solid dye layer. The translucent weave and the gold
+// Each piece has a solid dye layer. The relative shading and the gold
 // embroidery are kept separate so the same drawing works for white or ink.
 function textile(
   c: Ctx,
   cut: string,
   color: string,
   axis: [number, number, number, number],
-  stops: [number, string][],
-  detail: () => void,
+  stops: [number, number][],
+  detail: (tone: ReturnType<typeof silkTones>) => void,
 ) {
   const { path } = brush(c);
   c.save();
@@ -24,11 +25,9 @@ function textile(
   path(cut, color, bronze, 1.3);
   c.shadowColor = "transparent";
   c.clip();
-  const g = c.createLinearGradient(...axis);
-  for (const [t, h] of stops) g.addColorStop(t, h);
-  c.fillStyle = g;
-  c.fill();
-  detail();
+  const tone = silkTones(color);
+  silkSheen(c, tone, axis, stops);
+  detail(tone);
   c.restore();
 }
 function braid(c: Ctx, d: string, w = 3) {
@@ -73,22 +72,22 @@ export function royalSleeve(c: Ctx, color: string) {
     color,
     [-56, 82, 27, 178],
     [
-      [0, "#37141f4b"],
-      [0.11, "#42252a05"],
-      [0.26, "#fff7dd3e"],
-      [0.42, "#fff1c500"],
-      [0.7, "#180e240c"],
-      [0.91, "#28152d6b"],
-      [1, "#fff3d520"],
+      [0, -14],
+      [0.11, -1],
+      [0.26, 9],
+      [0.42, 0],
+      [0.7, -2],
+      [0.91, -15],
+      [1, 6],
     ],
-    () => {
+    (tone) => {
       path(
         "M-62 103 Q-22 60 -8 52 Q-39 85 -42 104 M-11 177 Q14 136 62 123 Q24 131 -11 177 M9 132 Q38 136 70 107 Q34 126 9 132",
-        "#26182c25",
+        tone(-10),
       );
       path(
         "M-44 94 Q-13 61 -6 59 Q-10 67 -44 94 M35 138 Q75 114 86 98 Q70 118 35 138",
-        "#fffdf527",
+        tone(10),
       );
       // A brocade strip on the upper arm.
       path(shoulder, "", "#442633", 17);
@@ -259,21 +258,21 @@ export function jacket(c: Ctx, color: string) {
       color,
       [-87, 97, -36, 122],
       [
-        [0, "#35151c45"],
-        [0.25, "#fff7d50a"],
-        [0.36, "#fff7e33d"],
-        [0.56, "#f9dabb09"],
-        [0.85, "#5b101a48"],
-        [1, "#33131875"],
+        [0, -13],
+        [0.25, 1],
+        [0.36, 9],
+        [0.56, 1],
+        [0.85, -9],
+        [1, -18],
       ],
-      () => {
+      (tone) => {
         path(
           "M-52 46 C-61 83 -70 109 -97 152 Q-60 119 -52 46 M-38 81 Q-38 131 -87 179 Q-52 131 -38 81",
-          "#50222a23",
+          tone(-10),
         );
         path(
           "M-45 54 Q-59 111 -88 144 Q-58 126 -45 54 M-50 107 Q-55 130 -78 153 Q-53 137 -50 107",
-          "#fff5d536",
+          tone(10),
         );
         path(
           "M-54 42 Q-64 93 -89 130 M-45 88 Q-47 113 -74 143",
@@ -299,23 +298,27 @@ export function jacket(c: Ctx, color: string) {
     color,
     [-52, 96, 55, 96],
     [
-      [0, "#441d275e"],
-      [0.17, "#fff3bc17"],
-      [0.25, "#fff5d538"],
-      [0.36, "#681b1b20"],
-      [0.5, "#fff6dd09"],
-      [0.65, "#771e121b"],
-      [0.78, "#fff4d939"],
-      [1, "#46111163"],
+      [0, -16],
+      [0.17, 3],
+      [0.23, 7],
+      [0.25, 18],
+      [0.28, 5],
+      [0.36, -7],
+      [0.5, 0],
+      [0.65, -6],
+      [0.75, 6],
+      [0.78, 17],
+      [0.82, 6],
+      [1, -16],
     ],
-    () => {
+    (tone) => {
       path(
         "M-46 57 Q-33 83 15 104 Q-26 94 -46 57 M-25 107 Q5 91 23 62 Q20 90 -25 107 M-28 113 Q-32 170 -49 196 L-29 200 Q-32 165 -28 113 M-12 114 Q-5 151 -14 201 L-3 202 Q2 161 -12 114 M24 117 Q31 171 43 198 L49 195 Q29 139 24 117",
-        "#5a141932",
+        tone(-8),
       );
       path(
         "M-27 114 L-25 198 L-14 199 Q-21 146 -27 114 M12 114 Q14 177 5 202 L19 202 Q18 179 12 114 M-33 72 Q-24 91 8 97 Q-18 87 -33 72",
-        "#ffefd731",
+        tone(9),
       );
       braid(c, "M-57 182 Q0 201 58 181 M-56 189 Q0 207 58 188", 1.9);
       // A narrow line tracing the front overlap under the sash.
@@ -383,23 +386,29 @@ export function silkSleeve(c: Ctx, color: string) {
     color,
     [-66, 103, 84, 118],
     [
-      [0, "#361c3833"],
-      [0.15, "#fff5e646"],
-      [0.3, "#ffffff04"],
-      [0.46, "#46183430"],
-      [0.59, "#33203953"],
-      [0.75, "#fff9f03e"],
-      [0.91, "#fff6ee11"],
-      [1, "#36172b69"],
+      [0, -11],
+      [0.12, 6],
+      [0.15, 18],
+      [0.18, 8],
+      [0.3, 0],
+      [0.46, -6],
+      [0.55, -7],
+      [0.59, -17],
+      [0.62, -5],
+      [0.73, 8],
+      [0.75, 16],
+      [0.79, 7],
+      [0.91, 1],
+      [1, -16],
     ],
-    () => {
+    (tone) => {
       path(
         "M-70 74 Q-47 61 -8 112 Q-35 72 -57 63 M-74 119 Q-52 82 -6 112 Q-48 103 -74 119 M-72 141 Q-57 121 -4 115 Q-37 126 -72 141 M-76 159 Q-43 193 2 134 Q-43 204 -76 159 M-35 200 C-10 194 17 160 19 135 Q7 199 -35 200 M11 199 Q38 198 65 151 Q48 195 11 199 M20 102 Q65 74 61 39 Q55 71 20 102 M16 117 Q67 121 83 86 Q64 134 16 117 M12 125 Q52 147 84 148 Q61 167 12 125",
-        "#3917333b",
+        tone(-10),
       );
       path(
         "M-72 90 Q-35 79 -5 114 Q-41 88 -72 105 M-73 129 Q-38 112 -6 114 Q-48 104 -73 129 M-66 146 Q-32 151 7 124 Q-41 170 -66 146 M-37 192 Q8 181 15 140 Q1 173 -37 192 M-7 198 Q26 186 41 143 Q24 173 -7 198 M25 94 Q56 65 55 41 Q43 64 25 94 M21 112 Q68 97 82 78 Q78 105 21 112 M84 149 Q42 144 25 130 Q70 144 84 134",
-        "#fff9ed33",
+        tone(10),
       );
       path(
         "M-65 114 Q-41 94 0 113 M-37 172 Q-3 159 3 137 M30 128 Q58 143 83 140 M39 181 Q46 175 55 155",

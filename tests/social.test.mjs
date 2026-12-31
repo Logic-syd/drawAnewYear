@@ -11,6 +11,7 @@ import {
   shareQuery,
   shareTitle,
   dateWord,
+  stampWords,
 } from "../src/festival/day.ts";
 import { TrialLog } from "../src/trial/log.ts";
 import {
@@ -557,4 +558,47 @@ test("日印 · 第二个窗口能读到新日印，已入谱的未盖印目标�
   assert(one.stamp({ id: other.id, rating: 50.1, color: "#ababad" }, saved));
   assert.equal(two.state(saved).stamp.score, 501);
   assert.equal(two.state(() => true).stamp.id, other.id);
+});
+
+test("今日年签 · 先拿高分再收藏另一回合，预览和两处分享都保留日印的颜色与分数", () => {
+  const art = season.find((a) => a.id === "L12");
+  const best = { color: "#AC7A42", rating: 99.4 };
+  const saved = { id: art.id, color: "#AC7740", rating: 99.1 };
+  const game = {
+    art,
+    saved: [],
+    hasSaved: (id) => game.saved.some((r) => r.id === id),
+  };
+  const now = new Date(2026, 11, 13, 12).getTime();
+  const f = new Festival(game, [art], memory(), {}, undefined, () => now);
+  f.submit({ id: art.id, ...best });
+  f.submit(saved);
+  game.saved.push(saved);
+  f.openDay();
+  assert.deepEqual(f.cover.dye, best);
+
+  const fills = [],
+    taps = new Map();
+  let label;
+  const canvas = new Proxy(
+    {
+      fill() {
+        fills.push(this.fillStyle);
+      },
+      fillText(text) {
+        label = text;
+      },
+      createLinearGradient: () => ({ addColorStop() {} }),
+    },
+    { get: (o, key) => o[key] ?? (() => {}) },
+  );
+  f.draw(canvas, 390, 844, (_x, _y, _w, _h, fn) => taps.set(label, fn));
+  assert(!fills.includes(saved.color));
+  assert(fills.includes(best.color));
+  for (const name of [stampWords[localDay(now) % 7], "晒今日年签"]) {
+    taps.get(name)();
+    assert.deepEqual(f.shareCard.dye, best);
+    f.close();
+  }
+  assert.deepEqual(game.saved, [saved]);
 });

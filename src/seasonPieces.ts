@@ -1,3 +1,4 @@
+import { silkSheen, silkTones } from "./silk.ts";
 import { brush, type Ctx } from "./brush.ts";
 
 // Draw the fitting next to the reference, not over the sampled painting.
@@ -11,6 +12,7 @@ const edge = "#88532b",
   silk = "#fff6dc";
 function embroidery(c: Ctx, color: string) {
   const b = brush(c);
+  const tone = silkTones(color);
   const { path, oval, at } = b;
   function pair(fn: () => void) {
     for (const dir of [-1, 1]) {
@@ -25,8 +27,8 @@ function embroidery(c: Ctx, color: string) {
     path(d, "", thread, w);
     if (w > 1.5) path(d, "", light, 0.65);
   }
-  function jewel(x: number, y: number, r: number, tone = jade) {
-    oval(x, y, r, r, tone, edge, 2.4);
+  function jewel(x: number, y: number, r: number, gem = jade) {
+    oval(x, y, r, r, gem, edge, 2.4);
     oval(x, y, r, r, "", light, 1.15);
     oval(x - r * 0.28, y - r * 0.3, r * 0.26, r * 0.23, "#ffffffd0");
   }
@@ -34,22 +36,27 @@ function embroidery(c: Ctx, color: string) {
     c.save();
     path(d, color, "#7e492d", 1.3);
     c.clip();
-    const g = c.createLinearGradient(x, 0, x + w, 0);
-    for (const [t, col] of [
-      [0, "#30162270"],
-      [0.11, "#ffdfae20"],
-      [0.21, "#fffdeb55"],
-      [0.33, "#59293433"],
-      [0.43, "#fff5cd00"],
-      [0.55, "#fffeef25"],
-      [0.66, "#48182210"],
-      [0.77, "#fff6ee4a"],
-      [0.87, "#451b2b44"],
-      [1, "#fff1c12e"],
-    ] as const)
-      g.addColorStop(t, col);
-    c.fillStyle = g;
-    c.fill();
+    silkSheen(
+      c,
+      tone,
+      [x, 0, x + w, 0],
+      [
+        [0, -17],
+        [0.11, 0],
+        [0.19, 8],
+        [0.21, 17],
+        [0.24, 6],
+        [0.33, -8],
+        [0.43, 0],
+        [0.55, 5],
+        [0.66, -3],
+        [0.77, 9],
+        [0.85, -7],
+        [0.87, -17],
+        [0.9, -6],
+        [1, 6],
+      ],
+    );
     draw();
     c.restore();
   }
@@ -130,6 +137,7 @@ function embroidery(c: Ctx, color: string) {
     braid,
     jewel,
     damask,
+    tone,
     cloud,
     bloom,
     spray,
@@ -161,6 +169,7 @@ function coat(c: Ctx, color: string, style: Style) {
     braid,
     jewel,
     damask,
+    tone,
     cloud,
     bloom,
     spray,
@@ -211,9 +220,9 @@ function coat(c: Ctx, color: string, style: Style) {
       damask(sleeve, 34, 65, () => {
         path(
           "M31 63 Q58 109 88 122 Q45 114 31 63 M34 51 Q54 46 66 64 Q50 58 34 51",
-          "#48202230",
+          tone(-16),
         );
-        path("M59 50 Q67 92 87 118 Q62 100 59 50", "#fffcec47");
+        path("M59 50 Q67 92 87 118 Q62 100 59 50", tone(17));
         path(
           "M47 54 Q51 83 77 103 M50 120 Q66 123 75 110",
           "",
@@ -249,11 +258,11 @@ function coat(c: Ctx, color: string, style: Style) {
     pair(() => {
       path(
         "M38 43 Q22 117 45 212 L26 215 Q21 97 38 43 M21 94 Q15 126 11 208 L2 209Z",
-        "#48202b22",
+        tone(-8),
       );
       path(
         "M35 104 Q38 165 51 203 L42 204Z M24 103 Q17 165 26 210 L18 210Z",
-        "#fffedc35",
+        tone(10),
       );
       path(
         "M34 110 Q30 145 38 191 M24 113 Q20 162 25 204",
@@ -404,6 +413,7 @@ function skirt(c: Ctx, color: string, flying: boolean) {
     braid,
     jewel,
     damask,
+    tone,
     cloud,
     spray,
     pendant,
@@ -429,8 +439,9 @@ function skirt(c: Ctx, color: string, flying: boolean) {
       for (let j = 0; j < 4; j++)
         at(10 * j, 0, 1, () => {
           c.transform(1, 0, 0.033 * j, 1, -1.7 * j, 0);
-          path("M6 48 Q8 136 29 207 L11 214 Q6 140 6 48", "#39152e3d");
-          path("M9 49 Q15 132 34 202 L28 208 Q8 126 9 49", "#fffdde37");
+          path("M6 48 Q8 136 29 207 L11 214 Q6 140 6 48", tone(-7));
+          path("M9 49 Q15 132 34 202 L28 208 Q8 126 9 49", tone(8));
+          path("M6 48 Q8 136 29 207", "", tone(-24), 0.95);
         });
       at(8, 181, 1.25, spray, 0.13);
       cloud(27, 107, 0.66);
@@ -484,6 +495,7 @@ seasonalPieces.trousers = function trousers(c: Ctx, color: string) {
     braid,
     jewel,
     damask,
+    tone,
     cloud,
     bloom,
     pendant,
@@ -507,26 +519,26 @@ seasonalPieces.trousers = function trousers(c: Ctx, color: string) {
     pair(() => {
       path(
         "M7 43 Q1 57 4 88 C5 119 20 154 12 203 L17 203 C22 175 11 131 13 103 Q8 67 15 43Z",
-        "#41132743",
+        tone(-9),
       );
       path(
         "M16 45 Q18 57 15 91 C14 133 25 147 24 193 L32 194 Q24 167 20 138 Q15 103 20 94 Q23 58 16 45Z",
-        "#fffcdf40",
+        tone(9),
       );
       path(
         "M35 44 Q39 80 38 107 Q34 164 30 183 L39 186 Q44 164 42 110 Q40 66 44 43Z",
-        "#31162c2c",
+        tone(-8),
       );
       path(
         "M44 50 Q51 71 50 99 L58 185 L48 187 C52 147 40 122 44 50Z",
-        "#fff2c625",
+        tone(8),
       );
       path(
         "M22 47 Q12 59 10 69 Q20 58 33 47 M41 46 Q24 65 22 80 Q36 62 47 57",
-        "#44272a2f",
+        tone(-12),
       );
-      path("M0 94 L1 105 Q16 93 23 72 Q13 87 0 94", "#32152b49");
-      path("M0 95 L1 104 Q10 91 18 86", "#fff0e633");
+      path("M0 94 L1 105 Q16 93 23 72 Q13 87 0 94", tone(-13));
+      path("M0 95 L1 104 Q10 91 18 86", tone(12));
       const hem = "M8 172 Q38 176 74 164";
       path(hem + " L74 204 L5 204Z", trim);
       braid(hem, 2.1);
