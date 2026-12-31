@@ -5,6 +5,7 @@ import type { Textile } from "./texture.ts";
 import { phoneBox } from "../autoFrame.ts";
 
 type Pick = Textile & {
+  web?: import("../screening/colour.ts").Proof;
   folder: string;
   source: string;
   title?: string;
@@ -75,10 +76,11 @@ function card(p: Pick, directory: string) {
     <div class="answer">
       <div class="dye" style="background:${color}"></div>
       <div class="key"><b>${color}</b><span>${recipe.length} 笔</span></div>
+      ${p.web?.status === "review" ? "<p>白圈内的颜色有深浅，建议复核。</p>" : ""}
       <details>
         <summary>看参考配方</summary>
         <p>${counts.join("　")}</p>
-        <p>轻点 ${recipe.length} 笔，契合度 ${p.score}%。</p>
+        <p>${p.web ? "网页调色 0.2 · " : ""}轻点 ${recipe.length} 笔，契合度 ${p.score}%。</p>
         <p>圈心像素坐标（${x}，${y}），从题图左上角的（0，0）计起。</p>
       </details>
     </div>

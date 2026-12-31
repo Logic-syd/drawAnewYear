@@ -25,7 +25,7 @@ import {
   selectionTable,
 } from "./fabric/screen.ts";
 declare const STUDIO_VERSION: string;
-const screening = STUDIO_VERSION === "1.2";
+const screening = STUDIO_VERSION === "1.2" || STUDIO_VERSION === "1.3";
 const fabric = STUDIO_VERSION === "1.1" || screening;
 import {
   dyePlan,

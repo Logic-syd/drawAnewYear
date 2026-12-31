@@ -26,8 +26,8 @@ export function planExport(bytes) {
   };
   const manifest = data("screening.json");
   assert(
-    manifest.version === "1.2" && Array.isArray(manifest.items),
-    "需要 1.2 版 AI 筛画记录",
+    ["1.2", "1.3"].includes(manifest.version) && Array.isArray(manifest.items),
+    "需要 1.2 或 1.3 版 AI 筛画记录",
   );
   const skipped = manifest.items.filter((t) => t.state === "skipped");
   const suggestions = [];

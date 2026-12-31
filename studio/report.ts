@@ -172,6 +172,7 @@ export function paletteBanner(palette: Palette, items: Row[]) {
     );
   function card(p: Palette[number], tag: string) {
     const g = p.garment;
+    const web = (p as { web?: import("./screening/colour.ts").Proof }).web;
     const state = tag === "备选" ? "other" : recommended(p) ? "ready" : "held";
     const status =
       p.fabric && state !== "other"
@@ -182,7 +183,9 @@ export function paletteBanner(palette: Palette, items: Row[]) {
           esc(
             state === "held"
               ? p.fabric.reasons.join("，")
-              : (p.fabric.basis ??
+              : web?.status === "review"
+                ? "白圈内的颜色有深浅，建议复核"
+                : (p.fabric.basis ??
                   (p.fabric.original
                     ? "取色点已移到同件衣物上更清楚的位置"
                     : "衣料和取色点清楚")),

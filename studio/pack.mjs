@@ -11,7 +11,9 @@ const version = classic
     ? "1.0"
     : process.argv.includes("--fabric11")
       ? "1.1"
-      : "1.2";
+      : process.argv.includes("--screening12")
+        ? "1.2"
+        : "1.3";
 const manual = classic
   ? "studio/framing/archive/AI-0.9.md"
   : version === "1.0"
@@ -34,9 +36,15 @@ for (const name of ["fflate", "spectral.js", "svgpath"])
   add("node_modules/" + name + "/LICENSE", "licenses/" + name + ".txt");
 
 add("studio/AI.md", "先读我.md");
+if (version === "1.3") {
+  const intro = readFileSync("studio/screening/web.md", "utf8");
+  files["先读我.md"][0] = new TextEncoder().encode(
+    intro + "\n\n" + readFileSync(manual, "utf8"),
+  );
+}
 add("assets/mirror.jpg");
 add("web/丹青工坊.html");
-if (version === "1.2")
+if (version === "1.2" || version === "1.3")
   for (const name of ["service.mjs", "lowerRequest.mjs", "lower.txt"])
     add("studio/screening/" + name);
 for (const file of [

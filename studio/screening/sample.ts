@@ -185,6 +185,9 @@ export function foldedSample(
   initial: Textile,
   folds: Folds,
   prefer?: Preference,
+  // A verified web recipe pins this recheck to the proposed pixel. It
+  // must still pass every hue, coverage, ownership and margin check.
+  pinned?: NonNullable<ReturnType<typeof dyeRecipe>>,
 ): Textile | undefined {
   const { garment: g, frame: f, cloth } = initial;
   if (!g || !g.owner || !f?.file || f.small || !cloth) return;
@@ -250,8 +253,9 @@ export function foldedSample(
   };
   let best: Pick | undefined;
   const recipes = new Map<string, Solution | undefined>();
-  for (let y = top; y < top + h; y++)
-    for (let x = left; x < left + w; x++) {
+  const [x0, y0] = pinned ? initial.sample : [left, top];
+  for (let y = y0; y < (pinned ? y0 + 1 : top + h); y++)
+    for (let x = x0; x < (pinned ? x0 + 1 : left + w); x++) {
       const i = x + y * W;
       if (!mask[i] || people[i] !== g.owner) continue;
       const v = value(i);
@@ -274,7 +278,7 @@ export function foldedSample(
       const fit = 1 / (1 + (distance / 0.025) ** 2);
       if (best && 0.45 * fit + 0.55 + bonus <= best.quality) continue;
       const color = hex(src.data, 4 * i);
-      if (!recipes.has(color)) recipes.set(color, dyeRecipe(color));
+      if (!recipes.has(color)) recipes.set(color, pinned ?? dyeRecipe(color));
       const recipe = recipes.get(color);
       if (!recipe) continue;
       const core = probe(x, y, v, narrow);
