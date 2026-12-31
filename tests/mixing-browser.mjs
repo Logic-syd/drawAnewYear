@@ -70,8 +70,7 @@ try {
   await p.mouse.up();
   await seen("再轻点三下");
   await tap("重调");
-  // Sample the rendered canvas, not just the saved formula. The brush
-  // compares both colours even while the wet tip is still animating.
+  // Check both sides of the actual brush after selecting and applying paint.
   const { x: cx, y: cy, k: scale } = await layout();
   async function pixels(points, expected) {
     const actual = await p.evaluate(
@@ -100,13 +99,19 @@ try {
     [29, 85],
     [79, 85],
   ];
+  async function checkTarget(target) {
+    await seen("目标色");
+    const labels = Object.keys(await words());
+    assert(!labels.some((t) => /^(原色$|我的$|试添)/.test(t)));
+    await pixels(sample, [target, target]);
+  }
   const result = [
     [167, 289],
     [183, 289],
   ];
   const reds = [lesson.parts[0].color, audit.tutorial.color];
   await paint(teaching);
-  await pixels(sample, reds);
+  await checkTarget(reds[0]);
   await tap("给妈妈瞧瞧");
   await seen(audit.tutorial.score.toFixed(1) + "%");
   await pixels(result, reds);
@@ -144,10 +149,9 @@ try {
     }
     const target = card.parts[0].color;
     await tap(pigments[steps.at(-1)]);
-    await seen("试添" + pigments[steps.at(-1)]);
-    await pixels([[123, 173]], [hex]);
+    await checkTarget(target);
     await p.touchscreen.tap(cx, cy);
-    await pixels(sample, [target, hex]);
+    await checkTarget(target);
     await tap("给妈妈瞧瞧");
     await seen(score.toFixed(1) + "%");
     await pixels(result, [target, hex]);

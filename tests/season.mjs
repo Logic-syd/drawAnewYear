@@ -452,6 +452,10 @@ async function playAll() {
       await seen("2");
       await tap("石青");
       await seen("2");
+      await seen("目标色");
+      await seen("下一笔");
+      const labels = Object.keys(await words());
+      assert(!labels.some((t) => /^(原色$|我的$|试添)/.test(t)));
       await checkOriginal(view, art, img, true);
       await seen("2");
       await tap("下一题");
