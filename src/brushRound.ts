@@ -55,26 +55,6 @@ export class SingleDoseGame extends Game {
 }
 
 export class BrushRound extends SingleDoseGame {
-  // Preview on a separate, unsaved dish. Reuse the real one-dose and
-  // capacity rules without touching the player's brush or undo snapshot.
-  private readonly swatch = new SingleDoseGame();
-  previewTap(i: number) {
-    if (
-      this.done ||
-      this.finished ||
-      !Number.isInteger(i) ||
-      i < 0 ||
-      i >= pigments.length ||
-      this.strokesByPigment.reduce((sum, n) => sum + n, 0) >= 99
-    )
-      return null;
-    const trial = this.swatch;
-    trial.art = this.art;
-    trial.counts = this.counts.slice();
-    trial.strokesByPigment.splice(0, pigments.length, ...this.strokesByPigment);
-    trial.add(i);
-    return trial.mixed;
-  }
   private marks: Marks;
   private recent?: { result: Recipe; contacts: number[] };
   private restored?: string;
