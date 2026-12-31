@@ -94,15 +94,10 @@ test("调色 0.2 · 一次落笔只加一份，取消、满碟稀释、百笔溢
     const i = n % 8;
     const before = g.mixed,
       counts = g.counts.slice();
-    const predicted = g.previewTap(i);
-    assert.deepEqual(g.counts, counts);
-    assert.equal(g.mixed, before);
     dab(i, true);
     assert.equal(g.mixed, before);
     assert.deepEqual(g.counts, counts);
     dab(i);
-    if (n < 99) assert.equal(g.mixed, predicted);
-    else assert.equal(predicted, null);
     steps.push(i);
     assert.equal(
       g.strokesByPigment.reduce((a, b) => a + b),

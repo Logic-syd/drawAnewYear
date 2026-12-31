@@ -537,12 +537,7 @@ export function player(
     }
     if (g.resumeMix) {
       const previous = g.previousVerdict;
-      const next = g.mixed && !mixing.active && g.previewTap?.(i);
-      if (next) {
-        text("试添" + pigments[i], 42, 173, 13, soft, true, true);
-        path("M76 173 L91 173 M86 168 L91 173 L86 178", "", soft, 1.5);
-        box(100, 164, 46, 18, 5, next, "#966e4080");
-      } else if (previous) {
+      if (previous) {
         const hint = eligible(previous.rating)
           ? "已达标"
           : colorHint(g.part.color, previous.color);
@@ -688,27 +683,6 @@ export function player(
   }
   function paintDish() {
     mixing.paint(c);
-    // Keep the Studio reference intact. Overlap the right side of the
-    // dry brush with the scored colour, clear of the dish's wet tip.
-    const mixed = g.resumeMix && g.mixed;
-    if (mixed) {
-      at(
-        54,
-        85,
-        1,
-        () => {
-          path(
-            "M0 -29 L32 -28 L47 -29 L38 -25 L51 -25 L48 -18 L51 -14 L49 -3 L52 1 L48 6 L50 14 L46 15 L47 21 L35 21 L44 23 L22 24 L28 26 L0 26 Z",
-            mixed,
-          );
-          oval(53, -15, 2, 1.7, mixed);
-        },
-        -0.085,
-      );
-      box(4, 126, 100, 26, 0, paper);
-      text("原色", 28, 139, 14, "#1e4946", true, true);
-      text("我的", 81, 139, 14, "#1e4946", true, true);
-    }
     // A short brush reveal only on the reference. The shared mixer, which
     // is also used to verify solutions in Studio, stays untouched.
     const right = 110 * motion.sampleWidth;
