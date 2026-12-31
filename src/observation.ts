@@ -24,49 +24,133 @@ export function framing(art: Order, w: number, h: number) {
   return { sx, sy, sw, sh, scale };
 }
 
-// Only the existing full-painting view uses this lens. Read from the decoded
-// scan, not the downscaled canvas. Leave room between the lens and the finger.
-export function paintingLens(
-  c: Ctx,
-  img: CanvasImageSource,
+// The image, touch target and lens all use this exact rectangle in screen
+// coordinates. Keep the caption attached to the painting even for wide art.
+export function originalLayout(
   art: { w: number; h: number },
   width: number,
   height: number,
-  scale: number,
-  point: { x: number; y: number },
+  creditLines: number,
 ) {
-  const { oval } = brush(c);
+  const available = height - 54 - 22 * creditLines;
+  const scale = Math.min((width - 30) / art.w, (available - 30) / art.h);
+  const w = art.w * scale,
+    h = art.h * scale;
+  const left = (width - w) / 2,
+    top = (available - h) / 2;
+  const bottom = top + h;
+  return {
+    left,
+    top,
+    w,
+    h,
+    scale,
+    width,
+    bottom,
+    titleY: bottom + 22,
+    canZoom: scale < 0.9 && available >= 200,
+  };
+}
+
+type Original = ReturnType<typeof originalLayout>;
+type Point = { x: number; y: number };
+
+export function lensLayout(
+  view: Original,
+  point: Point,
+  previousSide?: 1 | -1,
+) {
+  const { left, top, w, h, scale, width, bottom } = view;
   const clamp = (n: number, min: number, max: number) =>
     Math.max(min, Math.min(max, n));
-  const left = (width - art.w * scale) / 2;
-  const top = (height - art.h * scale) / 2;
-  const x = clamp(point.x, left, width - left);
-  const y = clamp(point.y, top, height - top);
-  const radius = Math.min(115, width * 0.26, height * 0.18);
-  const cx = clamp(x, radius + 8, width - radius - 8);
-  const offset = radius + 52;
-  const cy = clamp(
-    y < offset + radius + 8 ? y + offset : y - offset,
-    radius + 8,
-    height - radius - 8,
+  const x = clamp(point.x, left, left + w);
+  const y = clamp(point.y, top, bottom);
+  const magnification = Math.min(3.2, 1 / scale);
+  // Place the lens along the longer axis. Keep the chosen side until the
+  // circles would touch, so a small wobble cannot keep flipping the lens.
+  const horizontal = width > bottom;
+  const length = Math.max(width, bottom),
+    pos = horizontal ? x : y;
+  // Reserve the rim inset and the gap between the two circles on
+  // both sides of the midpoint, including on short landscape screens.
+  const inset = 8,
+    gap = 22;
+  const radius = Math.min(
+    115,
+    width * 0.26,
+    bottom * 0.18,
+    (length / 2 - inset - gap) / (2 + 1 / magnification),
   );
-  const zoom = Math.min(1, scale * 3.2);
-  const half = radius / zoom;
-  // Keep the touched spot inside the circular area even at the four corners.
-  const source = (n: number, length: number) => {
-    const pad = Math.min(length / 2, 0.65 * half);
-    const mid = clamp(n, pad, length - pad);
-    const start = Math.max(0, mid - half);
-    return {
-      start,
-      size: Math.min(length, mid + half) - start,
-      delta: (start - mid) * zoom,
-    };
-  };
-  const u = source((x - left) / scale, art.w);
-  const v = source((y - top) / scale, art.h);
-  oval(x, y, 8, 8, "", ink, 3);
-  oval(x, y, 8, 8, "", milk, 1.6);
+  const sample = radius / magnification;
+  const margin = radius + inset;
+  const clearance = margin + radius + sample + 8;
+  const side =
+    pos < clearance
+      ? 1
+      : pos > length - clearance
+        ? -1
+        : (previousSide ?? (pos < length / 2 ? 1 : -1));
+  const offset = side * (radius + sample + gap);
+  const cx = clamp(x + (horizontal ? offset : 0), margin, width - margin);
+  const cy = clamp(y + (horizontal ? 0 : offset), margin, bottom - margin);
+
+  // Clip only the portion outside the scan. Offset its destination by
+  // the same amount so the touched pixel stays at the optical centre.
+  const l = Math.max(left, x - sample),
+    t = Math.max(top, y - sample);
+  const sw = Math.min(left + w, x + sample) - l;
+  const sh = Math.min(bottom, y + sample) - t;
+  const source = [
+    (l - left) / scale,
+    (t - top) / scale,
+    sw / scale,
+    sh / scale,
+  ] as const;
+  const dest = [
+    cx + (l - x) * magnification,
+    cy + (t - y) * magnification,
+    sw * magnification,
+    sh * magnification,
+  ] as const;
+  return { x, y, sample, cx, cy, radius, side, source, dest };
+}
+
+export function paintingLens(
+  c: Ctx,
+  img: CanvasImageSource,
+  view: Original,
+  point: Point,
+  previousSide?: 1 | -1,
+) {
+  const { oval } = brush(c);
+  const { x, y, sample, cx, cy, radius, side, source, dest } = lensLayout(
+    view,
+    point,
+    previousSide,
+  );
+  // Link the actual field of view to its enlargement without covering
+  // the detail under the finger or drawing across the caption.
+  c.save();
+  c.beginPath();
+  c.rect(0, 0, view.width, view.bottom + 6);
+  c.clip();
+  const angle = Math.atan2(cy - y, cx - x);
+  c.beginPath();
+  for (const sign of [-1, 1]) {
+    const a = angle + sign * 0.68,
+      b = angle - sign * 0.42;
+    c.moveTo(x + sample * Math.cos(a), y + sample * Math.sin(a));
+    c.lineTo(cx - radius * Math.cos(b), cy - radius * Math.sin(b));
+  }
+  c.strokeStyle = ink;
+  c.lineWidth = 2.5;
+  c.stroke();
+  c.strokeStyle = gold;
+  c.lineWidth = 1.3;
+  c.stroke();
+  oval(x, y, sample, sample, "", ink, 3);
+  oval(x, y, sample, sample, "", milk, 1.6);
+  c.restore();
   c.save();
   c.shadowColor = "#38111780";
   c.shadowBlur = 12;
@@ -75,18 +159,9 @@ export function paintingLens(
   c.save();
   oval(cx, cy, radius, radius, paper, milk, 2);
   c.clip();
-  c.drawImage(
-    img,
-    u.start,
-    v.start,
-    u.size,
-    v.size,
-    cx + u.delta,
-    cy + v.delta,
-    u.size * zoom,
-    v.size * zoom,
-  );
+  c.drawImage(img, ...source, ...dest);
   c.restore();
+  return side;
 }
 
 // The importer and tests use the same opening crop as the player, including the credit line.

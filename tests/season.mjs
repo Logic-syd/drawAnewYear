@@ -121,11 +121,13 @@ async function start({
       const proto = CanvasRenderingContext2D.prototype,
         reset = proto.setTransform,
         paint = proto.fillText,
+        arc = proto.arc,
         draw = proto.drawImage;
       proto.setTransform = function (...a) {
         if (this.canvas.isConnected) {
           window.lines = {};
           window.pictures = [];
+          window.rings = [];
         }
         return reset.call(this, ...a);
       };
@@ -141,6 +143,16 @@ async function start({
           };
         }
         return paint.call(this, t, x, y, ...a);
+      };
+      proto.arc = function (x, y, r, ...a) {
+        if (this.canvas.isConnected && window.pictures.length === 1) {
+          const m = this.getTransform(),
+            at = m.transformPoint({ x, y });
+          window.rings.push(
+            [at.x, at.y, r * m.a].map((v) => v / devicePixelRatio),
+          );
+        }
+        return arc.call(this, x, y, r, ...a);
       };
       proto.drawImage = function (img, ...a) {
         if (img instanceof HTMLImageElement && this.canvas.isConnected) {
@@ -273,8 +285,15 @@ async function checkOriginal(view, art, img, inProgress = false) {
   const [full] = await view.p.evaluate(() => window.pictures);
   assert.equal(full.args.length, 4);
   assert.equal(full.src, img.src);
-  assert(full.frame[1] + full.frame[3] < lines[back].y);
-  if (inProgress || ["R89", "M07", "Y10"].includes(art.id)) {
+  const gap = lines[back].y - full.frame[1] - full.frame[3];
+  assert(gap >= 16 && gap <= 26, art.id + " 画名距画底 " + gap);
+  const hint = lines["滑动画面，放大细看"];
+  if (hint) {
+    const { full: credit } = paintingCredit(art.id);
+    const rows = lines[credit] ? 1 : 2;
+    assert(Math.abs(hint.y - lines[back].y - rows * 22 - 20) <= 1);
+  }
+  if (inProgress || ["R89", "M07", "Y10", "N09"].includes(art.id)) {
     const { p } = view;
     await view.seen("滑动画面，放大细看");
     const [x, y, w, h] = full.frame;
@@ -287,7 +306,10 @@ async function checkOriginal(view, art, img, inProgress = false) {
       [0.91, 0.36],
     ]) {
       await p.mouse.move(x + w * u, y + h * v);
-      const [, lens] = await p.evaluate(() => window.pictures);
+      const { lens, rings } = await p.evaluate(() => ({
+        lens: window.pictures[1],
+        rings: window.rings,
+      }));
       assert.equal(lens.src, full.src);
       const [sx, sy, sw, sh] = lens.args;
       assert(
@@ -297,6 +319,19 @@ async function checkOriginal(view, art, img, inProgress = false) {
           sy + sh <= art.h + 1e-6,
       );
       assert(lens.frame[2] / sw > w / art.w);
+      // Verify the visible rings and drawImage mapping, including clipped
+      // source rectangles at the corners, independently of layout helpers.
+      const [px, py, sample] = rings[0],
+        [cx, cy, radius] = rings.at(-1);
+      const [dx, dy, dw, dh] = lens.frame;
+      assert(Math.abs(px - x - w * u) < 1 && Math.abs(py - y - h * v) < 1);
+      assert(
+        Math.abs(dx + ((((px - x) * art.w) / w - sx) * dw) / sw - cx) < 0.1,
+      );
+      assert(
+        Math.abs(dy + ((((py - y) * art.h) / h - sy) * dh) / sh - cy) < 0.1,
+      );
+      assert(Math.abs((((sample * art.w) / w) * dw) / sw - radius) < 0.1);
       assert(
         sx <= u * art.w &&
           sx + sw >= u * art.w - 1 &&
