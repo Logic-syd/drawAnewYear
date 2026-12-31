@@ -47,6 +47,7 @@ import {
 } from "../studio/screening/ten.mjs";
 
 const html = "web/丹青工坊.html";
+const version = process.argv.includes("--screening12") ? "1.2" : "1.3";
 const original = process.argv.indexOf("--original");
 const only = process.argv.indexOf("--round");
 const ten = process.argv.indexOf("--ten");
@@ -114,9 +115,9 @@ const temp = mkdtempSync(join(tmpdir(), "danqing-screen-"));
 const portable = process.argv.includes("--portable");
 async function loadServer() {
   if (!portable) return import("../studio/screening/service.mjs");
-  const files = unzipSync(bytes("web/danqing-studio-1.2-sol.zip"));
+  const files = unzipSync(bytes("web/danqing-studio-" + version + "-sol.zip"));
   assert.equal(fingerprint(files[html]), pageHash);
-  assert(strFromU8(files["先读我.md"]).includes("丹青工坊 1.2"));
+  assert(strFromU8(files["先读我.md"]).includes("丹青工坊 " + version));
   for (const [name, content] of Object.entries(files)) {
     const path = resolve(temp, name);
     assert(
@@ -274,7 +275,7 @@ async function run(n, getBatch) {
     const questions = strFromU8(files["questions.csv"]).split(/\r?\n/);
     const selection = strFromU8(files["selection.csv"]).split(/\r?\n/);
     const allDyes = [...lead, ...alt];
-    assert.equal(screening.version, "1.2");
+    assert.equal(screening.version, version);
     assert.equal(screening.counts.skipped, skipped);
     assert.equal(screening.counts.duplicate, 0);
     assert.equal(questions.length, allDyes.length + 1);
@@ -306,7 +307,7 @@ async function run(n, getBatch) {
       const row = screening.items[j],
         { checks, ...d } = s.decision;
       const { id, ...decision } = d;
-      assert.equal(v.studioVersion, "1.2");
+      assert.equal(v.studioVersion, version);
       assert.equal(v.vision.model, model);
       assert.deepEqual(m.selection, decision, id);
       assert.deepEqual(row.selection, decision);
@@ -470,7 +471,9 @@ async function run(n, getBatch) {
       await page.uncheck("#readyOnly");
       const small = await download("#exportReady");
       const short = unzipSync(small);
-      assert(strFromU8(short["题目一览.html"]).includes("丹青工坊　1.2"));
+      assert(
+        strFromU8(short["题目一览.html"]).includes("丹青工坊　" + version),
+      );
       assert.deepEqual(json(short, "palette.json"), ready);
       assert.deepEqual(
         Object.keys(short).sort(),
@@ -661,11 +664,19 @@ try {
       ? await restoreTen(browser, resolve(process.argv[ten + 1]))
       : batch;
   for (const n of rounds) await run(n, getBatch);
-  const proof = analyzeBatch(
-    proofs.map(({ id, p }) => ({ id, name: p.frame.prompt, color: p.color })),
-  );
-  for (const [i, { src, id, p }] of proofs.entries())
-    assert.deepEqual(checkPick(src, p, proof.results[i]), [], id);
+  const proof =
+    version === "1.3"
+      ? await (await import("./screening/colour/replay.mjs")).replayWeb(proofs)
+      : analyzeBatch(
+          proofs.map(({ id, p }) => ({
+            id,
+            name: p.frame.prompt,
+            color: p.color,
+          })),
+        );
+  if (version === "1.2")
+    for (const [i, { src, id, p }] of proofs.entries())
+      assert.deepEqual(checkPick(src, p, proof.results[i]), [], id);
   console.log(
     "真实题图、像素和游戏配方",
     proofs.length,

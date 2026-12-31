@@ -1,0 +1,31 @@
+{
+  "deck": "tests/screening/mama50/selection.json",
+  "screens": [
+    [392, 674, 2],
+    [320, 568, 2],
+    [390, 844, 3],
+    [430, 932, 2]
+  ],
+  "reviewAt": 3,
+  "maxShift": 1,
+  "neighbourhood": ["L25", "L28", "X06", "N09"],
+  "allScreens": ["L25", "L28", "N09", "R73", "R81"],
+  "someScreens": ["X06", "R82"],
+  "protect": ["R67", "X05"],
+  "oldRecipeBelow99": [
+    "M05",
+    "Y10",
+    "L04",
+    "L03",
+    "N06",
+    "N09",
+    "N10",
+    "R62",
+    "R79",
+    "R81",
+    "R82",
+    "R84",
+    "R90"
+  ],
+  "reserve": ["R63", "R68", "R76", "R85", "R86", "R91", "L08", "L19"]
+}
